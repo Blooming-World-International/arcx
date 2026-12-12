@@ -2,11 +2,20 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/snipher-marube/arcx/releases).
 
-## Next release (after 0.21.0)
+## 0.22.0 (December 2026)
+
+Open standards: the formats ARC<sub>x</sub> reads and writes are written down as versioned specifications, the skill map exports as CASE, and answers export as xAPI.
+
+### Before you update
+
+- **Schools:** nothing to do. Learners, progress, classes and PINs are all kept.
+- **Other software using the API:** requests now take only a learner's `public_id`. The old number ids, deprecated since 0.19.0 and due to stop after 0.20, are refused (`422`). The app itself already uses `public_id` everywhere, including answers waiting on a tablet and home practice on a phone.
+
+### What's new
 
 - **Specifications:** the formats ARC<sub>x</sub> reads and writes are now [written down](specs/README.md), each with its own version and a JSON Schema: class summaries and open data, the skill map, content packs, the misconception catalogue, and an xAPI profile for answers. CI checks every shipped file against its schema.
-- **Learner ids:** requests now take only a learner's `public_id`. The old number ids, deprecated since 0.19.0 and due to stop after 0.20, are refused (`422`). The app itself has used `public_id` for a long time, so nothing changes for schools; only other software calling the API with number ids must switch.
-- **The skill map as CASE** (`python -m tools.case`), for curriculum tools, and **answers as xAPI statements** (`python -m tools.xapi`, run on the hub), for a learning record store or research. Learners appear in the xAPI file only as a code made for that export.
+- **The skill map as CASE** (`python -m tools.case`), for curriculum tools. It passes 1EdTech's own CASE 1.0 and 1.1 schemas ([how it was checked](specs/skill-map/v1.md#checked-against-1edtechs-schemas)).
+- **Answers as xAPI statements** (`python -m tools.xapi`, run on the hub), for a learning record store or research. Learners appear only as a code made for that export. A real record store accepted them as xAPI 1.0.3 and 2.0 ([how it was checked](specs/xapi/v1.md#checked-with-a-learning-record-store)).
 
 ## 0.21.0 (December 2026)
 
