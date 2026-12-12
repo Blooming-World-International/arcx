@@ -33,11 +33,11 @@ def _token() -> dict[str, str]:
     return {"Authorization": f"Bearer {res.json()['token']}"}
 
 
-def _learner(nickname: str = "Simba") -> int:
-    return LearnerStore(app.dependency_overrides[get_db]()).create(nickname, "lion").id
+def _learner(nickname: str = "Simba") -> str:
+    return LearnerStore(app.dependency_overrides[get_db]()).create(nickname, "lion").public_id
 
 
-def _signed_in(learner_id: int) -> dict:
+def _signed_in(learner_id: str) -> dict:
     """The learner's own sign-in, as after tapping their card and pictures."""
     learner = LearnerStore(app.dependency_overrides[get_db]()).get(learner_id)
     return {"Authorization": f"Bearer {learner_sign_in.issue_token(learner.public_id)}"}

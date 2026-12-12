@@ -34,7 +34,7 @@ def test_create_and_list(db):
     learner = res.json()
     assert learner["nickname"] == "Simba" and learner["avatar"] == "lion"
     assert client.get("/api/learners").json() == [learner]
-    assert client.get(f"/api/learners/{learner['id']}").json() == learner
+    assert client.get(f"/api/learners/{learner['public_id']}").json() == learner
 
 
 @pytest.mark.parametrize("nickname", ["Simba", "Mama Pima", "Wa-Njeri", "N'Golo", "Jabali"])
@@ -75,10 +75,15 @@ def test_rejects_unknown_avatar():
 
 
 def test_unknown_learner_is_404():
-    assert client.get("/api/learners/999").status_code == 404
-    assert client.get("/api/learners/999/progress").status_code == 404
-    assert client.delete("/api/learners/999/progress").status_code == 404
-    assert client.delete("/api/learners/999").status_code == 404
+    assert client.get("/api/learners/00000000-0000-4000-8000-000000000000").status_code == 404
+    assert (
+        client.get("/api/learners/00000000-0000-4000-8000-000000000000/progress").status_code == 404
+    )
+    assert (
+        client.delete("/api/learners/00000000-0000-4000-8000-000000000000/progress").status_code
+        == 404
+    )
+    assert client.delete("/api/learners/00000000-0000-4000-8000-000000000000").status_code == 404
 
 
 # --- Progress -------------------------------------------------------------------
@@ -91,7 +96,7 @@ def test_progress_counts_per_skill(db):
     other = Problem("make-10", "missing-addend", "4 + ? = 10", (4, 10), 6)
     _practise(db, learner["id"], problem=other, answers=())  # started, not answered
 
-    rows = client.get(f"/api/learners/{learner['id']}/progress").json()
+    rows = client.get(f"/api/learners/{learner['public_id']}/progress").json()
     progress = {p["skill_id"]: p for p in rows}
     assert progress["add-within-10"]["problems"] == 2
     assert progress["add-within-10"]["attempts"] == 3
@@ -104,17 +109,18 @@ def test_progress_only_counts_this_learner(db):
     amina, simba = _create("Amina").json(), _create("Simba").json()
     _practise(db, amina["id"])
     _practise(db, None)  # anonymous practice
-    assert client.get(f"/api/learners/{simba['id']}/progress").json() == []
-    assert len(client.get(f"/api/learners/{amina['id']}/progress").json()) == 1
+    assert client.get(f"/api/learners/{simba['public_id']}/progress").json() == []
+    assert len(client.get(f"/api/learners/{amina['public_id']}/progress").json()) == 1
 
 
 def test_answering_through_the_api_builds_progress():
     learner = _create().json()
     problem = client.post(
-        "/api/lesson/problems", json={"skill_id": "add-within-10", "learner_id": learner["id"]}
+        "/api/lesson/problems",
+        json={"skill_id": "add-within-10", "learner_id": learner["public_id"]},
     ).json()
     client.post(f"/api/lesson/problems/{problem['id']}/answer", json={"answer": 999})
-    progress = client.get(f"/api/learners/{learner['id']}/progress").json()
+    progress = client.get(f"/api/learners/{learner['public_id']}/progress").json()
     assert progress[0]["skill_id"] == "add-within-10"
     assert progress[0]["attempts"] == 1 and progress[0]["correct"] == 0
 
@@ -130,9 +136,9 @@ def _rows(db, table):
 def test_reset_progress_keeps_the_learner(db):
     learner = _create().json()
     _practise(db, learner["id"], answers=(5, 7))
-    assert client.delete(f"/api/learners/{learner['id']}/progress").status_code == 204
-    assert client.get(f"/api/learners/{learner['id']}/progress").json() == []
-    assert client.get(f"/api/learners/{learner['id']}").status_code == 200
+    assert client.delete(f"/api/learners/{learner['public_id']}/progress").status_code == 204
+    assert client.get(f"/api/learners/{learner['public_id']}/progress").json() == []
+    assert client.get(f"/api/learners/{learner['public_id']}").status_code == 200
     assert _rows(db, "problems") == 0 and _rows(db, "attempts") == 0
 
 
@@ -141,8 +147,8 @@ def test_delete_learner_removes_everything_about_them(db):
     _practise(db, amina["id"], answers=(5, 7))
     _practise(db, simba["id"], answers=(7,))
 
-    assert client.delete(f"/api/learners/{amina['id']}").status_code == 204
-    assert client.get(f"/api/learners/{amina['id']}").status_code == 404
+    assert client.delete(f"/api/learners/{amina['public_id']}").status_code == 204
+    assert client.get(f"/api/learners/{amina['public_id']}").status_code == 404
     with db.connect() as conn:
         left = conn.execute("SELECT DISTINCT learner_id FROM problems").fetchall()
     assert [r[0] for r in left] == [simba["id"]]
@@ -162,17 +168,18 @@ def test_database_rejects_orphan_answers(db):
 
 
 def test_path_lists_every_skill_in_order_with_its_status(db):
-    lid = _create().json()["id"]
+    learner = _create().json()
+    lid = learner["public_id"]
     path = client.get(f"/api/learners/{lid}/path").json()
     skills = path["skills"]
     assert [s["id"] for s in skills] == [s["id"] for s in client.get("/api/lesson/skills").json()]
     assert {s["status"] for s in skills} == {"not-started"}
     assert path["working_on"] == skills[0]["id"]
 
-    _practise(db, lid)
+    _practise(db, learner["id"])
     after = client.get(f"/api/learners/{lid}/path").json()["skills"]
     assert {s["id"]: s["status"] for s in after}["add-within-10"] == "practising"
 
 
 def test_path_404_for_unknown_learner():
-    assert client.get("/api/learners/999/path").status_code == 404
+    assert client.get("/api/learners/00000000-0000-4000-8000-000000000000/path").status_code == 404

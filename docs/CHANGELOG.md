@@ -5,6 +5,7 @@ Changes in each release, in plain words. The full list of merged pull requests i
 ## Next release (after 0.21.0)
 
 - **Specifications:** the formats ARC<sub>x</sub> reads and writes are now [written down](specs/README.md), each with its own version and a JSON Schema: class summaries and open data, the skill map, content packs, the misconception catalogue, and an xAPI profile for answers. CI checks every shipped file against its schema.
+- **Learner ids:** requests now take only a learner's `public_id`. The old number ids, deprecated since 0.19.0 and due to stop after 0.20, are refused (`422`). The app itself has used `public_id` for a long time, so nothing changes for schools; only other software calling the API with number ids must switch.
 - **The skill map as CASE** (`python -m tools.case`), for curriculum tools, and **answers as xAPI statements** (`python -m tools.xapi`, run on the hub), for a learning record store or research. Learners appear in the xAPI file only as a code made for that export.
 
 ## 0.21.0 (December 2026)

@@ -91,7 +91,7 @@ class LearnerOut(BaseModel):
     avatar: str | None
     created_at: str
     class_id: int
-    public_id: str = Field(description="Use this id in requests; `id` is deprecated")
+    public_id: str = Field(description="The id requests use")
     learner_code: str = Field(description="6 characters, for signing in on another device")
     language: str = Field(description="The words they read and hear, like en")
     pictures: list[str] | None = Field(

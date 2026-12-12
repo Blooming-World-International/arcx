@@ -219,7 +219,7 @@ def test_full_flow_for_every_skill(client, store):
 def test_problem_for_a_learner_is_recorded(client, store, db):
     learner = LearnerStore(db).create("Simba")
     res = client.post(
-        "/api/lesson/problems", json={"skill_id": "add-within-10", "learner_id": learner.id}
+        "/api/lesson/problems", json={"skill_id": "add-within-10", "learner_id": learner.public_id}
     )
     assert res.status_code == 201
     assert store.get(res.json()["id"]).learner_id == learner.id
@@ -231,7 +231,10 @@ def test_problem_without_a_learner_is_anonymous(client, store):
 
 
 def test_unknown_learner_is_404(client):
-    res = client.post("/api/lesson/problems", json={"skill_id": "add-within-10", "learner_id": 999})
+    res = client.post(
+        "/api/lesson/problems",
+        json={"skill_id": "add-within-10", "learner_id": "00000000-0000-4000-8000-000000000000"},
+    )
     assert res.status_code == 404
     assert "Unknown learner" in res.json()["detail"]
 

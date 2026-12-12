@@ -99,7 +99,7 @@ def _learner(db, grade=1):
     db_learner = LearnerStore(db).create("Amani", "lion")
     with db.connect() as conn:
         conn.execute("UPDATE classes SET grade = ? WHERE id = 1", (grade,))
-    return db_learner.id
+    return db_learner.public_id
 
 
 def _start(learner_id, **body):
@@ -192,8 +192,7 @@ def test_starting_and_scores_are_for_grown_ups(db, monkeypatch):
     answer = {"position": 1, "answer": 7}
     url = f"/api/assessments/{a['id']}/answers"
     assert client.post(url, json=answer).status_code == 401
-    public_id = LearnerStore(db).get(learner_id).public_id
-    me = {"Authorization": f"Bearer {learner_sign_in.issue_token(public_id)}"}
+    me = {"Authorization": f"Bearer {learner_sign_in.issue_token(learner_id)}"}
     assert client.post(url, json=answer, headers=me).status_code == 200
     assert client.get(f"/api/assessments/{a['id']}").status_code == 401
     assert client.get(f"/api/assessments/{a['id']}", headers=auth).status_code == 200
@@ -226,7 +225,7 @@ def test_assessment_answers_never_count_towards_mastery_or_practice(db):
 def test_deleting_a_learner_removes_their_assessments(db):
     learner_id = _learner(db)
     _start(learner_id)
-    LearnerStore(db).delete(learner_id)
+    LearnerStore(db).delete(LearnerStore(db).get(learner_id).id)
     with db.connect() as conn:
         assert conn.execute("SELECT COUNT(*) FROM assessments").fetchone()[0] == 0
         assert conn.execute("SELECT COUNT(*) FROM assessment_items").fetchone()[0] == 0
