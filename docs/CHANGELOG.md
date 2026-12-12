@@ -2,6 +2,19 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/snipher-marube/arcx/releases).
 
+## 0.23.0 (December 2026)
+
+The app takes on the colours of its logo.
+
+### Before you update
+
+Nothing to do: learners, progress, classes and PINs are all kept.
+
+### What's new
+
+- **Purple, like the logo:** buttons, the question dots, "You are here" on the skill path and counted things are now the logo's purple (a light lilac in dark mode), and so are the browser bar and this documentation site. Green now means only "correct", and the second group of counters stays orange, like the x in the logo.
+- **More checks of the open formats:** the CASE skill map was imported into [OpenSALT](specs/skill-map/v1.md#imported-into-opensalt) and read back unchanged, and the xAPI profile and statements passed [Persephone](specs/xapi/v1.md#checked-against-the-profile), Yet Analytics' profile validator.
+
 ## 0.22.0 (December 2026)
 
 Open standards: the formats ARC<sub>x</sub> reads and writes are written down as versioned specifications, the skill map exports as CASE, and answers export as xAPI.
