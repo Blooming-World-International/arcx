@@ -12,10 +12,10 @@
   --rule: #b3a993; /* the empty answer slot, like a ruled box in an exercise book */
   --margin: #e9a49b; /* the red margin line of an exercise book page */
   --surface-hover: #f5efe2;
-  --brand: #0b7a53;
+  --brand: #4c1f74; /* the logo's purple */
   --brand-text: #ffffff;
-  --brand-hover: #086645;
-  --brand-soft: #dcf2e8;
+  --brand-hover: #3a1561;
+  --brand-soft: #eee6f5;
   --accent: #c2410c; /* second group of counters */
   --good: #0b7a53;
   --good-soft: #dcf2e8;
@@ -48,10 +48,10 @@
     --rule: #6b6556;
     --margin: #7a3d36;
     --surface-hover: #2a2721;
-    --brand: #4fd1a1;
-    --brand-text: #0b2a1f;
-    --brand-hover: #74dcb5;
-    --brand-soft: #173a2d;
+    --brand: #c9a8ee;
+    --brand-text: #24103a;
+    --brand-hover: #dcc5f5;
+    --brand-soft: #2e2140;
     --accent: #fb923c;
     --good: #4fd1a1;
     --good-soft: #173a2d;
