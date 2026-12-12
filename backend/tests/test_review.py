@@ -8,6 +8,7 @@ from fastapi.testclient import TestClient
 import services.problem_store as problem_store_module
 import services.review as review_module
 from main import app
+from services.learners import LearnerStore
 from services.mastery import FirstAnswer
 from services.placement_store import PlacementStore
 from services.problem_store import ProblemStore
@@ -133,7 +134,7 @@ def clock(monkeypatch):
 
 
 def _learner(nickname="Simba"):
-    return client.post("/api/learners", json={"nickname": nickname}).json()["id"]
+    return client.post("/api/learners", json={"nickname": nickname}).json()["public_id"]
 
 
 def _solve(db, learner_id, skill_id, right=True):
@@ -203,7 +204,7 @@ def test_a_slip_in_a_review_brings_it_back_tomorrow(db, clock):
 
 def _place(db, lid, known, finished_at):
     store = PlacementStore(db)
-    placement = store.start(lid)
+    placement = store.start(LearnerStore(db).get(lid).id)
     store.finish(placement.id, "all-decided", known)
     with db.connect() as conn:
         conn.execute(
@@ -236,4 +237,6 @@ def test_a_wrong_review_of_a_placed_skill_means_practising_it(db, clock):
 
 
 def test_reviews_for_unknown_learner_is_404():
-    assert client.get("/api/learners/999/reviews").status_code == 404
+    assert (
+        client.get("/api/learners/00000000-0000-4000-8000-000000000000/reviews").status_code == 404
+    )

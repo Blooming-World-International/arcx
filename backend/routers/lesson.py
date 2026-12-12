@@ -99,10 +99,10 @@ class WorksheetProblemOut(BaseModel):
 
 class NewProblemIn(BaseModel):
     skill_id: str = Field(examples=["add-within-10"])
-    learner_id: int | UUID | None = Field(
+    learner_id: UUID | None = Field(
         default=None,
-        description="Record answers in this learner's progress (public_id, or deprecated "
-        "integer id). Omit to practise.",
+        description="Record answers in this learner's progress (their public_id). Omit to "
+        "practise.",
     )
 
 
@@ -331,7 +331,7 @@ def _problem_out(stored: StoredProblem) -> ProblemOut:
 
 
 class HomeBatchIn(BaseModel):
-    learner_id: int | UUID = Field(description="The learner's public_id")
+    learner_id: UUID = Field(description="The learner's public_id")
     count: int = Field(default=15, ge=1, le=30, description="How many problems to take home")
 
 

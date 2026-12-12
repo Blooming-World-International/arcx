@@ -52,7 +52,7 @@ A new problem for a skill. Returns `201`.
 curl -X POST http://localhost:8000/api/lesson/problems \
   -H "Content-Type: application/json" -d '{"skill_id": "add-within-100-with-regrouping", "learner_id": 1}'
 ```
-`learner_id` is optional: the learner's `public_id` (or, deprecated, their integer `id`). Without it, the problem is anonymous practice. With it, the problem steps in difficulty within the skill: smaller numbers after a wrong first try, bigger ones after a run of right ones (`backend/services/difficulty.py`).
+`learner_id` is optional: the learner's `public_id`. Without it, the problem is anonymous practice. With it, the problem steps in difficulty within the skill: smaller numbers after a wrong first try, bigger ones after a run of right ones (`backend/services/difficulty.py`).
 ```json
 { "id": "4f70c7f0c8c4fe84", "skill_id": "add-within-100-with-regrouping",
   "kind": "add", "question": "78 + 12 = ?", "operands": [78, 12], "choices": [], "story": false,
@@ -143,7 +143,7 @@ Written in code, not by the AI model, so it is instant and works without a model
   "pictures": ["sun", "fish", "car"] }
 ```
 - `public_id`: a random UUID that never changes and is safe to use between devices. **Use it wherever a route says `{id}`.**
-- `id` (deprecated): the integer id. Routes still accept it for one more release (until v0.20), then only `public_id`. Integer ids differ between devices, so they can't be synced.
+- `id`: this hub's own number for the learner, used in class views and reports. **No request takes it** (since 0.22): numbers count up, so they are easy to guess, and they differ between devices. Use `public_id`.
 - `learner_code`: 6 letters and digits, without look-alikes (no 0/O or 1/I/L), unique on the hub. For signing in on another device later (home practice); random, so it says nothing about the child.
 - `pictures`: the 3 secret pictures the learner taps, in order, to sign in: each one of `sun`, `star`, `tree`, `flower`, `fish`, `bird`, `ball`, `drum`, `cup`, `car`, `house`, `banana`. Stored as they are (the teacher shows and prints them), so they stop one child opening another's card, no more.
 - `learner_code` and `pictures` are only returned to grown-ups: elsewhere `learner_code` is `""` and `pictures` is `null`.
@@ -154,7 +154,7 @@ Written in code, not by the AI model, so it is instant and works without a model
 
 Errors: `404` if the class doesn't exist, `409` if the nickname is taken in that class, `422` for an invalid nickname or avatar.
 
-In the routes below, `{id}` is the learner's `public_id` (or, deprecated, the integer `id`). An unknown `public_id` is `404`.
+In the routes below, `{id}` is the learner's `public_id`. An unknown `public_id` is `404`; anything that isn't a UUID, such as an old number id, is `422`.
 
 ### `GET /api/learners` and `GET /api/learners/{id}`
 List all learners (by nickname): the cards to tap, open to everyone. Or get one (that learner or a grown-up). `?class_id=1` lists only that class.

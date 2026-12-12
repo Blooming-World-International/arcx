@@ -69,7 +69,7 @@ def test_a_clashing_learner_code_is_replaced(monkeypatch):
     assert _learner("Amina").json()["learner_code"] == "BBBBBB"
 
 
-# --- The API takes either id -------------------------------------------------------
+# --- The API takes the public id -------------------------------------------------------
 
 
 def test_new_learners_get_a_public_id_and_a_code():
@@ -79,12 +79,17 @@ def test_new_learners_get_a_public_id_and_a_code():
     assert client.get("/api/learners").json()[0]["public_id"] == body["public_id"]
 
 
-def test_learner_routes_work_with_public_id_and_integer_id():
+def test_learner_routes_take_only_the_public_id():
     body = _learner("Simba").json()
-    for ref in (body["public_id"], body["id"]):
-        assert client.get(f"/api/learners/{ref}").json()["id"] == body["id"]
-        for path in ("progress", "next-skill", "path", "reviews"):
-            assert client.get(f"/api/learners/{ref}/{path}").status_code == 200, path
+    assert client.get(f"/api/learners/{body['public_id']}").json()["id"] == body["id"]
+    for path in ("progress", "next-skill", "path", "reviews"):
+        assert client.get(f"/api/learners/{body['public_id']}/{path}").status_code == 200, path
+    # Number ids count up, so they are easy to guess: refused since 0.22.
+    assert client.get(f"/api/learners/{body['id']}").status_code == 422
+    assert client.get(f"/api/learners/{body['id']}/progress").status_code == 422
+    for route in ("/api/lesson/problems", "/api/lesson/home-batch"):
+        res = client.post(route, json={"skill_id": "add-within-10", "learner_id": body["id"]})
+        assert res.status_code == 422, route
 
 
 def test_lessons_and_placement_record_for_a_public_id(db):

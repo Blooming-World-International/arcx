@@ -212,7 +212,7 @@ def test_rejects_an_answer_for_the_wrong_skill():
 
 
 def _learner(nickname="Simba"):
-    return client.post("/api/learners", json={"nickname": nickname}).json()["id"]
+    return client.post("/api/learners", json={"nickname": nickname}).json()["public_id"]
 
 
 def _answer_for(db, problem_id):
@@ -307,8 +307,14 @@ def test_cannot_answer_a_finished_check(db):
 
 
 def test_not_found_cases():
-    assert client.post("/api/learners/999/placement").status_code == 404
-    assert client.get("/api/learners/999/placement").status_code == 404
+    assert (
+        client.post("/api/learners/00000000-0000-4000-8000-000000000000/placement").status_code
+        == 404
+    )
+    assert (
+        client.get("/api/learners/00000000-0000-4000-8000-000000000000/placement").status_code
+        == 404
+    )
     assert client.get(f"/api/learners/{_learner()}/placement").status_code == 404  # none yet
     res = client.post("/api/placement/999/answer", json={"problem_id": "x", "answer": 1})
     assert res.status_code == 404

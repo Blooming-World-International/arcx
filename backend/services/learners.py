@@ -158,7 +158,7 @@ class LearnerStore:
             return [_learner(r) for r in rows]
 
     def get(self, learner_id: int | uuid.UUID | str) -> Learner | None:
-        """By integer id (deprecated for clients) or public_id."""
+        """By this hub's own number (inside the backend only) or public_id."""
         column = "id" if isinstance(learner_id, int) else "public_id"
         with self._db.connect() as conn:
             row = conn.execute(

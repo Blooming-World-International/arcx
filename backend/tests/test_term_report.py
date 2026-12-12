@@ -97,16 +97,20 @@ def test_the_child_finds_their_open_assessment_and_carries_on(db, monkeypatch):
 
 
 def test_open_assessment_for_an_unknown_learner_is_404(db):
-    assert client.get("/api/learners/999/assessment").status_code == 404
+    assert (
+        client.get("/api/learners/00000000-0000-4000-8000-000000000000/assessment").status_code
+        == 404
+    )
 
 
 # --- The term report ----------------------------------------------------------------
 
 
-def _take(learner_id, kind, right):
+def _take(db, learner_id, kind, right):
     """Start and answer a whole assessment, getting the first `right` questions right."""
     a = client.post(
-        f"/api/learners/{learner_id}/assessments", json={"kind": kind, "term": TERM}
+        f"/api/learners/{LearnerStore(db).get(learner_id).public_id}/assessments",
+        json={"kind": kind, "term": TERM},
     ).json()
     for position, item in enumerate(BANK.grades[1], 1):
         given = item.answer if position <= right else item.answer + 1
@@ -139,9 +143,9 @@ def _report(**params):
 
 def test_the_report_matches_a_known_class(db):
     amani, baraka = _class(db)
-    _take(amani, "pre", right=5)
-    _take(amani, "post", right=15)
-    _take(baraka, "pre", right=10)  # no post yet: not in the pre/post change
+    _take(db, amani, "pre", right=5)
+    _take(db, amani, "post", right=15)
+    _take(db, baraka, "pre", right=10)  # no post yet: not in the pre/post change
     with db.connect() as conn:  # practice after the pre assessment started counts
         conn.execute("UPDATE assessments SET started_at = ?", ("2026-01-01T00:00:00+00:00",))
     _practise(db, amani, minutes=12)
@@ -188,7 +192,7 @@ def test_the_report_lists_mistakes_learners_keep_making(db):
 def test_practice_before_the_term_is_left_out(db):
     [amani] = _class(db, nicknames=("Amani",))
     _practise(db, amani, minutes=12)
-    _take(amani, "pre", right=0)  # starts now, after the practice above
+    _take(db, amani, "pre", right=0)  # starts now, after the practice above
     assert _report().json()["learners"][0]["minutes"] == 0
 
 

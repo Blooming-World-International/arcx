@@ -222,7 +222,7 @@ def _solve(db, learner_id, skill_id, answers):
 
 def test_full_journey_to_mastery_and_the_next_skill(db, clock):
     learner = client.post("/api/learners", json={"nickname": "Simba"}).json()
-    lid = learner["id"]
+    lid = learner["public_id"]
     next_url = f"/api/learners/{lid}/next-skill"
     assert client.get(next_url).json()["skill_id"] == "count-to-20"
 
@@ -255,7 +255,7 @@ def test_full_journey_to_mastery_and_the_next_skill(db, clock):
 
 
 def test_a_right_answer_after_a_retry_does_not_count(db, clock):
-    lid = client.post("/api/learners", json={"nickname": "Amina"}).json()["id"]
+    lid = client.post("/api/learners", json={"nickname": "Amina"}).json()["public_id"]
     for day in (DAY1, DAY2):
         clock["now"] = day
         for _ in range(3):
@@ -266,7 +266,7 @@ def test_a_right_answer_after_a_retry_does_not_count(db, clock):
 
 
 def test_started_but_unanswered_skill_shows_as_practising(db):
-    lid = client.post("/api/learners", json={"nickname": "Kiprop"}).json()["id"]
+    lid = client.post("/api/learners", json={"nickname": "Kiprop"}).json()["public_id"]
     client.post("/api/lesson/problems", json={"skill_id": "make-10", "learner_id": lid})
     progress = client.get(f"/api/learners/{lid}/progress").json()[0]
     assert progress["status"] == "practising"
@@ -274,7 +274,10 @@ def test_started_but_unanswered_skill_shows_as_practising(db):
 
 
 def test_next_skill_for_unknown_learner_is_404():
-    assert client.get("/api/learners/999/next-skill").status_code == 404
+    assert (
+        client.get("/api/learners/00000000-0000-4000-8000-000000000000/next-skill").status_code
+        == 404
+    )
 
 
 def test_unknown_timezone_fails_at_startup():

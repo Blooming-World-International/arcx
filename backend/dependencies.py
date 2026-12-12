@@ -130,14 +130,13 @@ def check_learner(public_id: str, authorization: str | None) -> None:
 
 
 def learner_pk(
-    learner_id: Annotated[
-        int | UUID, Path(description="The learner's public_id, or (deprecated) integer id")
-    ],
+    learner_id: Annotated[UUID, Path(description="The learner's public_id")],
     store: LearnerStoreDep,
     authorization: Annotated[str | None, Header()] = None,
 ) -> int:
-    """The learner's integer id, from either form, for the learner themselves or a
-    grown-up (check_learner)."""
+    """The learner's own number on this hub, from their public_id, for the learner
+    themselves or a grown-up (check_learner). Number ids aren't accepted since 0.22:
+    they count up, so they are easy to guess, and differ between devices."""
     learner = store.get(learner_id)
     if learner is None:
         raise HTTPException(404, "Learner not found")
