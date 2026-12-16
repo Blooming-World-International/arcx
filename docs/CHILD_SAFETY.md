@@ -45,4 +45,4 @@ Our users are Lower Primary learners (Grades 1–3), about **6–9 years old**. 
 
 ## Reporting a concern
 
-If you see the tutor produce unsafe content, open an issue with the **Curriculum / learning content** template (leave out any personal data). For sensitive concerns, follow [SECURITY.md](https://github.com/snipher-marube/arcx/blob/main/SECURITY.md).
+If you see the tutor produce unsafe content, open an issue with the **Curriculum / learning content** template (leave out any personal data). For sensitive concerns, follow [SECURITY.md](https://github.com/Blooming-World-International/arcx/blob/main/SECURITY.md).

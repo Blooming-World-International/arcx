@@ -11,7 +11,7 @@ This manual turns an Ubuntu, Debian or Linux Mint computer into a school's ARC<s
 
 ## 1. Install ARC<sub>x</sub> (once)
 
-1. Download **`arcx_amd64.deb`**: **[Download for Linux](https://github.com/snipher-marube/arcx/releases/latest/download/arcx_amd64.deb)** (or the [Download](../DOWNLOAD.md) page).
+1. Download **`arcx_amd64.deb`**: **[Download for Linux](https://github.com/Blooming-World-International/arcx/releases/latest/download/arcx_amd64.deb)** (or the [Download](../DOWNLOAD.md) page).
 2. Open a terminal in your **Downloads** folder (in the Files app, right-click the folder → **Open in Terminal**) and run, with the real file name:
 
    ```bash
@@ -125,4 +125,4 @@ To stop that: `rm ~/.config/autostart/arcx.desktop`.
 | "Ask a question" says the helper isn't on | Under **This computer**, **AI helper** says why and how to fix it. Lessons work without it |
 | The computer slept and tablets lost the tutor | Wake it. Turn off **Automatic Suspend** (step 6) |
 
-Still stuck? [Open an issue](https://github.com/snipher-marube/arcx/issues) and copy in what the black window says.
+Still stuck? [Open an issue](https://github.com/Blooming-World-International/arcx/issues) and copy in what the black window says.

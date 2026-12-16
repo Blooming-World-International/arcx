@@ -104,4 +104,4 @@ The plan follows [PEDAGOGY.md](PEDAGOGY.md): a **teaching engine** (written in c
 - [x] Serve the built frontend from FastAPI, so there's only one process to run (`make start`)
 - [ ] Field testing in real Grade 1–3 classrooms, with pre- and post-checks per skill
 
-Have an idea? Open a [feature request](https://github.com/snipher-marube/arcx/issues/new/choose).
+Have an idea? Open a [feature request](https://github.com/Blooming-World-International/arcx/issues/new/choose).

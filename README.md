@@ -6,7 +6,7 @@
 
 **An open-source, offline maths tutor that helps Kenyan children in Lower Primary (Grades 1–3) *understand* maths, aligned to the Competency Based Education (CBE) curriculum.**
 
-[![CI](https://github.com/snipher-marube/arcx/actions/workflows/ci.yml/badge.svg)](https://github.com/snipher-marube/arcx/actions/workflows/ci.yml)
+[![CI](https://github.com/Blooming-World-International/arcx/actions/workflows/ci.yml/badge.svg)](https://github.com/Blooming-World-International/arcx/actions/workflows/ci.yml)
 [![Docs](https://readthedocs.org/projects/arcx/badge/?version=stable)](https://arcx.readthedocs.io/en/stable/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -71,7 +71,7 @@ The browser can be on the same computer or, in hub mode, on a tablet on the same
 | A Windows laptop serves the class | Windows `.exe` | [A laptop or desktop as the hub](docs/guides/hub-runner.md#a-laptop-or-desktop-as-the-hub) |
 | A Raspberry Pi 5 serves the class | `arcx-hub-<version>.img.xz` | [Hub image](docs/HUB_IMAGE.md) |
 
-**Download:** [Windows](https://github.com/snipher-marube/arcx/releases/latest/download/ARCxSetup.exe) · [Linux (.deb)](https://github.com/snipher-marube/arcx/releases/latest/download/arcx_amd64.deb) · [Raspberry Pi 5 image](https://github.com/snipher-marube/arcx/releases/latest/download/arcx-hub.img.xz) (or the [Download page](https://arcx.readthedocs.io/en/stable/DOWNLOAD/), and every version on [GitHub releases](https://github.com/snipher-marube/arcx/releases)). Then each person has a manual for their part: [learners](docs/guides/learners.md), [teachers](docs/guides/teachers.md), [parents](docs/guides/parents.md), [whoever runs the hub](docs/guides/hub-runner.md) and [county staff](docs/guides/county.md).
+**Download:** [Windows](https://github.com/Blooming-World-International/arcx/releases/latest/download/ARCxSetup.exe) · [Linux (.deb)](https://github.com/Blooming-World-International/arcx/releases/latest/download/arcx_amd64.deb) · [Raspberry Pi 5 image](https://github.com/Blooming-World-International/arcx/releases/latest/download/arcx-hub.img.xz) (or the [Download page](https://arcx.readthedocs.io/en/stable/DOWNLOAD/), and every version on [GitHub releases](https://github.com/Blooming-World-International/arcx/releases)). Then each person has a manual for their part: [learners](docs/guides/learners.md), [teachers](docs/guides/teachers.md), [parents](docs/guides/parents.md), [whoever runs the hub](docs/guides/hub-runner.md) and [county staff](docs/guides/county.md).
 
 ## Quick start (for developers)
 
@@ -79,7 +79,7 @@ The browser can be on the same computer or, in hub mode, on a tablet on the same
 
 ```bash
 # 1. Clone
-git clone https://github.com/snipher-marube/arcx.git
+git clone https://github.com/Blooming-World-International/arcx.git
 cd arcx
 
 # 2. Install dependencies and create backend/.env
@@ -210,11 +210,11 @@ You don't have to write code to help. We need:
 - 🎨 **Frontend developers and designers** for a child-friendly UI.
 - 🌍 **Translators** for Kiswahili support.
 
-Read the full docs at https://arcx.readthedocs.io/en/latest/ and [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled [`good first issue`](https://github.com/snipher-marube/arcx/labels/good%20first%20issue).
+Read the full docs at https://arcx.readthedocs.io/en/latest/ and [CONTRIBUTING.md](CONTRIBUTING.md), then pick an issue labelled [`good first issue`](https://github.com/Blooming-World-International/arcx/labels/good%20first%20issue).
 
 ## Ownership and licences
 
-ARC<sub>x</sub> is an open-source project owned by its contributors: everyone who has contributed code, content or documentation ([contributors](https://github.com/snipher-marube/arcx/graphs/contributors)). No company or organisation owns it, and nobody needs permission to use, change or share it within these licences:
+ARC<sub>x</sub> is an open-source project owned by its contributors: everyone who has contributed code, content or documentation ([contributors](https://github.com/Blooming-World-International/arcx/graphs/contributors)). No company or organisation owns it, and nobody needs permission to use, change or share it within these licences:
 
 - **Code:** [MIT](LICENSE). Copyright (c) 2026 ARC<sub>x</sub> contributors.
 - **Learning content and documentation** (skills, mistakes, assessment items, prompts, the app's words, recordings, the docs and the logos): [CC BY 4.0](CONTENT_LICENSE). Credit "ARC<sub>x</sub> contributors".

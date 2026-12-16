@@ -12,4 +12,4 @@
 
 **What you never see:** names, nicknames or learner ids. Hubs send only class summaries, encrypted to the county's key and signed by the hub ([Child safety](../CHILD_SAFETY.md#data-and-privacy)).
 
-**For the county's administrator:** making the county's key, registering school hubs, importing USB sticks and running the service are in the [county service README](https://github.com/snipher-marube/arcx/blob/main/county/README.md). Hubs only send anything once the DPIA, ODPC registration and county data agreement are done.
+**For the county's administrator:** making the county's key, registering school hubs, importing USB sticks and running the service are in the [county service README](https://github.com/Blooming-World-International/arcx/blob/main/county/README.md). Hubs only send anything once the DPIA, ODPC registration and county data agreement are done.

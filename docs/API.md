@@ -359,7 +359,7 @@ Not grown-ups only, and not under `/api`: recordings for read-aloud, from the ac
 🔒 All for whoever runs the hub. Sending to the county is off unless `ARCX_EXPORT` is set and the county key is in `backend/exports/county_key.txt`. See [CHILD_SAFETY.md](CHILD_SAFETY.md#data-and-privacy).
 
 ### `GET /api/exports`
-`{"off": "off" | "no-county-key" | null, "waiting": 8, "can_upload": true, "hub_key": "..."}`. `waiting`: weekly class summaries not yet sent (brought up to date first; 0 while off). `can_upload`: `COUNTY_URL` is set. `hub_key`: this hub's public key, which the county registers once ([county/README.md](https://github.com/snipher-marube/arcx/blob/main/county/README.md)); null while off.
+`{"off": "off" | "no-county-key" | null, "waiting": 8, "can_upload": true, "hub_key": "..."}`. `waiting`: weekly class summaries not yet sent (brought up to date first; 0 while off). `can_upload`: `COUNTY_URL` is set. `hub_key`: this hub's public key, which the county registers once ([county/README.md](https://github.com/Blooming-World-International/arcx/blob/main/county/README.md)); null while off.
 
 ### `GET /api/exports/usb` and `POST /api/exports/usb`
 `GET` lists plugged-in USB sticks (mount points under `/media`, `/run/media` or `/mnt`). `POST {"path": "..."}` saves every waiting summary there in one `.arcxexport` file: `{"summaries": 8, "file": "/media/.../arcx-....arcxexport"}`, or `{"summaries": 0, "file": null}` with nothing new. `404` for a path not in the list, `409` while off, `507` if the stick can't be written (nothing is marked sent).
@@ -425,8 +425,8 @@ Whether a newer version is out, for the "For teachers and parents" section. Only
   "current": "0.1.1",
   "available": {
     "version": "0.2.0",
-    "page_url": "https://github.com/snipher-marube/arcx/releases/tag/v0.2.0",
-    "download_url": "https://github.com/snipher-marube/arcx/releases/download/v0.2.0/ARCxSetup-0.2.0.exe"
+    "page_url": "https://github.com/Blooming-World-International/arcx/releases/tag/v0.2.0",
+    "download_url": "https://github.com/Blooming-World-International/arcx/releases/download/v0.2.0/ARCxSetup-0.2.0.exe"
   }
 }
 ```

@@ -80,4 +80,4 @@ It ships **switched off**. It needs both `ARCX_EXPORT=1` and the county's public
 
 ## Questions and concerns
 
-For a concern about the software, open an issue on [GitHub](https://github.com/snipher-marube/arcx/issues) (leave out any personal data), or follow [SECURITY.md](https://github.com/snipher-marube/arcx/blob/main/SECURITY.md) for anything sensitive. For a learner's data, contact the school or county that runs the hub: they are the data controller. Anyone can complain to the ODPC at [odpc.go.ke](https://www.odpc.go.ke).
+For a concern about the software, open an issue on [GitHub](https://github.com/Blooming-World-International/arcx/issues) (leave out any personal data), or follow [SECURITY.md](https://github.com/Blooming-World-International/arcx/blob/main/SECURITY.md) for anything sensitive. For a learner's data, contact the school or county that runs the hub: they are the data controller. Anyone can complain to the ODPC at [odpc.go.ke](https://www.odpc.go.ke).

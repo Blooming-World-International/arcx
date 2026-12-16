@@ -2,7 +2,7 @@
 
 ARC<sub>x</sub> uses a small AI model, run by [Ollama](https://ollama.com) on the same computer, for a few language jobs. Code checks every reply before a child sees it (see [Child safety](CHILD_SAFETY.md)). A reply that fails is never shown: the child gets the app's own words instead, or no word problem that time. So a weaker model doesn't teach wrong maths, but it falls back more often and the AI extras show up less.
 
-This page compares four small models on the [evaluation set](https://github.com/snipher-marube/arcx/blob/main/backend/eval/cases.yaml), to choose the default (`OLLAMA_MODEL`).
+This page compares four small models on the [evaluation set](https://github.com/Blooming-World-International/arcx/blob/main/backend/eval/cases.yaml), to choose the default (`OLLAMA_MODEL`).
 
 ## Results
 

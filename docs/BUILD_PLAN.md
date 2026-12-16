@@ -1,7 +1,7 @@
 ---
 title: "ARCₓ build plan: from one laptop to county scale"
 subtitle: "An executable plan for Claude Code, in small pull requests"
-date: "8 December 2026 · for ARC<sub>x</sub> v0.18.0 (repo snipher-marube/arcx)"
+date: "8 December 2026 · for ARC<sub>x</sub> v0.18.0 (repo Blooming-World-International/arcx)"
 ---
 
 # 1. How to use this document
