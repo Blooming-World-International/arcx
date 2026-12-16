@@ -2,6 +2,20 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
+## 0.23.1 (December 2026)
+
+A maintenance release marking ARCx's move from an individual GitHub account to the Blooming World International organization.
+
+### Before you update
+
+Nothing to do. This release does not change the application, learner data, progress, classes or PINs.
+
+### What's new
+
+- **Organizational repository:** ARCx now lives under the [Blooming World International GitHub organization](https://github.com/Blooming-World-International/arcx).
+- **Updated documentation:** Repository references, links and project documentation now point to the organizational repository.
+- **Project continuity:** Existing commit history, branches, contributors and release history are retained following the repository transfer.
+
 ## 0.23.0 (December 2026)
 
 The app takes on the colours of its logo.
@@ -17,7 +31,7 @@ Nothing to do: learners, progress, classes and PINs are all kept.
 
 ## 0.22.0 (December 2026)
 
-Open standards: the formats ARC<sub>x</sub> reads and writes are written down as versioned specifications, the skill map exports as CASE, and answers export as xAPI.
+Open standards: the formats ARCx reads and writes are written down as versioned specifications, the skill map exports as CASE, and answers export as xAPI.
 
 ### Before you update
 
@@ -26,7 +40,7 @@ Open standards: the formats ARC<sub>x</sub> reads and writes are written down as
 
 ### What's new
 
-- **Specifications:** the formats ARC<sub>x</sub> reads and writes are now [written down](specs/README.md), each with its own version and a JSON Schema: class summaries and open data, the skill map, content packs, the misconception catalogue, and an xAPI profile for answers. CI checks every shipped file against its schema.
+- **Specifications:** the formats ARCx reads and writes are now [written down](specs/README.md), each with its own version and a JSON Schema: class summaries and open data, the skill map, content packs, the misconception catalogue, and an xAPI profile for answers. CI checks every shipped file against its schema.
 - **The skill map as CASE** (`python -m tools.case`), for curriculum tools. It passes 1EdTech's own CASE 1.0 and 1.1 schemas ([how it was checked](specs/skill-map/v1.md#checked-against-1edtechs-schemas)).
 - **Answers as xAPI statements** (`python -m tools.xapi`, run on the hub), for a learning record store or research. Learners appear only as a code made for that export. A real record store accepted them as xAPI 1.0.3 and 2.0 ([how it was checked](specs/xapi/v1.md#checked-with-a-learning-record-store)).
 
@@ -41,7 +55,7 @@ Nothing to do: learners, their progress, classes and PINs are all kept. Learners
 ### What's new
 
 - **Teacher home:** one card each for teaching, learners and classes; the class at a glance at the top ("7 learners · 3 practised in the last 7 days"), with the switch for which class's cards this device shows; the whole learner list; and the new-card form folded behind **+ Make a learner card**. It fits a phone screen.
-- **Forgotten PIN:** close ARC<sub>x</sub> and run `arcx --reset-pins`, then choose new PINs. Learners are kept. Tablets are switched off until then: tick **Let tablets and phones connect** again.
+- **Forgotten PIN:** close ARCx and run `arcx --reset-pins`, then choose new PINs. Learners are kept. Tablets are switched off until then: tick **Let tablets and phones connect** again.
 - **Classes screen:** make a class for each class on the hub, rename one, set its grade, or delete an empty one (under **For teachers and parents**). Before, every learner was in "My class". A learner can move to another class from their row on **Learners and their pictures**, keeping their progress.
 - **Welcome back:** each session after the first starts with a short hello: the child's animal, their stars, the warm-up and today's skill, read aloud. One tap starts the lesson.
 - **Open data:** whoever runs the hub can download a year of weekly class totals as a file to publish (**School usage**, then **Download open data**): no names or ids, and nothing that counts fewer than 5 learners. It works with sending to the county switched off.
@@ -52,11 +66,11 @@ Nothing to do: learners, their progress, classes and PINs are all kept. Learners
 
 ## 0.20.0 (December 2026)
 
-A big release: ARC<sub>x</sub> becomes a school system. One computer, or a Raspberry Pi 5, serves a whole class on its own Wi-Fi, with sign-in for every child and grown-up, term assessments, content packs, home practice and an optional county dashboard.
+A big release: ARCx becomes a school system. One computer, or a Raspberry Pi 5, serves a whole class on its own Wi-Fi, with sign-in for every child and grown-up, term assessments, content packs, home practice and an optional county dashboard.
 
 ### Before you update
 
-Read this first if ARC<sub>x</sub> is already in use. Learners' progress is kept.
+Read this first if ARCx is already in use. Learners' progress is kept.
 
 - **Learners will be deleted on 1 January unless you keep their class.** New: at the end of a class's school year, its learners are deleted (the empty class stays). Existing classes are given this school year, 2026, so **their learners are deleted on 1 January 2027**. To keep them, a teacher opens **Class progress** and presses **Keep the class** (from 1 October the screen warns). To turn this off for the whole computer, set `ARCX_RETENTION=false`. See [Child safety](CHILD_SAFETY.md).
 - **Every learner gets 3 secret pictures** to sign in with, chosen at random when you update. Children can't start a lesson until a grown-up shows them theirs: under **For teachers and parents → Learners and their pictures**, or **Print the cards** to hand out.
@@ -80,8 +94,8 @@ Read this first if ARC<sub>x</sub> is already in use. Learners' progress is kept
 
 ### For whoever runs the hub
 
-- **A laptop as the hub:** tick **Let tablets and phones connect** under **This computer**, reopen ARC<sub>x</sub>, and tablets on the same Wi-Fi or the laptop's hotspot open the address it shows. ([Running a hub](guides/hub-runner.md#a-laptop-or-desktop-as-the-hub))
-- **A Raspberry Pi 5 as the hub:** a card image with its own Wi-Fi, a sign-in page that opens ARC<sub>x</sub>, an encrypted data partition and a system that survives power cuts. Not yet tested on a real Pi. ([Hub image](HUB_IMAGE.md))
+- **A laptop as the hub:** tick **Let tablets and phones connect** under **This computer**, reopen ARCx, and tablets on the same Wi-Fi or the laptop's hotspot open the address it shows. ([Running a hub](guides/hub-runner.md#a-laptop-or-desktop-as-the-hub))
+- **A Raspberry Pi 5 as the hub:** a card image with its own Wi-Fi, a sign-in page that opens ARCx, an encrypted data partition and a system that survives power cuts. Not yet tested on a real Pi. ([Hub image](HUB_IMAGE.md))
 - **Optional HTTPS**, so phones can keep the app and open it offline.
 - **Content packs:** new stories, feedback lines, mistake wording, recordings and app updates from signed packs, by USB stick, with no internet. Roll back to the one before. ([Packs](PACKS.md))
 - **Hub health** (storage, battery, uptime, last export) and **School usage** per class per week.
