@@ -6,7 +6,7 @@
   "prefLabel": { "en": "ARCx answers" },
   "definition": { "en": "How ARCx, an offline maths tutor for Kenyan Lower Primary (Grades 1-3), records a learner's answer to a practice or placement problem. Learners are identified only by a code made for each export." },
   "seeAlso": "https://arcx.readthedocs.io/en/stable/specs/xapi/v1/",
-  "author": { "type": "Organization", "name": "ARCx contributors", "url": "https://github.com/snipher-marube/arcx" },
+  "author": { "type": "Organization", "name": "ARCx contributors", "url": "https://github.com/Blooming-World-International/arcx" },
   "versions": [
     { "id": "https://arcx.readthedocs.io/en/stable/specs/xapi/v1/", "generatedAtTime": "2026-12-12T00:00:00Z" }
   ],

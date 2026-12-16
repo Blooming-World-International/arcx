@@ -24,7 +24,7 @@ from dataclasses import dataclass
 from config import settings
 from version import VERSION
 
-REPO = "snipher-marube/arcx"
+REPO = "Blooming-World-International/arcx"
 LATEST_URL = f"https://github.com/{REPO}/releases/latest"
 _TAG = re.compile(r"/releases/tag/v(\d+\.\d+\.\d+)$")
 
