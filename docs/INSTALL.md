@@ -89,7 +89,7 @@ What wasn't measured: this laptop's cores are fast even when fewer are used, so 
 - **Windows:** open **ARC<sub>x</sub> - Measure this computer** from the Start menu.
 - **Linux:** run `arcx --benchmark` in a terminal.
 
-A black window shows the report between two dashed lines. Please send it to the ARC<sub>x</sub> team (on [GitHub](https://github.com/snipher-marube/arcx/issues)), especially from older laptops: it helps us say which computers work. Without the AI it still reports the processor and memory.
+A black window shows the report between two dashed lines. Please send it to the ARC<sub>x</sub> team (on [GitHub](https://github.com/Blooming-World-International/arcx/issues)), especially from older laptops: it helps us say which computers work. Without the AI it still reports the processor and memory.
 
 **If a computer is too slow or short of memory:** close other programs first. Everything except the AI extras works [without the AI](#without-the-ai), so on a very old computer, leave Ollama out (or uninstall it). Lessons, Teach the class, worksheets and the station timer all still work.
 
@@ -127,7 +127,7 @@ When ARC<sub>x</sub> starts on a computer with internet, it checks whether a new
 - **Windows:** click **Update now**. The tutor downloads the new version, checks the file is genuine and undamaged, then closes and opens again by itself in a minute or two. Keep the browser page open: it reloads when the new version is ready. Learners should stop for that minute. If the internet drops, click **Update now** again: the download carries on from where it stopped.
 - **Linux:** download the new `.deb` from the link and run the `sudo apt install` command shown.
 
-You can also update by hand: download the new installer from the [latest release](https://github.com/snipher-marube/arcx/releases/latest) and install it over the old one, the same way as above. Close ARC<sub>x</sub> first.
+You can also update by hand: download the new installer from the [latest release](https://github.com/Blooming-World-International/arcx/releases/latest) and install it over the old one, the same way as above. Close ARC<sub>x</sub> first.
 
 The check sends nothing about learners: it only asks GitHub for the latest version. To turn it off, set `ARCX_UPDATE_CHECK` to `0` (Windows: `setx ARCX_UPDATE_CHECK 0` in PowerShell; Linux: start it with `ARCX_UPDATE_CHECK=0 arcx`).
 
@@ -162,4 +162,4 @@ The AI is also slower while other big programs (browsers with many tabs, video p
 
 **Can tablets in the classroom connect to it?** Yes, in hub mode. Out of the box the tutor only accepts connections from the same computer. Under **For teachers and parents → This computer**, tick **Let tablets and phones connect** and reopen ARC<sub>x</sub>. Then open the address it shows on each tablet ([A laptop as the hub](guides/hub-runner.md#a-laptop-or-desktop-as-the-hub)). By hand, the same is a grown-ups PIN and `ARCX_HOST=0.0.0.0`. Without a PIN, hub mode refuses to start. Use it only on a network you trust, such as the school's own Wi-Fi. Details are in "Other devices" in [SETUP.md](SETUP.md#run-the-tutor-as-one-app), and how many learners one computer can serve is [above](#how-many-learners-one-computer-can-serve).
 
-Still stuck? [Open an issue](https://github.com/snipher-marube/arcx/issues) and copy in what the black window says.
+Still stuck? [Open an issue](https://github.com/Blooming-World-International/arcx/issues) and copy in what the black window says.

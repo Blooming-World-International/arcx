@@ -4,15 +4,15 @@ How to build the installers and publish a new version. This is for maintainers. 
 
 ## What a release is
 
-A GitHub Release with two installers, both built by the [Release workflow](https://github.com/snipher-marube/arcx/blob/main/.github/workflows/release.yml):
+A GitHub Release with two installers, both built by the [Release workflow](https://github.com/Blooming-World-International/arcx/blob/main/.github/workflows/release.yml):
 
 | File | For | Built with |
 | --- | --- | --- |
-| `ARCxSetup-<version>.exe` | Windows 10/11, 64-bit | PyInstaller + [Inno Setup](https://jrsoftware.org/isinfo.php) ([`packaging/windows/arcx.iss`](https://github.com/snipher-marube/arcx/blob/main/packaging/windows/arcx.iss)) |
-| `arcx_<version>_amd64.deb` | Ubuntu, Debian, Mint, 64-bit | PyInstaller + `dpkg-deb` ([`packaging/linux/build-deb.sh`](https://github.com/snipher-marube/arcx/blob/main/packaging/linux/build-deb.sh)) |
+| `ARCxSetup-<version>.exe` | Windows 10/11, 64-bit | PyInstaller + [Inno Setup](https://jrsoftware.org/isinfo.php) ([`packaging/windows/arcx.iss`](https://github.com/Blooming-World-International/arcx/blob/main/packaging/windows/arcx.iss)) |
+| `arcx_<version>_amd64.deb` | Ubuntu, Debian, Mint, 64-bit | PyInstaller + `dpkg-deb` ([`packaging/linux/build-deb.sh`](https://github.com/Blooming-World-International/arcx/blob/main/packaging/linux/build-deb.sh)) |
 | `arcx-hub-<version>.img.xz` | Raspberry Pi 5 hub card image ([Hub image](HUB_IMAGE.md)) | arm64 `.deb` + pi-gen (`hub-image.yml`, called by the release) |
 
-Both contain the same thing: a PyInstaller bundle ([`packaging/arcx.spec`](https://github.com/snipher-marube/arcx/blob/main/packaging/arcx.spec)) of the backend, the built web app and the skill files, started by [`backend/launcher.py`](https://github.com/snipher-marube/arcx/blob/main/backend/launcher.py). Neither contains Ollama or the model:
+Both contain the same thing: a PyInstaller bundle ([`packaging/arcx.spec`](https://github.com/Blooming-World-International/arcx/blob/main/packaging/arcx.spec)) of the backend, the built web app and the skill files, started by [`backend/launcher.py`](https://github.com/Blooming-World-International/arcx/blob/main/backend/launcher.py). Neither contains Ollama or the model:
 
 - The installer installs **Ollama** if it's missing (Windows: downloads `OllamaSetup.exe`; Linux: the `postinst` script runs Ollama's `install.sh`). A failure doesn't stop the install.
 - The launcher downloads the **model** (`OLLAMA_MODEL`) on first start, in the background.
@@ -35,7 +35,7 @@ The release also has a **`SHA256SUMS`** file with both installers' checksums. "U
 
    The workflow refuses a tag that doesn't match `pyproject.toml`, so a typo fails early instead of publishing a wrong version.
 6. **Watch the run:** `gh run watch` or the Actions tab. It builds both installers, installs each one on a clean runner and checks that the tutor starts, builds the Raspberry Pi 5 hub image, then publishes the release. This usually takes 15 to 25 minutes (the image takes longest).
-7. **Edit the release notes.** `--generate-notes` lists the merged PRs only. Add the install steps for users at the top (copy them from the [v0.1.0 notes](https://github.com/snipher-marube/arcx/releases/tag/v0.1.0) and change the file names), plus the "What's new" section for this version from [CHANGELOG.md](CHANGELOG.md), "Before you update" first:
+7. **Edit the release notes.** `--generate-notes` lists the merged PRs only. Add the install steps for users at the top (copy them from the [v0.1.0 notes](https://github.com/Blooming-World-International/arcx/releases/tag/v0.1.0) and change the file names), plus the "What's new" section for this version from [CHANGELOG.md](CHANGELOG.md), "Before you update" first:
 
    ```bash
    gh release edit v0.2.0 --notes-file notes.md

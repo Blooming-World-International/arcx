@@ -36,8 +36,8 @@ cat > "$STAGE/DEBIAN/control" <<CONTROL
 Package: arcx
 Version: $VERSION
 Architecture: $ARCH
-Maintainer: ARCx contributors <https://github.com/snipher-marube/arcx>
-Homepage: https://github.com/snipher-marube/arcx
+Maintainer: ARCx contributors <https://github.com/Blooming-World-International/arcx>
+Homepage: https://github.com/Blooming-World-International/arcx
 Section: education
 Priority: optional
 Installed-Size: $SIZE

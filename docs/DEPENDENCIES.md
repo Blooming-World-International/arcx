@@ -1,6 +1,6 @@
 # Dependencies and licences
 
-Everything ARC<sub>x</sub> uses, and the licence each comes under. ARC<sub>x</sub>'s own code is MIT ([LICENSE](https://github.com/snipher-marube/arcx/blob/main/LICENSE)); its learning content and documentation are CC BY 4.0 ([CONTENT_LICENSE](https://github.com/snipher-marube/arcx/blob/main/CONTENT_LICENSE)). All the dependencies below are open source, and all their licences allow ARC<sub>x</sub> to be used, changed and shared freely.
+Everything ARC<sub>x</sub> uses, and the licence each comes under. ARC<sub>x</sub>'s own code is MIT ([LICENSE](https://github.com/Blooming-World-International/arcx/blob/main/LICENSE)); its learning content and documentation are CC BY 4.0 ([CONTENT_LICENSE](https://github.com/Blooming-World-International/arcx/blob/main/CONTENT_LICENSE)). All the dependencies below are open source, and all their licences allow ARC<sub>x</sub> to be used, changed and shared freely.
 
 Versions are those locked on `main` (`backend/uv.lock`, `county/uv.lock`, `frontend/package-lock.json`); the lock files are the exact record.
 

@@ -1,6 +1,6 @@
 # What's new
 
-Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/snipher-marube/arcx/releases).
+Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
 ## 0.23.0 (December 2026)
 
@@ -101,4 +101,4 @@ Read this first if ARC<sub>x</sub> is already in use. Learners' progress is kept
 
 ## 0.19.1 and earlier
 
-See the [releases page](https://github.com/snipher-marube/arcx/releases).
+See the [releases page](https://github.com/Blooming-World-International/arcx/releases).

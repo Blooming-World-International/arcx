@@ -10,8 +10,8 @@ Many Kenyan schools and homes have little or no internet. ARC<sub>x</sub> runs e
 
 It isn't just a chatbot. A **teaching engine** written in code decides what each child should learn next, gives problems with answers it has worked out itself, spots the specific mistake a child makes, and gives hints instead of answers. A small local AI model (through [Ollama](https://ollama.com)) helps with the language: child-friendly wording, Kenyan stories and encouragement.
 
-[Download for Windows](https://github.com/snipher-marube/arcx/releases/latest/download/ARCxSetup.exe){ .md-button .md-button--primary }
-[Download for Linux](https://github.com/snipher-marube/arcx/releases/latest/download/arcx_amd64.deb){ .md-button .md-button--primary }
+[Download for Windows](https://github.com/Blooming-World-International/arcx/releases/latest/download/ARCxSetup.exe){ .md-button .md-button--primary }
+[Download for Linux](https://github.com/Blooming-World-International/arcx/releases/latest/download/arcx_amd64.deb){ .md-button .md-button--primary }
 [Raspberry Pi 5 and more](DOWNLOAD.md){ .md-button }
 
 ## Where to start
@@ -46,7 +46,7 @@ Each kind of user has a short guide: **[Who uses what](WHO_USES_WHAT.md)**.
 
 ## Get involved
 
-You don't have to write code to help: teachers, parents, designers and translators are all needed. Start with the [contributing guide](https://github.com/snipher-marube/arcx/blob/main/CONTRIBUTING.md) and the [Roadmap](ROADMAP.md).
+You don't have to write code to help: teachers, parents, designers and translators are all needed. Start with the [contributing guide](https://github.com/Blooming-World-International/arcx/blob/main/CONTRIBUTING.md) and the [Roadmap](ROADMAP.md).
 
 *This project is community-built and is not affiliated with or endorsed by the Kenya Institute of Curriculum Development (KICD) or the Ministry of Education.*
 

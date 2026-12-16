@@ -1,0 +1,2067 @@
+{
+  "CFDocument": {
+    "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
+    "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d",
+    "creator": "ARCx contributors",
+    "title": "ARCx skill map: Lower Primary mathematics (Kenya CBE, Grades 1-3)",
+    "description": "The small, ordered skills ARCx teaches, aligned to Kenya's Competency Based Education (CBE) curriculum for Lower Primary mathematics.",
+    "officialSourceURL": "https://arcx.readthedocs.io/en/stable/specs/skill-map/v1/",
+    "subject": [
+      "Mathematics"
+    ],
+    "language": "en",
+    "version": "0.23.0",
+    "adoptionStatus": "Draft",
+    "notes": "Community-built; not affiliated with or endorsed by KICD.",
+    "licenseURI": {
+      "title": "CC BY 4.0",
+      "identifier": "bbca8ef4-dab8-52c2-828e-c8ae7aa23121",
+      "uri": "urn:uuid:bbca8ef4-dab8-52c2-828e-c8ae7aa23121"
+    },
+    "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+  },
+  "CFItems": [
+    {
+      "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+      "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2",
+      "fullStatement": "Numbers",
+      "humanCodingScheme": "numbers",
+      "CFItemType": "Strand",
+      "CFItemTypeURI": {
+        "title": "Strand",
+        "identifier": "5c303c15-3255-530c-b112-ba9db15064bc",
+        "uri": "urn:uuid:5c303c15-3255-530c-b112-ba9db15064bc"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+      "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86",
+      "fullStatement": "Whole numbers",
+      "humanCodingScheme": "whole-numbers",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+      "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce",
+      "fullStatement": "Count objects to 20: Count a group of objects one by one, saying one number for each object, and know that the last number said is how many there are.",
+      "humanCodingScheme": "count-to-20",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+      "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d",
+      "fullStatement": "Count and read numbers to 100: Count forwards and backwards to 100, read and write numbers to 100, and say the number that comes before or after.",
+      "humanCodingScheme": "count-to-100",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+      "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d",
+      "fullStatement": "Tens and ones: Understand that a two-digit number is made of tens and ones, for example 34 is 3 tens and 4 ones.",
+      "humanCodingScheme": "place-value-tens-ones",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+      "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c",
+      "fullStatement": "Addition",
+      "humanCodingScheme": "addition",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+      "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11",
+      "fullStatement": "Add within 10: Put two small groups together and find how many there are altogether, first by counting all the objects, then by counting on.",
+      "humanCodingScheme": "add-within-10",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
+      "uri": "urn:uuid:e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
+      "fullStatement": "Make 10: Know the pairs of numbers that add up to 10 (number bonds to 10), for example 7 and 3, using a ten-frame.",
+      "humanCodingScheme": "make-10",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+      "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af",
+      "fullStatement": "Add within 20: Add two numbers with a total up to 20, using strategies such as counting on from the bigger number and making 10 first (8 + 5 = 8 + 2 + 3).",
+      "humanCodingScheme": "add-within-20",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+      "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18",
+      "fullStatement": "Add tens: Add whole tens, using the fact that 3 tens + 4 tens = 7 tens, so 30 + 40 = 70.",
+      "humanCodingScheme": "add-tens",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+      "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72",
+      "fullStatement": "Add within 100 without regrouping: Add two-digit numbers where the ones add up to 9 or less, adding the tens and the ones separately (23 + 14 = 37).",
+      "humanCodingScheme": "add-within-100-no-regrouping",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
+      "uri": "urn:uuid:ff8459d4-e8a4-51b6-8f52-df285a7332f1",
+      "fullStatement": "Add within 100 with regrouping: Add two-digit numbers where the ones add up to 10 or more, exchanging 10 ones for 1 ten (27 + 15 = 42).",
+      "humanCodingScheme": "add-within-100-with-regrouping",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+      "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a",
+      "fullStatement": "Subtraction",
+      "humanCodingScheme": "subtraction",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+      "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418",
+      "fullStatement": "Subtract within 10: Take some away from a small group and find how many are left, first by crossing out objects, then by counting back.",
+      "humanCodingScheme": "subtract-within-10",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+      "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750",
+      "fullStatement": "Subtract within 20: Subtract a single-digit number from a teen number, going back through 10 (13 \u2212 5: take 3 to get to 10, then take 2 more to get 8).",
+      "humanCodingScheme": "subtract-within-20",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+      "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+      "fullStatement": "Subtract tens: Subtract whole tens, using the fact that 7 tens \u2212 3 tens = 4 tens, so 70 \u2212 30 = 40.",
+      "humanCodingScheme": "subtract-tens",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+      "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+      "fullStatement": "Subtract within 100 without regrouping: Subtract two-digit numbers where there are enough ones to take away, taking away the tens and the ones separately (58 \u2212 23 = 35).",
+      "humanCodingScheme": "subtract-within-100-no-regrouping",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
+      "uri": "urn:uuid:dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
+      "fullStatement": "Subtract within 100 with regrouping: Subtract two-digit numbers where there aren't enough ones, breaking 1 ten into 10 ones first (52 \u2212 17 = 35).",
+      "humanCodingScheme": "subtract-within-100-with-regrouping",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
+      "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c",
+      "fullStatement": "Fractions",
+      "humanCodingScheme": "fractions",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+      "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563",
+      "fullStatement": "Find half of a number: Share a group of things into 2 equal groups and say how many are in one group: half. Knows half is sharing equally, not taking 2 away, and that half of 8 is 4 because 4 and 4 make 8 (a double).",
+      "humanCodingScheme": "halves",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+      "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+      "fullStatement": "Halves and quarters of a shape: Look at a shape cut into parts and say whether the parts are halves (2 equal parts), quarters (4 equal parts) or not equal at all. Knows that 2 pieces are only halves when they are the same size. Answered by tapping.",
+      "humanCodingScheme": "equal-parts",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "d194b753-2d1a-54ca-9f39-2cce5d24495d",
+      "uri": "urn:uuid:d194b753-2d1a-54ca-9f39-2cce5d24495d",
+      "fullStatement": "Find a half or a quarter: Share into 4 equal groups to find one quarter, or find half and then half again. Tells a half from a quarter: a quarter is smaller, because the group is shared among more.",
+      "humanCodingScheme": "halves-and-quarters",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
+      "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e",
+      "fullStatement": "Patterns",
+      "humanCodingScheme": "patterns",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+      "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+      "fullStatement": "Number patterns: Find the missing number in a pattern that counts up in 2s, 5s or 10s, by working out how much it grows each time.",
+      "humanCodingScheme": "number-patterns",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "d8c25369-7237-5c27-aa8b-529575a91707",
+      "uri": "urn:uuid:d8c25369-7237-5c27-aa8b-529575a91707",
+      "fullStatement": "Number patterns up and down: Find the missing number in a pattern that counts up or down in 2s, 3s, 4s, 5s, 10s, 50s or 100s, up to 1000. Notices whether the numbers get bigger or smaller before working it out.",
+      "humanCodingScheme": "number-patterns-up-and-down",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
+      "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044",
+      "fullStatement": "Measurement",
+      "humanCodingScheme": "measurement",
+      "CFItemType": "Strand",
+      "CFItemTypeURI": {
+        "title": "Strand",
+        "identifier": "5c303c15-3255-530c-b112-ba9db15064bc",
+        "uri": "urn:uuid:5c303c15-3255-530c-b112-ba9db15064bc"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
+      "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013",
+      "fullStatement": "Money",
+      "humanCodingScheme": "money",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
+      "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f",
+      "fullStatement": "Count Kenyan coins: Know the KSh 1, KSh 5 and KSh 10 coins, and find how much money a few coins make by starting with the biggest coin and counting on (KSh 10, KSh 5 and two KSh 1 coins make KSh 17).",
+      "humanCodingScheme": "count-coins",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+      "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0",
+      "fullStatement": "Count coins and notes to KSh 100: Know the KSh 20 coin and the KSh 50 note too, and find amounts up to KSh 100 by starting with the biggest and counting on: in tens, then fives, then ones (KSh 50, KSh 20, KSh 10 and two KSh 1 coins make KSh 82).",
+      "humanCodingScheme": "count-money-to-100",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
+      "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30",
+      "fullStatement": "Buying and giving change: Pay for something with one coin or note and find the change by counting up from the price, like a shopkeeper: a KSh 37 book paid with KSh 100 is 3 up to KSh 40, then 60 up to KSh 100, so the change is KSh 63.",
+      "humanCodingScheme": "give-change",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+      "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+      "fullStatement": "Time",
+      "humanCodingScheme": "time",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
+      "uri": "urn:uuid:f3af943e-e13e-59f7-87fe-ca70bf34425c",
+      "fullStatement": "Days of the week: Say the seven days of the week in order, Monday to Sunday, and know the day that comes just before or just after any day. Answered by tapping a day.",
+      "humanCodingScheme": "days-of-week",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+      "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e",
+      "fullStatement": "Tell the time to the hour and half hour: Read a clock face: the short hand shows the hour and the long hand shows the minutes. Long hand on 12 is \"o'clock\"; long hand on 6 is \"half past\", with the short hand just past the hour.",
+      "humanCodingScheme": "tell-time-hour-half",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
+      "uri": "urn:uuid:ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
+      "fullStatement": "Tell the time to the quarter hour: Read quarter past and quarter to. Long hand on 3 is \"quarter past\" the hour the short hand has just passed; long hand on 9 is \"quarter to\" the hour the short hand is nearly at.",
+      "humanCodingScheme": "tell-time-quarters",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e670f653-3b94-55e3-80ef-f3a581c1f809",
+      "uri": "urn:uuid:e670f653-3b94-55e3-80ef-f3a581c1f809",
+      "fullStatement": "How many hours from one time to another: Find how long something lasts in whole hours by counting on one hour at a time, going past 12 o'clock when needed (8 o'clock to 1 o'clock is 4 hours to 12 o'clock, then 1 more: 5 hours).",
+      "humanCodingScheme": "time-durations",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "a1662795-8b3d-50d2-9c8e-4d38beae51a8",
+      "uri": "urn:uuid:a1662795-8b3d-50d2-9c8e-4d38beae51a8",
+      "fullStatement": "Geometry",
+      "humanCodingScheme": "geometry",
+      "CFItemType": "Strand",
+      "CFItemTypeURI": {
+        "title": "Strand",
+        "identifier": "5c303c15-3255-530c-b112-ba9db15064bc",
+        "uri": "urn:uuid:5c303c15-3255-530c-b112-ba9db15064bc"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+      "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5",
+      "fullStatement": "Shapes",
+      "humanCodingScheme": "shapes",
+      "CFItemType": "Sub-strand",
+      "CFItemTypeURI": {
+        "title": "Sub-strand",
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571"
+      },
+      "educationLevel": [
+        "01",
+        "02",
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+      "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d",
+      "fullStatement": "Name flat shapes: Know a circle, a triangle, a square and a rectangle by their sides and corners, whatever their size and however they are turned. A triangle pointing down is still a triangle. Answered by tapping the shape's name.",
+      "humanCodingScheme": "name-shapes",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+      "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+      "fullStatement": "Count sides and corners: Count the straight sides or the corners of a flat shape, going round once without counting the first one twice. A circle has none. Shapes include the pentagon and hexagon, so counting matters more than knowing the name.",
+      "humanCodingScheme": "count-sides-corners",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+      "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+      "fullStatement": "Straight and curved lines: Tell straight lines from curved ones in a picture of several lines, and count one kind. A straight line doesn't bend; a curved line does.",
+      "humanCodingScheme": "lines",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
+      "uri": "urn:uuid:c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
+      "fullStatement": "Describe shapes by sides and corners: Name a shape from what it is like: how many straight sides and corners, and whether its sides are the same length. Tells a square from a rectangle and a pentagon from a hexagon. Answered by tapping the name.",
+      "humanCodingScheme": "describe-shapes",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "03"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    }
+  ],
+  "CFAssociations": [
+    {
+      "identifier": "641d9fed-7d43-5988-8dbc-e9c53c4bd671",
+      "uri": "urn:uuid:641d9fed-7d43-5988-8dbc-e9c53c4bd671",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "destinationNodeURI": {
+        "title": "ARCx skill map: Lower Primary mathematics (Kenya CBE, Grades 1-3)",
+        "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
+        "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "90815ae8-f42a-5bb8-8c04-9ca021edc211",
+      "uri": "urn:uuid:90815ae8-f42a-5bb8-8c04-9ca021edc211",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Whole numbers",
+        "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+        "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
+      },
+      "destinationNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "65ca5f22-eeb3-5dad-8170-4c14868d9de3",
+      "uri": "urn:uuid:65ca5f22-eeb3-5dad-8170-4c14868d9de3",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count objects to 20: Count a group of objects one by one, saying one number for each object, and know that the last number said is how many there are.",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "Whole numbers",
+        "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+        "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "a2f7240c-8a26-5024-9bdc-985b9c305478",
+      "uri": "urn:uuid:a2f7240c-8a26-5024-9bdc-985b9c305478",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count and read numbers to 100: Count forwards and backwards to 100, read and write numbers to 100, and say the number that comes before or after.",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "destinationNodeURI": {
+        "title": "Whole numbers",
+        "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+        "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "e0308eeb-c61d-5775-98ea-f01c198597ab",
+      "uri": "urn:uuid:e0308eeb-c61d-5775-98ea-f01c198597ab",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Tens and ones: Understand that a two-digit number is made of tens and ones, for example 34 is 3 tens and 4 ones.",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "destinationNodeURI": {
+        "title": "Whole numbers",
+        "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+        "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "0b32c9e5-bac4-59c6-9cb1-ed73bec8950d",
+      "uri": "urn:uuid:0b32c9e5-bac4-59c6-9cb1-ed73bec8950d",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "destinationNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "f91c9469-37ce-5a6c-9bbb-042df3f04c15",
+      "uri": "urn:uuid:f91c9469-37ce-5a6c-9bbb-042df3f04c15",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Add within 10: Put two small groups together and find how many there are altogether, first by counting all the objects, then by counting on.",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "e16ab078-58ad-5d5a-a354-d26e5a08894a",
+      "uri": "urn:uuid:e16ab078-58ad-5d5a-a354-d26e5a08894a",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Make 10: Know the pairs of numbers that add up to 10 (number bonds to 10), for example 7 and 3, using a ten-frame.",
+        "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
+        "uri": "urn:uuid:e64946b0-50e0-52b6-a7be-4e9ef6edb82d"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "b58b21a3-e641-5ba8-a745-172ffad07ebe",
+      "uri": "urn:uuid:b58b21a3-e641-5ba8-a745-172ffad07ebe",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Add within 20: Add two numbers with a total up to 20, using strategies such as counting on from the bigger number and making 10 first (8 + 5 = 8 + 2 + 3).",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "87b09b3d-0c1e-5be2-94eb-33bf5e7e9835",
+      "uri": "urn:uuid:87b09b3d-0c1e-5be2-94eb-33bf5e7e9835",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Add tens: Add whole tens, using the fact that 3 tens + 4 tens = 7 tens, so 30 + 40 = 70.",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 4
+    },
+    {
+      "identifier": "de84c6c4-a3c0-5f30-b5c6-d8212bbd98d7",
+      "uri": "urn:uuid:de84c6c4-a3c0-5f30-b5c6-d8212bbd98d7",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Add within 100 without regrouping: Add two-digit numbers where the ones add up to 9 or less, adding the tens and the ones separately (23 + 14 = 37).",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 5
+    },
+    {
+      "identifier": "1ff0bcbf-8514-52d4-af36-fefd0a6cd627",
+      "uri": "urn:uuid:1ff0bcbf-8514-52d4-af36-fefd0a6cd627",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Add within 100 with regrouping: Add two-digit numbers where the ones add up to 10 or more, exchanging 10 ones for 1 ten (27 + 15 = 42).",
+        "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
+        "uri": "urn:uuid:ff8459d4-e8a4-51b6-8f52-df285a7332f1"
+      },
+      "destinationNodeURI": {
+        "title": "Addition",
+        "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
+        "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 6
+    },
+    {
+      "identifier": "c6b57cb6-4330-56aa-8883-b940845017c2",
+      "uri": "urn:uuid:c6b57cb6-4330-56aa-8883-b940845017c2",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "destinationNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "e82207ad-e19e-5d07-b007-262e9e62faeb",
+      "uri": "urn:uuid:e82207ad-e19e-5d07-b007-262e9e62faeb",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtract within 10: Take some away from a small group and find how many are left, first by crossing out objects, then by counting back.",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "destinationNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "f0e8d56c-b187-5896-9f90-6593f99427f3",
+      "uri": "urn:uuid:f0e8d56c-b187-5896-9f90-6593f99427f3",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtract within 20: Subtract a single-digit number from a teen number, going back through 10 (13 \u2212 5: take 3 to get to 10, then take 2 more to get 8).",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "destinationNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "4db234d0-6842-56c7-b220-9e4a06f03d60",
+      "uri": "urn:uuid:4db234d0-6842-56c7-b220-9e4a06f03d60",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtract tens: Subtract whole tens, using the fact that 7 tens \u2212 3 tens = 4 tens, so 70 \u2212 30 = 40.",
+        "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+        "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
+      },
+      "destinationNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "6e44bac6-77c6-5097-bafa-9d456f09ff67",
+      "uri": "urn:uuid:6e44bac6-77c6-5097-bafa-9d456f09ff67",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtract within 100 without regrouping: Subtract two-digit numbers where there are enough ones to take away, taking away the tens and the ones separately (58 \u2212 23 = 35).",
+        "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+        "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
+      },
+      "destinationNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 4
+    },
+    {
+      "identifier": "d7a553c3-3e39-515e-b442-a641a5e9cca6",
+      "uri": "urn:uuid:d7a553c3-3e39-515e-b442-a641a5e9cca6",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Subtract within 100 with regrouping: Subtract two-digit numbers where there aren't enough ones, breaking 1 ten into 10 ones first (52 \u2212 17 = 35).",
+        "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
+        "uri": "urn:uuid:dfa2ef68-76ae-5b1f-b3c6-8a9653b41178"
+      },
+      "destinationNodeURI": {
+        "title": "Subtraction",
+        "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
+        "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 5
+    },
+    {
+      "identifier": "9bfb489d-273d-547f-8762-c1762bfd00bf",
+      "uri": "urn:uuid:9bfb489d-273d-547f-8762-c1762bfd00bf",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Fractions",
+        "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
+        "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
+      },
+      "destinationNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 4
+    },
+    {
+      "identifier": "5359061c-9986-51c1-8fab-346ae9a6ec12",
+      "uri": "urn:uuid:5359061c-9986-51c1-8fab-346ae9a6ec12",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Find half of a number: Share a group of things into 2 equal groups and say how many are in one group: half. Knows half is sharing equally, not taking 2 away, and that half of 8 is 4 because 4 and 4 make 8 (a double).",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "destinationNodeURI": {
+        "title": "Fractions",
+        "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
+        "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "1eb1ee6a-bafb-5e8f-9b5b-bde1905ce277",
+      "uri": "urn:uuid:1eb1ee6a-bafb-5e8f-9b5b-bde1905ce277",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Halves and quarters of a shape: Look at a shape cut into parts and say whether the parts are halves (2 equal parts), quarters (4 equal parts) or not equal at all. Knows that 2 pieces are only halves when they are the same size. Answered by tapping.",
+        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
+      },
+      "destinationNodeURI": {
+        "title": "Fractions",
+        "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
+        "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "ad5afbe6-c692-5a71-8f58-0ae95bba2b0b",
+      "uri": "urn:uuid:ad5afbe6-c692-5a71-8f58-0ae95bba2b0b",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Find a half or a quarter: Share into 4 equal groups to find one quarter, or find half and then half again. Tells a half from a quarter: a quarter is smaller, because the group is shared among more.",
+        "identifier": "d194b753-2d1a-54ca-9f39-2cce5d24495d",
+        "uri": "urn:uuid:d194b753-2d1a-54ca-9f39-2cce5d24495d"
+      },
+      "destinationNodeURI": {
+        "title": "Fractions",
+        "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
+        "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "51656c8e-3d70-5538-972e-713e8885bffb",
+      "uri": "urn:uuid:51656c8e-3d70-5538-972e-713e8885bffb",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Patterns",
+        "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
+        "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e"
+      },
+      "destinationNodeURI": {
+        "title": "Numbers",
+        "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
+        "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 5
+    },
+    {
+      "identifier": "8f819d2e-d72c-56ad-92dd-aa3679c45d7d",
+      "uri": "urn:uuid:8f819d2e-d72c-56ad-92dd-aa3679c45d7d",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Number patterns: Find the missing number in a pattern that counts up in 2s, 5s or 10s, by working out how much it grows each time.",
+        "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+        "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785"
+      },
+      "destinationNodeURI": {
+        "title": "Patterns",
+        "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
+        "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "a827a443-04ad-5579-91f0-8759ab3c88b3",
+      "uri": "urn:uuid:a827a443-04ad-5579-91f0-8759ab3c88b3",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Number patterns up and down: Find the missing number in a pattern that counts up or down in 2s, 3s, 4s, 5s, 10s, 50s or 100s, up to 1000. Notices whether the numbers get bigger or smaller before working it out.",
+        "identifier": "d8c25369-7237-5c27-aa8b-529575a91707",
+        "uri": "urn:uuid:d8c25369-7237-5c27-aa8b-529575a91707"
+      },
+      "destinationNodeURI": {
+        "title": "Patterns",
+        "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
+        "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "231eba0a-3d88-5f50-a448-1ef0ac3da8ec",
+      "uri": "urn:uuid:231eba0a-3d88-5f50-a448-1ef0ac3da8ec",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Measurement",
+        "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
+        "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044"
+      },
+      "destinationNodeURI": {
+        "title": "ARCx skill map: Lower Primary mathematics (Kenya CBE, Grades 1-3)",
+        "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
+        "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "6fafec21-dfba-5694-9259-6ed5d61d15cc",
+      "uri": "urn:uuid:6fafec21-dfba-5694-9259-6ed5d61d15cc",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Money",
+        "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
+        "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
+      },
+      "destinationNodeURI": {
+        "title": "Measurement",
+        "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
+        "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "01acb0ee-11cd-55d4-ac49-3aa205a8be6c",
+      "uri": "urn:uuid:01acb0ee-11cd-55d4-ac49-3aa205a8be6c",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count Kenyan coins: Know the KSh 1, KSh 5 and KSh 10 coins, and find how much money a few coins make by starting with the biggest coin and counting on (KSh 10, KSh 5 and two KSh 1 coins make KSh 17).",
+        "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
+        "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
+      },
+      "destinationNodeURI": {
+        "title": "Money",
+        "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
+        "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "93c1460d-987e-576b-9a11-7969927852fc",
+      "uri": "urn:uuid:93c1460d-987e-576b-9a11-7969927852fc",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count coins and notes to KSh 100: Know the KSh 20 coin and the KSh 50 note too, and find amounts up to KSh 100 by starting with the biggest and counting on: in tens, then fives, then ones (KSh 50, KSh 20, KSh 10 and two KSh 1 coins make KSh 82).",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "destinationNodeURI": {
+        "title": "Money",
+        "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
+        "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "a74c345d-0f0f-523f-9d19-2f3df4fdb555",
+      "uri": "urn:uuid:a74c345d-0f0f-523f-9d19-2f3df4fdb555",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Buying and giving change: Pay for something with one coin or note and find the change by counting up from the price, like a shopkeeper: a KSh 37 book paid with KSh 100 is 3 up to KSh 40, then 60 up to KSh 100, so the change is KSh 63.",
+        "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
+        "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30"
+      },
+      "destinationNodeURI": {
+        "title": "Money",
+        "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
+        "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "d3eb6ee9-e8b6-53f9-aed3-ca817e5b378b",
+      "uri": "urn:uuid:d3eb6ee9-e8b6-53f9-aed3-ca817e5b378b",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "destinationNodeURI": {
+        "title": "Measurement",
+        "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
+        "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "54e4b92b-e88b-5e9a-9a13-5c5e93549251",
+      "uri": "urn:uuid:54e4b92b-e88b-5e9a-9a13-5c5e93549251",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Days of the week: Say the seven days of the week in order, Monday to Sunday, and know the day that comes just before or just after any day. Answered by tapping a day.",
+        "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
+        "uri": "urn:uuid:f3af943e-e13e-59f7-87fe-ca70bf34425c"
+      },
+      "destinationNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "c2e70b9a-a25f-547a-a3d1-bd523d104a37",
+      "uri": "urn:uuid:c2e70b9a-a25f-547a-a3d1-bd523d104a37",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Tell the time to the hour and half hour: Read a clock face: the short hand shows the hour and the long hand shows the minutes. Long hand on 12 is \"o'clock\"; long hand on 6 is \"half past\", with the short hand just past the hour.",
+        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+      },
+      "destinationNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "d8cf104b-f268-5ba1-b850-2bb0f37ff4e5",
+      "uri": "urn:uuid:d8cf104b-f268-5ba1-b850-2bb0f37ff4e5",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Tell the time to the quarter hour: Read quarter past and quarter to. Long hand on 3 is \"quarter past\" the hour the short hand has just passed; long hand on 9 is \"quarter to\" the hour the short hand is nearly at.",
+        "identifier": "ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
+        "uri": "urn:uuid:ceff0cc5-7074-5748-8ca6-8ddff4a9bab8"
+      },
+      "destinationNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "81762a50-f3a8-558f-9955-3c23e781e814",
+      "uri": "urn:uuid:81762a50-f3a8-558f-9955-3c23e781e814",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "How many hours from one time to another: Find how long something lasts in whole hours by counting on one hour at a time, going past 12 o'clock when needed (8 o'clock to 1 o'clock is 4 hours to 12 o'clock, then 1 more: 5 hours).",
+        "identifier": "e670f653-3b94-55e3-80ef-f3a581c1f809",
+        "uri": "urn:uuid:e670f653-3b94-55e3-80ef-f3a581c1f809"
+      },
+      "destinationNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 4
+    },
+    {
+      "identifier": "b9e6b03b-035a-5725-bbe7-2ab71218b889",
+      "uri": "urn:uuid:b9e6b03b-035a-5725-bbe7-2ab71218b889",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Geometry",
+        "identifier": "a1662795-8b3d-50d2-9c8e-4d38beae51a8",
+        "uri": "urn:uuid:a1662795-8b3d-50d2-9c8e-4d38beae51a8"
+      },
+      "destinationNodeURI": {
+        "title": "ARCx skill map: Lower Primary mathematics (Kenya CBE, Grades 1-3)",
+        "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
+        "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "05ff571a-8b01-56e0-896d-273af15bf73f",
+      "uri": "urn:uuid:05ff571a-8b01-56e0-896d-273af15bf73f",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "destinationNodeURI": {
+        "title": "Geometry",
+        "identifier": "a1662795-8b3d-50d2-9c8e-4d38beae51a8",
+        "uri": "urn:uuid:a1662795-8b3d-50d2-9c8e-4d38beae51a8"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "9878db24-de2b-5168-b7aa-c4892feb1f36",
+      "uri": "urn:uuid:9878db24-de2b-5168-b7aa-c4892feb1f36",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Name flat shapes: Know a circle, a triangle, a square and a rectangle by their sides and corners, whatever their size and however they are turned. A triangle pointing down is still a triangle. Answered by tapping the shape's name.",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 1
+    },
+    {
+      "identifier": "2ab4b515-c7f7-5a7a-94f5-34223a611910",
+      "uri": "urn:uuid:2ab4b515-c7f7-5a7a-94f5-34223a611910",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count sides and corners: Count the straight sides or the corners of a flat shape, going round once without counting the first one twice. A circle has none. Shapes include the pentagon and hexagon, so counting matters more than knowing the name.",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "destinationNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "ad961cfb-ee2b-586f-bda0-bc36d795aeea",
+      "uri": "urn:uuid:ad961cfb-ee2b-586f-bda0-bc36d795aeea",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Straight and curved lines: Tell straight lines from curved ones in a picture of several lines, and count one kind. A straight line doesn't bend; a curved line does.",
+        "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+        "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7"
+      },
+      "destinationNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 3
+    },
+    {
+      "identifier": "31aca4d2-e44c-5c43-a1d0-902cc8fb84d6",
+      "uri": "urn:uuid:31aca4d2-e44c-5c43-a1d0-902cc8fb84d6",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Describe shapes by sides and corners: Name a shape from what it is like: how many straight sides and corners, and whether its sides are the same length. Tells a square from a rectangle and a pentagon from a hexagon. Answered by tapping the name.",
+        "identifier": "c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
+        "uri": "urn:uuid:c2fa2335-4038-5247-9c3b-6b98a4f4d13c"
+      },
+      "destinationNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "sequenceNumber": 4
+    },
+    {
+      "identifier": "75f2aa76-e092-52f1-8712-b047ebe1c954",
+      "uri": "urn:uuid:75f2aa76-e092-52f1-8712-b047ebe1c954",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "2870a15b-fbd8-54b4-9193-ca93aa9aeb2a",
+      "uri": "urn:uuid:2870a15b-fbd8-54b4-9193-ca93aa9aeb2a",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "make-10",
+        "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
+        "uri": "urn:uuid:e64946b0-50e0-52b6-a7be-4e9ef6edb82d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b1999afd-f5e5-5e2a-85b9-e33e5875bf12",
+      "uri": "urn:uuid:b1999afd-f5e5-5e2a-85b9-e33e5875bf12",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "make-10",
+        "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
+        "uri": "urn:uuid:e64946b0-50e0-52b6-a7be-4e9ef6edb82d"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e82ee96f-9eb2-5e18-905f-016f2d13a4ed",
+      "uri": "urn:uuid:e82ee96f-9eb2-5e18-905f-016f2d13a4ed",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "count-coins",
+        "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
+        "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "5a34fc84-88bd-5006-a6f3-f3fa7484fcc7",
+      "uri": "urn:uuid:5a34fc84-88bd-5006-a6f3-f3fa7484fcc7",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
+      "uri": "urn:uuid:febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-10",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "816a9262-ed24-5b39-b271-c897ca69b56e",
+      "uri": "urn:uuid:816a9262-ed24-5b39-b271-c897ca69b56e",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-10",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-20",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "47705184-5421-5021-8618-7d05690cfa3c",
+      "uri": "urn:uuid:47705184-5421-5021-8618-7d05690cfa3c",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-20",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "dbd80e5d-9160-554d-a56a-745a2a4984bd",
+      "uri": "urn:uuid:dbd80e5d-9160-554d-a56a-745a2a4984bd",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "days-of-week",
+        "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
+        "uri": "urn:uuid:f3af943e-e13e-59f7-87fe-ca70bf34425c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "9d2b3ed0-5bec-551f-8922-b05b81a3841c",
+      "uri": "urn:uuid:9d2b3ed0-5bec-551f-8922-b05b81a3841c",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "252810ee-5513-5bbc-8c2a-085fd5260f98",
+      "uri": "urn:uuid:252810ee-5513-5bbc-8c2a-085fd5260f98",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "destinationNodeURI": {
+        "title": "place-value-tens-ones",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "9526a4ab-059c-55ef-9277-bcfd2682abd7",
+      "uri": "urn:uuid:9526a4ab-059c-55ef-9277-bcfd2682abd7",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "place-value-tens-ones",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "destinationNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "8efb3e36-00e0-5c40-a4b6-cc4560094a64",
+      "uri": "urn:uuid:8efb3e36-00e0-5c40-a4b6-cc4560094a64",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "6be2b596-b413-5030-aab5-60917c30e83f",
+      "uri": "urn:uuid:6be2b596-b413-5030-aab5-60917c30e83f",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "01ce58ec-8807-5400-80a4-815d86cb179d",
+      "uri": "urn:uuid:01ce58ec-8807-5400-80a4-815d86cb179d",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "22f728fc-b598-5243-9373-b20f32073380",
+      "uri": "urn:uuid:22f728fc-b598-5243-9373-b20f32073380",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-with-regrouping",
+        "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
+        "uri": "urn:uuid:ff8459d4-e8a4-51b6-8f52-df285a7332f1"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b3e3fa4e-396e-5407-b493-673ef9b04d20",
+      "uri": "urn:uuid:b3e3fa4e-396e-5407-b493-673ef9b04d20",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "halves",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "401b1364-1b48-5064-a712-1fc6a5c19b76",
+      "uri": "urn:uuid:401b1364-1b48-5064-a712-1fc6a5c19b76",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "equal-parts",
+        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b14d3256-aa2a-56d3-90de-a230826d0b77",
+      "uri": "urn:uuid:b14d3256-aa2a-56d3-90de-a230826d0b77",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "halves",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "destinationNodeURI": {
+        "title": "equal-parts",
+        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "986cf834-8800-5c62-818c-fdc101ee1715",
+      "uri": "urn:uuid:986cf834-8800-5c62-818c-fdc101ee1715",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-coins",
+        "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
+        "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
+      },
+      "destinationNodeURI": {
+        "title": "count-money-to-100",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "9c6d889c-b661-5a2e-9da5-526cfc2308ce",
+      "uri": "urn:uuid:9c6d889c-b661-5a2e-9da5-526cfc2308ce",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "destinationNodeURI": {
+        "title": "count-money-to-100",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "9e32be37-d267-50ba-bfad-6f8fee5d7c12",
+      "uri": "urn:uuid:9e32be37-d267-50ba-bfad-6f8fee5d7c12",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "destinationNodeURI": {
+        "title": "number-patterns",
+        "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+        "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
+      "uri": "urn:uuid:a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "count-sides-corners",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "e30eac19-b16b-55de-9704-d8132bd980a0",
+      "uri": "urn:uuid:e30eac19-b16b-55de-9704-d8132bd980a0",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "lines",
+        "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+        "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "2b305c2e-c327-5b18-9501-33bec78b2839",
+      "uri": "urn:uuid:2b305c2e-c327-5b18-9501-33bec78b2839",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "place-value-tens-ones",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-tens",
+        "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+        "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "c974fa8b-89ac-5cc4-a9c8-3e336cb6bd29",
+      "uri": "urn:uuid:c974fa8b-89ac-5cc4-a9c8-3e336cb6bd29",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-10",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-tens",
+        "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+        "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "4317770c-80f2-540c-88a3-ad182e3b4000",
+      "uri": "urn:uuid:4317770c-80f2-540c-88a3-ad182e3b4000",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-20",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-100-no-regrouping",
+        "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+        "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "0ca95aab-5a7d-5762-a57e-603c217bd02f",
+      "uri": "urn:uuid:0ca95aab-5a7d-5762-a57e-603c217bd02f",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-tens",
+        "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
+        "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-100-no-regrouping",
+        "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+        "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "10f07e49-472c-57a2-8b99-1599ae9c210f",
+      "uri": "urn:uuid:10f07e49-472c-57a2-8b99-1599ae9c210f",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-100-no-regrouping",
+        "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
+        "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-100-with-regrouping",
+        "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
+        "uri": "urn:uuid:dfa2ef68-76ae-5b1f-b3c6-8a9653b41178"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "784cb0c9-27d6-5ce0-a594-d70629dda1f8",
+      "uri": "urn:uuid:784cb0c9-27d6-5ce0-a594-d70629dda1f8",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "tell-time-hour-half",
+        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "fa116a33-72f1-58d1-a999-7ad797d1bd65",
+      "uri": "urn:uuid:fa116a33-72f1-58d1-a999-7ad797d1bd65",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "halves",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "destinationNodeURI": {
+        "title": "halves-and-quarters",
+        "identifier": "d194b753-2d1a-54ca-9f39-2cce5d24495d",
+        "uri": "urn:uuid:d194b753-2d1a-54ca-9f39-2cce5d24495d"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "28c1753d-05f0-5cd1-bb96-fc99ee8dc514",
+      "uri": "urn:uuid:28c1753d-05f0-5cd1-bb96-fc99ee8dc514",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-money-to-100",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "destinationNodeURI": {
+        "title": "give-change",
+        "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
+        "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "5b4e2964-b7f7-50ae-8e8b-789343134ade",
+      "uri": "urn:uuid:5b4e2964-b7f7-50ae-8e8b-789343134ade",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-100-with-regrouping",
+        "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
+        "uri": "urn:uuid:dfa2ef68-76ae-5b1f-b3c6-8a9653b41178"
+      },
+      "destinationNodeURI": {
+        "title": "give-change",
+        "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
+        "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "b57a1cfb-9c5c-5178-bccf-4ac0a3050766",
+      "uri": "urn:uuid:b57a1cfb-9c5c-5178-bccf-4ac0a3050766",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "number-patterns",
+        "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+        "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785"
+      },
+      "destinationNodeURI": {
+        "title": "number-patterns-up-and-down",
+        "identifier": "d8c25369-7237-5c27-aa8b-529575a91707",
+        "uri": "urn:uuid:d8c25369-7237-5c27-aa8b-529575a91707"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "27cc7928-88b6-5989-8943-270752b8a24d",
+      "uri": "urn:uuid:27cc7928-88b6-5989-8943-270752b8a24d",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-sides-corners",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "destinationNodeURI": {
+        "title": "describe-shapes",
+        "identifier": "c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
+        "uri": "urn:uuid:c2fa2335-4038-5247-9c3b-6b98a4f4d13c"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "1e68d46f-7288-5a3b-9d7a-65ed6ff3c13e",
+      "uri": "urn:uuid:1e68d46f-7288-5a3b-9d7a-65ed6ff3c13e",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "tell-time-hour-half",
+        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+      },
+      "destinationNodeURI": {
+        "title": "tell-time-quarters",
+        "identifier": "ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
+        "uri": "urn:uuid:ceff0cc5-7074-5748-8ca6-8ddff4a9bab8"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    },
+    {
+      "identifier": "01cc4677-b5a1-523a-a036-dd45d949bc4e",
+      "uri": "urn:uuid:01cc4677-b5a1-523a-a036-dd45d949bc4e",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "tell-time-hour-half",
+        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+      },
+      "destinationNodeURI": {
+        "title": "time-durations",
+        "identifier": "e670f653-3b94-55e3-80ef-f3a581c1f809",
+        "uri": "urn:uuid:e670f653-3b94-55e3-80ef-f3a581c1f809"
+      },
+      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    }
+  ],
+  "CFDefinitions": {
+    "CFItemTypes": [
+      {
+        "identifier": "5c303c15-3255-530c-b112-ba9db15064bc",
+        "uri": "urn:uuid:5c303c15-3255-530c-b112-ba9db15064bc",
+        "title": "Strand",
+        "description": "Strand",
+        "hierarchyCode": "1",
+        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      },
+      {
+        "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "uri": "urn:uuid:2aa1807d-12b2-5fd9-a6f2-5495ff937571",
+        "title": "Sub-strand",
+        "description": "Sub-strand",
+        "hierarchyCode": "2",
+        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      },
+      {
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520",
+        "title": "Skill",
+        "description": "Skill",
+        "hierarchyCode": "3",
+        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      }
+    ],
+    "CFLicenses": [
+      {
+        "identifier": "bbca8ef4-dab8-52c2-828e-c8ae7aa23121",
+        "uri": "urn:uuid:bbca8ef4-dab8-52c2-828e-c8ae7aa23121",
+        "title": "CC BY 4.0",
+        "licenseText": "https://creativecommons.org/licenses/by/4.0/",
+        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      }
+    ]
+  }
+}
