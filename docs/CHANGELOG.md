@@ -2,6 +2,21 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
+## 0.23.2 (December 2026)
+
+A maintenance release that completes the transition of ARCx repository references to the Blooming World International organization.
+
+### Before you update
+
+Nothing to do. This release does not change the application, learner data, progress, classes or PINs.
+
+### What's new
+
+- **Corrected repository references:** Updated the application update service to use the official Blooming World International repository instead of the former personal GitHub repository.
+- **Updated xAPI metadata:** The xAPI profile now identifies ARCx contributors as the author organization and links to the official organizational repository.
+- **Consistent project identity:** Repository references in the application and machine-readable specifications now align with the project's organizational repository.
+- **No application changes:** Existing functionality, learner records, progress, classes and PINs remain unchanged.
+
 ## 0.23.1 (December 2026)
 
 A maintenance release marking ARCx's move from an individual GitHub account to the Blooming World International organization.
