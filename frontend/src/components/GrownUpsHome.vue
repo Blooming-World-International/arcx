@@ -8,6 +8,7 @@ import { speechAvailable } from '../lib/speech.js'
 import { t } from '../lib/i18n.js'
 import Icon from './Icon.vue'
 import NewLearner from './NewLearner.vue'
+import MathematicsGuide from './MathematicsGuide.vue'
 import ClassesPanel from './ClassesPanel.vue'
 import UpdateNotice from './UpdateNotice.vue'
 
@@ -217,6 +218,7 @@ onMounted(async () => {
             <Icon name="timer" :size="22" /> {{ t('picker.timer') }}
           </button>
         </div>
+        <MathematicsGuide :grade="(chosenClass ?? classes[0])?.grade" />
       </section>
 
       <section v-if="grownUps.can('hub')">

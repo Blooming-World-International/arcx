@@ -102,3 +102,23 @@ duration-gave-end:
   class_activity: >-
     Write a start time and an end time on the board. The class first says the end time,
     then counts the hours between on a big clock face, to hear the difference.
+
+clock-hour-ahead:
+  feedback: >-
+    Look again at the short hand. Which number is it pointing to right now?
+  teacher_note: >-
+    Reads the following hour on a whole-hour clock (5 read as 6). Ask the child to point at the
+    current hour before moving the short hand forward.
+  class_activity: >-
+    Set a paper clock to five. Let one partner read it and the other move it one
+    hour forward. Swap roles and compare the two readings.
+
+clock-hour-behind:
+  feedback: >-
+    Follow the short hand all the way to its tip. Say the number it reaches.
+  teacher_note: >-
+    Names the hour before the one shown (8 read as 7). Compare the number at the tip with the
+    number just behind it on the dial.
+  class_activity: >-
+    Set a clock to eleven, twelve and one in turn. At each stop, ask a partner
+    to name the hour and point to the matching numeral.

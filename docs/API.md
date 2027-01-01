@@ -291,7 +291,7 @@ The same fixed questions before (`pre`) and after (`post`) a term, from `backend
 Body `{"kind": "pre", "term": "2027-T1", "grade": 2}`. `grade` defaults to the learner's class grade (422 when the class has none). Returns `201` with every question, never the answers:
 
 ```json
-{ "id": 1, "learner_id": 3, "kind": "pre", "term": "2027-T1", "grade": 2, "bank_version": 1,
+{ "id": 1, "learner_id": 3, "kind": "pre", "term": "2027-T1", "grade": 2, "bank_version": 2,
   "started_at": "...", "finished_at": null,
   "items": [ { "position": 1, "subtask": "number-identification", "values": [34], "choices": [43, 34, 304] },
              { "position": 11, "subtask": "missing-number", "values": [10, 20, null, 40], "choices": [] } ] }

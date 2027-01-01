@@ -17,13 +17,24 @@ skills:
       - How many mangoes are there? (picture of 7 mangoes)
       - Count the stars. (picture of 15 stars)
 
-  - id: count-to-100
-    name: Count and read numbers to 100
+  - id: count-to-50
+    name: Count forward to 50 and back from 30
     grade: 1
     requires: [count-to-20]
-    numbers: { min: 0, max: 100 }
+    numbers: { min: 1, max: 50 }
     description: >
-      Count forwards and backwards to 100, read and write numbers to 100,
+      Find the next number up to 50 or the previous number starting at 30 or below.
+    examples:
+      - What number comes after 49?
+      - What number comes before 30?
+
+  - id: count-to-100
+    name: Count and read numbers to 100
+    grade: 2
+    requires: [count-to-50]
+    numbers: { min: 1, max: 100 }
+    description: >
+      Count forwards to 100 and backwards from 50,
       and say the number that comes before or after.
     examples:
       - What number comes after 39?

@@ -1,80 +1,101 @@
-# Curriculum scope: CBE Lower Primary Mathematics (Grades 1–3)
+# Mathematics curriculum for Grades 1–3
 
-Kenya's Competency Based Education (CBE, formerly CBC) organises Lower Primary Mathematics Activities into **strands** and **sub-strands**. This file defines what the tutor covers. It is the starting point for the **skill map** described in [PEDAGOGY.md](PEDAGOGY.md).
+ARCx uses the **Kenya Institute of Curriculum Development (KICD) Mathematical Activities design for Grades 1, 2 and 3, revised 2024**. Open [KICD’s Lower Primary library](https://kicd.ac.ke/cbc-materials/lower-primary/) and select **Mathematical Activities**, or open the [combined design in the KICD reader](https://drive.google.com/file/d/1YlwoCFAVxhjUo_V1A-89GRcho0r0Gq1u/preview).
 
-> ⚠️ **Verify before relying on this.** This is a working summary written for contributors. It is not an official document, and the number ranges below are approximate. The source of truth is the **KICD Mathematics Activities Curriculum Designs for Grades 1, 2 and 3**. If you have the official documents, please help us check this page, add learning-outcome references, and fix any gaps (use the *Curriculum / learning content* issue template).
+Use the detailed **Specific Learning Outcomes** tables for each grade. The summary tables repeat some headings across grades. For example, the detailed Grade 3 geometry table assigns 3.1 to position, while Grade 1 uses 3.1 for lines. Always cite the grade with the code.
 
-## Strands and progression
+ARCx is independently developed. KICD publishes the source curriculum. ARCx has no KICD endorsement. The activities, skill names and sequencing choices here are the contributors’ own work. The original KICD document retains its own rights.
 
-The same three strands run through all three grades. Each grade goes further.
+## How to plan a lesson
 
-### 1. Numbers
+1. Sign in through **For teachers and parents** with teaching access. Under **Teaching**, expand **Mathematics curriculum**. Choose a grade and strand. The guide works offline even before learner cards are created.
+2. Find the grade and sub-strand code in the design. Read the learning outcomes, then choose an activity that lets the child demonstrate the idea with objects or a drawing.
+3. Use **Related ARCx practice** to identify supporting exercises. The lesson engine follows prerequisites and demonstrated skill, so a learner can be practising below or beyond the class grade. Changing the guide filter only changes what the teacher sees.
+4. Ask the child to explain the result. Record observations separately for drawing, measuring, speaking, collaboration and other practical work. A correct numerical answer alone cannot establish those outcomes.
 
-| Sub-strand | Grade 1 | Grade 2 | Grade 3 |
-| --- | --- | --- | --- |
-| Number concept | Sort, group, match and order objects. Simple patterns | Number patterns | Number patterns with larger numbers |
-| Whole numbers | Count, read and write small numbers (around 1–100). Number words | Numbers up to about 100. Place value (tens and ones). Compare and order | Numbers up to about 1,000. Place value (hundreds, tens, ones) |
-| Addition | Add small numbers, within about 20, using objects | Add within 100, with and without regrouping | Add larger numbers, with regrouping |
-| Subtraction | Take away within about 20, using objects | Subtract within 100, with and without regrouping. Link to addition | Subtract larger numbers, with regrouping |
-| Multiplication | — | Repeated addition with small numbers | Multiplication facts for small tables (for example 2, 3, 4, 5, 10) |
-| Division | — | Sharing and grouping equally, small numbers | Division as sharing and grouping. Link to multiplication |
-| Fractions | Halves of objects (introductory) | ½ and ¼ of a whole and of a group | ½, ¼ and ⅛. Compare simple fractions |
+**Example.** For Grade 2, 1.6, share 16 counters equally between two children. Then make groups of four with the same counters. Ask what the 8 and the 4 each count. The half-of-a-number exercise supports the first task. Observe the second task in class and ask the child to write the division statement.
 
-### 2. Measurement
+## Coverage by grade
 
-| Sub-strand | Grade 1 | Grade 2 | Grade 3 |
-| --- | --- | --- | --- |
-| Length | Compare (longer, shorter). Non-standard units (hand spans, strides) | Non-standard units, then the metre | Metres and centimetres |
-| Mass | Compare (heavier, lighter) | Non-standard units, then the kilogram | Kilograms. Compare and estimate |
-| Capacity | Compare (holds more, holds less) | Non-standard units, then the litre | Litres. Compare and estimate |
-| Time | Daily activities, days of the week | Days, months, telling time by the hour and half hour | Telling time, including quarter hours. Simple durations |
-| Money | Recognise Kenyan coins | Coins and notes. Add and subtract small amounts | Larger amounts. Buying, selling and giving change |
+Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 32 practice skills link to 20 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
 
-### 3. Geometry
+### Grade 1
 
-| Sub-strand | Grade 1 | Grade 2 | Grade 3 |
-| --- | --- | --- | --- |
-| Lines | Straight and curved lines | Drawing straight and curved lines | Lines in shapes and patterns |
-| Shapes | Recognise everyday 2D and 3D shapes | Rectangles, squares, triangles, circles. Patterns with shapes | Sort and describe shapes. Patterns |
-| Position | Positional words (in, on, under, next to) | — | — |
-
-## From curriculum to skill map
-
-Each sub-strand gets broken into small, ordered skills with prerequisites, so the lesson engine can teach at the right level (see [PEDAGOGY.md](PEDAGOGY.md#1-skill-map-and-mastery)). For example, addition from Grade 1 to Grade 3:
-
-| Skill | Typical grade | Needs first |
+| KICD code and topic | Teaching focus | Related practice |
 | --- | --- | --- |
-| Count objects to 20 | 1 | — |
-| Add within 10 using objects | 1 | Count objects to 20 |
-| Make 10 (number bonds to 10) | 1 | Add within 10 |
-| Add within 20 | 1–2 | Make 10 |
-| Add tens (20 + 30) | 2 | Place value: tens and ones |
-| Add within 100, no regrouping | 2 | Add within 20, add tens |
-| Add within 100, with regrouping | 2 | Add within 100, no regrouping |
-| Add within 1,000 | 3 | Add within 100, with regrouping; place value: hundreds |
+| 1.1 Pre-number activities | Sort, match and sequence objects. | — |
+| 1.2 Whole numbers | Count forward to 50, back from 30, represent 1–30 and write words to ten. | Count objects to 20, Count forward to 50 and back from 30 |
+| 1.3 Addition | Combine groups, add two or three single digits and add a single digit to two digits without exchange up to 50. | Add within 10, Make 10, Add within 20 |
+| 1.4 Subtraction | Take away a single digit without exchange and complete subtraction patterns to 50. | Subtract within 10 |
+| 2.1 Length | Compare lengths and measure in informal units. | — |
+| 2.2 Mass | Compare masses and use informal units. | — |
+| 2.3 Capacity | Compare what containers hold using one common unit. | — |
+| 2.4 Time | Sequence weekdays, link days to routines and name months. | Days of the week |
+| 2.5 Money | Recognise Kenyan coins and the 50-shilling note. Pay exactly for up to two items. | Count Kenyan coins |
+| 3.1 Lines | Recognise and make straight and curved lines. | Straight and curved lines |
+| 3.2 Shapes | Recognise familiar flat shapes and form patterns. | Name flat shapes |
 
-The skill map lives in `backend/skills/` as data files that teachers can review without writing code. See [SKILLS.md](SKILLS.md).
+### Grade 2
 
-## How the tutor should teach
+| KICD code and topic | Teaching focus | Related practice |
+| --- | --- | --- |
+| 1.1 Number games | Match numerals up to 100 to groups of objects. | — |
+| 1.2 Whole numbers | Count to 100, count back from 50, use tens and ones, write words to twenty and complete patterns. | Count and read numbers to 100, Tens and ones, Number patterns |
+| 1.3 Addition | Add to 100 with and without exchange and complete patterns. | Add tens, Add within 100 without regrouping, Add within 100 with regrouping |
+| 1.4 Subtraction | Subtract within 100 using tens, ones and exchanges. | Subtract within 20, Subtract tens, Subtract within 100 without regrouping, Subtract within 100 with regrouping |
+| 1.5 Multiplication | Use repeated addition and multiply a single digit by 1–5 or 10. | — |
+| 1.6 Division | Share up to 20 by two and group up to 25 by three, four or five without leftovers. | Find half of a number |
+| 1.7 Fractions | Identify halves and quarters of one whole. | Halves and quarters of a shape |
+| 2.1 Length | Use fixed units and measure in metres. | — |
+| 2.2 Mass | Measure in kilograms. | — |
+| 2.3 Capacity | Measure in litres. | — |
+| 2.4 Time | Read a calendar, compare durations and tell whole hours. | Read a clock on the hour |
+| 2.5 Money | Work with Kenyan currency to KSh 100 and pay exactly for up to three items. | Count coins and notes to KSh 100 |
+| 3.1 Lines | Model and draw straight and curved lines. | — |
+| 3.2 Shapes | Recognise, draw and repeat shapes in designs. | Count sides and corners |
 
-The full approach is in [PEDAGOGY.md](PEDAGOGY.md). In short:
+### Grade 3
 
-- **Concrete → pictorial → abstract.** Objects first, then pictures, then numbers.
-- **Hints, not answers.** Climb the hint ladder instead of revealing the answer.
-- **Kenyan context.** Shillings, mandazi, sukuma wiki, matatus, local names, and market scenes.
-- **Language.** Simple English, read aloud for children who can't read well yet. Kiswahili is planned.
-- **Encourage.** Praise effort and strategy.
+| KICD code and topic | Teaching focus | Related practice |
+| --- | --- | --- |
+| 1.1 Number games | Order by size and describe positions from first to twentieth. | — |
+| 1.2 Whole numbers | Use hundreds, tens and ones to 1,000, count back in hundreds and write words to 100. | Number patterns up and down |
+| 1.3 Addition | Add within 1,000 with at most one exchange. | — |
+| 1.4 Subtraction | Subtract from three-digit numbers with at most one exchange. | — |
+| 1.5 Multiplication | Multiply single digits by each other and by ten. | — |
+| 1.6 Division | Use repeated subtraction and exact division of two-digit numbers by one digit or ten. | — |
+| 1.7 Fractions | Explore halves, quarters and eighths of wholes and groups. | Find a half or a quarter |
+| 2.1 Length | Estimate to ten metres and combine or compare lengths in metres. | — |
+| 2.2 Mass | Estimate to five kilograms and calculate with kilograms. | — |
+| 2.3 Capacity | Estimate to five litres and calculate with litres. | — |
+| 2.4 Time | Read analogue and digital time using past and to. Calculate hours and minutes without conversion. | Tell the time to the hour and half hour, Tell the time to the quarter hour, How many hours from one time to another |
+| 2.5 Money | Combine and exchange Kenyan denominations to KSh 1,000 and give change. | Buying and giving change |
+| 3.1 Position | Follow directions using left, right and straight movement. | — |
+| 3.2 Shapes | Identify, draw and construct a figure made of two different shapes. | Describe shapes by sides and corners |
 
-## Out of scope
+## Where exercises stop
 
-- Content above Grade 3 (long multiplication, decimals, negative numbers, and so on). The tutor should gently say it's a topic for later grades.
-- Non-maths subjects. The tutor should steer back to maths.
+- **Numbers.** Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). Grade 3 pattern practice reaches 1,000. Writing numbers in words, modelling larger place values, multiplication and most division still require teacher-led work.
+- **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 assessment items use three-digit quantities, while automatic addition and subtraction lessons currently stop at 100.
+- **Measurement.** Observe actual use of metres, kilograms and litres. Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
+- **Geometry and fractions.** Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
 
-## Contributing content
+## Term checks and upgrades
 
-Good content contributions include:
-- Checking this page against the official KICD curriculum designs
-- Breaking a sub-strand into ordered skills with prerequisites
-- Common mistakes children make for a skill, and how a teacher responds (the misconception list in [PEDAGOGY.md](PEDAGOGY.md#5-learn-from-wrong-answers-misconceptions))
-- Sample problems per skill with correct answers, for the evaluation set
-- Reports of wrong or confusing tutor answers
+Assessment bank **version 2** samples numeral recognition, comparing quantities, sequences, addition and subtraction. Each grade has five items per task. Use the same bank version and grade for the start and end of a term. The class report excludes mismatched pairs from comparisons. Retain older results as historical records. Do not use these scores as evidence of completing an entire grade.
+
+Existing skill IDs remain available. A learner can encounter the new counting or whole-hour prerequisite after an update. The [CASE package](specs/skill-map/v1.md) represents the ARCx practice graph. Its identifiers belong to ARCx. A classroom-only activity has no CASE practice item.
+
+## Maintaining the mapping
+
+The offline guide is in `frontend/src/lib/mathematics.json`. Each entry has a grade, sub-strand code, teaching focus, original activity and related skill IDs. Keep this table, the [skill files](SKILLS.md), generators and assessments consistent. When reviewing a change, record the KICD edition, grade, code, outcome letter and an example that demonstrates the boundary. Check revised designs with a practising teacher before claiming additional coverage.
+
+From `backend/`, run the following checks after editing.
+
+```bash
+uv run pytest tests/test_curriculum.py tests/test_placement.py tests/test_assessment.py
+uv run python -m services.misconceptions
+uv run python -m tools.case -o arcx-skills-case.json
+```
+
+The tests check the sub-strand inventory, skill links, names and grades, selected generator boundaries and assessment ranges. They cannot replace teacher review of how well an activity demonstrates a competency.

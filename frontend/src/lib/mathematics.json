@@ -1,0 +1,366 @@
+[
+  {
+    "grade": 1,
+    "code": "1.1",
+    "title": "Pre-number activities",
+    "focus": "Sort, match and sequence objects.",
+    "activity": "Sort lids by size. Make a repeating pattern and ask a partner to extend it. Which rule did they use?",
+    "skills": {}
+  },
+  {
+    "grade": 1,
+    "code": "1.2",
+    "title": "Whole numbers",
+    "focus": "Count forward to 50, back from 30, represent 1–30 and write words to ten.",
+    "activity": "Show 23 counters. Ask for the next number, count back to 18, then fill a gap in a sequence to 20.",
+    "skills": {
+      "count-to-20": "Count objects to 20",
+      "count-to-50": "Count forward to 50 and back from 30"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "1.3",
+    "title": "Addition",
+    "focus": "Combine groups, add two or three single digits and add a single digit to two digits without exchange up to 50.",
+    "activity": "Bundle 32 sticks in tens and ones. Add six. Ask the learner to write the sum and explain why no new ten is needed.",
+    "skills": {
+      "add-within-10": "Add within 10",
+      "make-10": "Make 10",
+      "add-within-20": "Add within 20"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "1.4",
+    "title": "Subtraction",
+    "focus": "Take away a single digit without exchange and complete subtraction patterns to 50.",
+    "activity": "Start with 46 sticks. Remove five without opening a bundle. Ask the learner to show and record what remains.",
+    "skills": {
+      "subtract-within-10": "Subtract within 10"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "2.1",
+    "title": "Length",
+    "focus": "Compare lengths and measure in informal units.",
+    "activity": "Measure a book with identical blocks. Ask why the blocks must touch without overlapping.",
+    "skills": {}
+  },
+  {
+    "grade": 1,
+    "code": "2.2",
+    "title": "Mass",
+    "focus": "Compare masses and use informal units.",
+    "activity": "Balance a pencil case against identical blocks. Ask which of two cases is heavier and how to tell.",
+    "skills": {}
+  },
+  {
+    "grade": 1,
+    "code": "2.3",
+    "title": "Capacity",
+    "focus": "Compare what containers hold using one common unit.",
+    "activity": "Fill two jugs with the same cup. Which takes more cups? Ask the learner to demonstrate.",
+    "skills": {}
+  },
+  {
+    "grade": 1,
+    "code": "2.4",
+    "title": "Time",
+    "focus": "Sequence weekdays, link days to routines and name months.",
+    "activity": "Mark a class activity on a calendar. Ask for the month and the days before and after the activity.",
+    "skills": {
+      "days-of-week": "Days of the week"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "2.5",
+    "title": "Money",
+    "focus": "Recognise Kenyan coins and the 50-shilling note. Pay exactly for up to two items.",
+    "activity": "Price a pencil at KSh 5 and a rubber at KSh 2. Have the learner choose exact coins and count them aloud.",
+    "skills": {
+      "count-coins": "Count Kenyan coins"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "3.1",
+    "title": "Lines",
+    "focus": "Recognise and make straight and curved lines.",
+    "activity": "Bend a string and straighten it. Ask the learner to trace one example of each in the room.",
+    "skills": {
+      "lines": "Straight and curved lines"
+    }
+  },
+  {
+    "grade": 1,
+    "code": "3.2",
+    "title": "Shapes",
+    "focus": "Recognise familiar flat shapes and form patterns.",
+    "activity": "Arrange a triangle, rectangle and circle in a repeating border. Rotate one shape. Ask what still identifies it.",
+    "skills": {
+      "name-shapes": "Name flat shapes"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "1.1",
+    "title": "Number games",
+    "focus": "Match numerals up to 100 to groups of objects.",
+    "activity": "Draw a card marked 63. Build it with bundles and loose sticks. Ask a partner to check the total.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "1.2",
+    "title": "Whole numbers",
+    "focus": "Count to 100, count back from 50, use tens and ones, write words to twenty and complete patterns.",
+    "activity": "Build 47. Remove one ten, read the result and explain the digit that changed. Write twelve in words.",
+    "skills": {
+      "count-to-100": "Count and read numbers to 100",
+      "place-value-tens-ones": "Tens and ones",
+      "number-patterns": "Number patterns"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "1.3",
+    "title": "Addition",
+    "focus": "Add to 100 with and without exchange and complete patterns.",
+    "activity": "Model 36 plus 27. Ask the learner to trade ten ones for a ten and explain the new total.",
+    "skills": {
+      "add-tens": "Add tens",
+      "add-within-100-no-regrouping": "Add within 100 without regrouping",
+      "add-within-100-with-regrouping": "Add within 100 with regrouping"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "1.4",
+    "title": "Subtraction",
+    "focus": "Subtract within 100 using tens, ones and exchanges.",
+    "activity": "Model 52 minus 18. Ask which ten must be exchanged and how addition checks the result.",
+    "skills": {
+      "subtract-within-20": "Subtract within 20",
+      "subtract-tens": "Subtract tens",
+      "subtract-within-100-no-regrouping": "Subtract within 100 without regrouping",
+      "subtract-within-100-with-regrouping": "Subtract within 100 with regrouping"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "1.5",
+    "title": "Multiplication",
+    "focus": "Use repeated addition and multiply a single digit by 1–5 or 10.",
+    "activity": "Make three equal rows of two beans. Ask for a repeated sum and a multiplication sentence for the same six beans.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "1.6",
+    "title": "Division",
+    "focus": "Share up to 20 by two and group up to 25 by three, four or five without leftovers.",
+    "activity": "Share 16 counters between two learners. Regroup the same 16 into fours. Ask what each quotient counts.",
+    "skills": {
+      "halves": "Find half of a number"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "1.7",
+    "title": "Fractions",
+    "focus": "Identify halves and quarters of one whole.",
+    "activity": "Fold a paper rectangle into quarters. Ask why four uneven pieces cannot each be a quarter.",
+    "skills": {
+      "equal-parts": "Halves and quarters of a shape"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "2.1",
+    "title": "Length",
+    "focus": "Use fixed units and measure in metres.",
+    "activity": "Mark a metre on string. Measure a classroom edge, then have a partner check the starting point.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "2.2",
+    "title": "Mass",
+    "focus": "Measure in kilograms.",
+    "activity": "Compare a sealed one-kilogram packet with an object on a balance. Ask how to check the estimate.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "2.3",
+    "title": "Capacity",
+    "focus": "Measure in litres.",
+    "activity": "Use a one-litre bottle to measure a jug. Ask how many full bottles it holds and how to record that.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "2.4",
+    "title": "Time",
+    "focus": "Read a calendar, compare durations and tell whole hours.",
+    "activity": "Match 8:00 to a paper clock. Ask which hand gives the hour, then find the date of the next class.",
+    "skills": {
+      "tell-time-hour": "Read a clock on the hour"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "2.5",
+    "title": "Money",
+    "focus": "Work with Kenyan currency to KSh 100 and pay exactly for up to three items.",
+    "activity": "Combine KSh 50 and KSh 20. Ask for a different exact payment for the same purchase.",
+    "skills": {
+      "count-money-to-100": "Count coins and notes to KSh 100"
+    }
+  },
+  {
+    "grade": 2,
+    "code": "3.1",
+    "title": "Lines",
+    "focus": "Model and draw straight and curved lines.",
+    "activity": "Make a path from two straight segments and a curve. Ask a partner to draw it from the description.",
+    "skills": {}
+  },
+  {
+    "grade": 2,
+    "code": "3.2",
+    "title": "Shapes",
+    "focus": "Recognise, draw and repeat shapes in designs.",
+    "activity": "Draw a square, oval and rectangle. Ask the learner to repeat the design and explain the order.",
+    "skills": {
+      "count-sides-corners": "Count sides and corners"
+    }
+  },
+  {
+    "grade": 3,
+    "code": "1.1",
+    "title": "Number games",
+    "focus": "Order by size and describe positions from first to twentieth.",
+    "activity": "Arrange 20 cards from small to large. Ask for the twelfth card and have the learner write its position both ways.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "1.2",
+    "title": "Whole numbers",
+    "focus": "Use hundreds, tens and ones to 1,000, count back in hundreds and write words to 100.",
+    "activity": "Build 406. Explain the zero and fill the gap in 900, 800, blank, 600. Write seventy in numerals.",
+    "skills": {
+      "number-patterns-up-and-down": "Number patterns up and down"
+    }
+  },
+  {
+    "grade": 3,
+    "code": "1.3",
+    "title": "Addition",
+    "focus": "Add within 1,000 with at most one exchange.",
+    "activity": "Use place-value columns for 236 plus 147. Ask which column needs an exchange and why.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "1.4",
+    "title": "Subtraction",
+    "focus": "Subtract from three-digit numbers with at most one exchange.",
+    "activity": "Solve 563 minus 127 with bundles. Ask for the missing addend that checks the difference.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "1.5",
+    "title": "Multiplication",
+    "focus": "Multiply single digits by each other and by ten.",
+    "activity": "Arrange seven rows of six. Turn the array and ask the learner to explain why the product stays the same.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "1.6",
+    "title": "Division",
+    "focus": "Use repeated subtraction and exact division of two-digit numbers by one digit or ten.",
+    "activity": "Remove groups of five from 40. Record each step and ask how many groups were removed.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "1.7",
+    "title": "Fractions",
+    "focus": "Explore halves, quarters and eighths of wholes and groups.",
+    "activity": "Fold a strip into eighths. Share 24 counters among eight equal groups. Ask how many counters represent one eighth.",
+    "skills": {
+      "halves-and-quarters": "Find a half or a quarter"
+    }
+  },
+  {
+    "grade": 3,
+    "code": "2.1",
+    "title": "Length",
+    "focus": "Estimate to ten metres and combine or compare lengths in metres.",
+    "activity": "Estimate two paths, measure each, then ask how much longer one is and what both total.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "2.2",
+    "title": "Mass",
+    "focus": "Estimate to five kilograms and calculate with kilograms.",
+    "activity": "Compare bags of two and three kilograms. Ask for their combined mass and the difference.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "2.3",
+    "title": "Capacity",
+    "focus": "Estimate to five litres and calculate with litres.",
+    "activity": "Estimate a jug, measure four litres into it and pour out one litre. Ask the learner to predict and verify what remains.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "2.4",
+    "title": "Time",
+    "focus": "Read analogue and digital time using past and to. Calculate hours and minutes without conversion.",
+    "activity": "Show 3:45 on a clock. Ask for the time in words and on a digital display. Add ten minutes and check.",
+    "skills": {
+      "tell-time-hour-half": "Tell the time to the hour and half hour",
+      "tell-time-quarters": "Tell the time to the quarter hour",
+      "time-durations": "How many hours from one time to another"
+    }
+  },
+  {
+    "grade": 3,
+    "code": "2.5",
+    "title": "Money",
+    "focus": "Combine and exchange Kenyan denominations to KSh 1,000 and give change.",
+    "activity": "Pay KSh 500 for items costing KSh 120 and KSh 150. Ask for two ways to give the change.",
+    "skills": {
+      "give-change": "Buying and giving change"
+    }
+  },
+  {
+    "grade": 3,
+    "code": "3.1",
+    "title": "Position",
+    "focus": "Follow directions using left, right and straight movement.",
+    "activity": "Mark a starting point. Ask a partner to follow a straight path, turn left and then right. Check the final direction.",
+    "skills": {}
+  },
+  {
+    "grade": 3,
+    "code": "3.2",
+    "title": "Shapes",
+    "focus": "Identify, draw and construct a figure made of two different shapes.",
+    "activity": "Join a triangle and rectangle to make a house. Ask the learner to separate, name and redraw the two parts.",
+    "skills": {
+      "describe-shapes": "Describe shapes by sides and corners"
+    }
+  }
+]

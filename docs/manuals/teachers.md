@@ -12,6 +12,12 @@ Step by step, from the first day to the end of the year. What each screen is for
 
 The PIN keeps working in that browser tab for 8 hours, or until the hub restarts. After 5 wrong PINs, that device waits a minute.
 
+## Plan with the mathematics curriculum
+
+Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **Strand**. Each topic gives its KICD sub-strand number, a classroom activity and related practice where available. The guide works offline. It starts at the class grade when available. Changing the filters leaves learner progress and placement unchanged.
+
+For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
+
 ## Before the first lesson
 
 1. **More than one class on this hub?** Under **Classes**, rename "My class" to your class (for example *Grade 2 East*) and choose its grade. Then press **Make the class** for each other class. On each tablet, choose your class under **Cards this device shows**: that tablet then shows only your class's cards, and the cards you make there go into your class. A card made in the wrong class? On **Learners and their pictures**, choose the right class on that child's row: their progress and pictures stay the same.

@@ -106,7 +106,8 @@ def package(skill_map: SkillMap, changed: str) -> dict:
             "language": "en",
             "version": VERSION,
             "adoptionStatus": "Draft",
-            "notes": "Community-built; not affiliated with or endorsed by KICD.",
+            "notes": "Based on selected KICD Mathematical Activities outcomes (2024). "
+            "ARCx is independent and has no KICD endorsement.",
             "licenseURI": _link("CC BY 4.0", licence_id),
             "lastChangeDateTime": changed,
         },

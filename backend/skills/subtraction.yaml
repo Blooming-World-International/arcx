@@ -20,7 +20,7 @@ skills:
 
   - id: subtract-within-20
     name: Subtract within 20
-    grade: 1
+    grade: 2
     requires: [subtract-within-10, add-within-20]
     numbers: { min: 0, max: 20 }
     description: >

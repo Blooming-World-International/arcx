@@ -666,6 +666,18 @@
     "delete": "Delete",
     "needsName": "Give the class a name with at least one letter or number."
   },
+  "mathsGuide": {
+    "title": "Mathematics curriculum",
+    "source": "Based on the KICD Mathematical Activities design, revised 2024. Try these ARCx activities with your class. Practice results cover selected skills only.",
+    "grade": "Grade",
+    "strand": "Strand",
+    "strand1": "Numbers",
+    "strand2": "Measurement",
+    "strand3": "Geometry",
+    "activity": "Try in class",
+    "practice": "Related ARCx practice",
+    "classroom": "Teacher-led activity. No dedicated practice skill yet."
+  },
   "teacherHome": {
     "learners": {
       "one": "{count} learner",

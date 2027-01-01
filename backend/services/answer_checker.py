@@ -145,6 +145,8 @@ DAY_WRONG_DIRECTION = Misconception("day-wrong-direction", "picture")
 DAY_REPEATED = Misconception("day-repeated", "picture")
 DAY_SKIPPED = Misconception("day-skipped", "picture")
 
+CLOCK_HOUR_AHEAD = Misconception("clock-hour-ahead", "picture")
+CLOCK_HOUR_BEHIND = Misconception("clock-hour-behind", "picture")
 CLOCK_NEXT_HOUR = Misconception("clock-next-hour", "picture")
 
 CLOCK_QUARTER_TO_PASSED_HOUR = Misconception("clock-quarter-to-passed-hour", "picture")
@@ -404,6 +406,8 @@ RULES: dict[str, list[Rule]] = {
         (CLOCK_NEXT_HOUR, lambda p, g: p.operands[1] in (15, 30) and g == p.answer % 12 + 1),
         (CLOCK_QUARTER_TO_PASSED_HOUR, lambda p, g: p.operands[1] == 45 and g == p.operands[0]),
         (CLOCK_SWAPPED_HANDS, lambda p, g: g == (p.operands[1] // 5 or 12)),
+        (CLOCK_HOUR_AHEAD, lambda p, g: p.operands[1] == 0 and g == p.answer % 12 + 1),
+        (CLOCK_HOUR_BEHIND, lambda p, g: p.operands[1] == 0 and g == (p.answer - 1 or 12)),
         (CLOCK_GAVE_MINUTES, lambda p, g: p.operands[1] > 0 and g == p.operands[1]),
     ],
     "duration-hours": [
