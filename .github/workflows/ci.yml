@@ -6,6 +6,13 @@ on:
   pull_request:
 
 jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: make docs-build
+
   backend:
     runs-on: ubuntu-latest
     defaults:
