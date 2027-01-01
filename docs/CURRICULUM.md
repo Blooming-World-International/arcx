@@ -17,7 +17,7 @@ ARCx is independently developed. KICD publishes the source curriculum. ARCx has 
 
 ## Coverage by grade
 
-Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 46 practice skills link to 31 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
+Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 49 practice skills link to 34 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
 
 ### Grade 1
 
@@ -27,9 +27,9 @@ Every row below has an offline classroom activity. A named practice skill suppor
 | 1.2 Whole numbers | Count forward to 50, back from 30, represent 1–30 and write words to ten. | Count objects to 20, Count forward to 50 and back from 30 |
 | 1.3 Addition | Combine groups, add two or three single digits and add a single digit to two digits without exchange up to 50. | Add within 10, Make 10, Add within 20 |
 | 1.4 Subtraction | Take away a single digit without exchange and complete subtraction patterns to 50. | Subtract within 10 |
-| 2.1 Length | Compare lengths and measure in informal units. | — |
-| 2.2 Mass | Compare masses and use informal units. | — |
-| 2.3 Capacity | Compare what containers hold using one common unit. | — |
+| 2.1 Length | Compare lengths and measure in informal units. | Compare lengths with blocks |
+| 2.2 Mass | Compare masses and use informal units. | Compare masses with blocks |
+| 2.3 Capacity | Compare what containers hold using one common unit. | Compare capacities with cups |
 | 2.4 Time | Sequence weekdays, link days to routines and name months. | Days of the week |
 | 2.5 Money | Recognise Kenyan coins and the 50-shilling note. Pay exactly for up to two items. | Count Kenyan coins |
 | 3.1 Lines | Recognise and make straight and curved lines. | Straight and curved lines |
@@ -90,7 +90,7 @@ Practice and placement include these skills. The version 2 term bank still asses
 
 - **Numbers.** Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
 - **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 practice includes three-digit addition up to 1,000 and subtraction of two or three digits, with at most one exchange.
-- **Measurement.** [Grade 2 practice](manuals/teachers.md#teach-measurement-in-grade-2) covers one to five equal one-metre strips, one-kilogram weights or full one-litre bottles. This range is a practice choice. Grade 3 stories practise addition and subtraction in one unit at a time. Assess estimation and use of measuring tools through [practical observation](manuals/teachers.md#teach-measurement-in-grade-3). Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
+- **Measurement.** [Grade 1 practice](manuals/teachers.md#teach-measurement-in-grade-1) compares two different counts of identical blocks or cups. Check equal measures and practical technique in class. [Grade 2 practice](manuals/teachers.md#teach-measurement-in-grade-2) covers one to five equal one-metre strips, one-kilogram weights or full one-litre bottles. This range is a practice choice. Grade 3 stories practise addition and subtraction in one unit at a time. Assess estimation and use of measuring tools through [practical observation](manuals/teachers.md#teach-measurement-in-grade-3). Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
 - **Geometry and fractions.** Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
 
 ## Term checks and upgrades

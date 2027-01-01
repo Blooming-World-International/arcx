@@ -70,6 +70,9 @@ EXAMPLES = [
     (_p("missing-addend", (4, 10), 6), 4, "missing-gave-part"),
     (_p("missing-addend", (4, 10), 6), 5, "counted-start"),
     # Counting
+    (_p("compare-measures", (2, 4, 1, 2), 4), 2, "other-row"),
+    (_p("compare-measures", (2, 4, 2, 1), 2), 6, "joined-rows"),
+    (_p("compare-measures", (2, 4, 3, 1), 2), 3, "miscounted"),
     (_p("measure-units", (4, 1), 4), 1, "unit-label"),
     (_p("measure-units", (3, 2), 3), 6, "unit-double"),
     (_p("measure-units", (5, 3), 5), 4, "miscounted"),

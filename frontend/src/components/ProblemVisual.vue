@@ -58,7 +58,11 @@ const taken = (i) => 'take' in p.value && i >= p.value.count - p.value.take
 const counted = ref([]) // indexes in the order they were tapped
 
 function countNumber(i) {
-  const at = counted.value.indexOf(i)
+  // Informal measurements start again at one for each item.
+  const taps = props.visual.type === 'comparison'
+    ? counted.value.filter(j => (j < p.value.first) === (i < p.value.first))
+    : counted.value
+  const at = taps.indexOf(i)
   return at === -1 ? 0 : at + 1
 }
 
@@ -68,7 +72,7 @@ function tap(i, event) {
     counted.value = counted.value.filter((x) => x !== i) // tap again to un-count
   } else {
     counted.value = [...counted.value, i]
-    speak(String(counted.value.length))
+    speak(String(countNumber(i)))
   }
 }
 
@@ -224,13 +228,16 @@ const pattern = computed(() => {
   return { boxes, jump: `${down ? '−' : '+'}${step}` }
 })
 
-const interactive = computed(() => ['objects', 'measure'].includes(props.visual.type))
+const interactive = computed(() => ['objects', 'measure', 'comparison'].includes(props.visual.type))
+const comparisonUnit = computed(() => p.value.topic === 3 ? t('visual.cup') : t('visual.block'))
 const unitName = computed(() => [t('visual.strip'), t('visual.weight'), t('visual.bottle')][p.value.unit - 1])
 const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('visual.litre')][p.value.unit - 1])
 
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'comparison':
+      return [t('visual.ribbons'), t('visual.bagsMeasured'), t('visual.jugs')][v.topic - 1]
     case 'measure':
       return unitName.value
     case 'columns': {
@@ -295,7 +302,32 @@ const label = computed(() => {
     :role="interactive ? 'group' : 'img'"
     :aria-label="interactive ? t('visual.tapToCount', { label }) : label"
   >
-    <div v-if="visual.type === 'measure'" class="measures">
+    <div v-if="visual.type === 'comparison'" class="comparison">
+      <div
+        v-for="(row, index) in objectGroups"
+        :key="index"
+        class="measure-row"
+        role="group"
+        :aria-label="index ? t('visual.secondRow') : t('visual.firstRow')"
+      >
+        <button
+          v-for="i in row"
+          :key="i"
+          class="unit"
+          type="button"
+          :aria-pressed="!!countNumber(i)"
+          :aria-label="countNumber(i) ? t('visual.numbered', { thing: comparisonUnit, n: countNumber(i) }) : comparisonUnit"
+          @click="tap(i, $event)"
+        >
+          <svg viewBox="0 0 48 52" aria-hidden="true" fill="var(--brand-soft)" stroke="currentColor" stroke-width="2">
+            <path v-if="p.topic === 3" d="M7 8H37L33 46H11Z M37 14H41Q51 24 35 31 M8 15H36" />
+            <path v-else d="M1 6H47V48H1Z M1 15H47 M9 6V15" />
+          </svg>
+          <span v-if="countNumber(i)" class="count-badge" aria-hidden="true">{{ countNumber(i) }}</span>
+        </button>
+      </div>
+    </div>
+    <div v-else-if="visual.type === 'measure'" class="measures">
       <button
         v-for="i in range(p.count)"
         :key="i"
@@ -546,6 +578,16 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.comparison {
+  width: min(100%, 17rem);
+  display: grid;
+  gap: 1rem;
+}
+.measure-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.measure-row:first-child { border-bottom: 1px dashed var(--border); padding-bottom: 1rem; }
 .measures {
   display: flex;
   width: 100%;

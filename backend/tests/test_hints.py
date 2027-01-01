@@ -15,6 +15,7 @@ from services.skill_map import load_skill_map
 
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
+    "comparison",
     "measure",
     "objects",
     "ten-frame",
@@ -427,3 +428,13 @@ def test_measurement_picture_and_worked_units(unit, code):
         assert visual.type == "measure"
         assert visual.params == {"count": n, "unit": code}
         assert worked_steps(problem)[-1] == f"{n} {unit}" + ("s" if n > 1 else "")
+
+
+@pytest.mark.parametrize("direction", [1, 2])
+def test_comparison_example_keeps_direction_and_changes_answer(direction):
+    skill = SKILL_MAP.get("compare-length")
+    p = Problem(skill.id, "compare-measures", "?", (2, 4, 1, direction), 2 * direction)
+    _, picture, worked = hint_ladder(p, skill, random.Random(7))
+    assert picture.visual.params == {"first": 2, "second": 4, "topic": 1}
+    assert worked.example.problem.operands[3] == direction
+    assert worked.example.problem.answer != p.answer

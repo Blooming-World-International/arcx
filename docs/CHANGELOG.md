@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- Grade 1 learners can [compare length, mass and capacity](manuals/teachers.md#teach-measurement-in-grade-1) with equal blocks and cups. Each row counts taps separately. Placement and the CASE export connect these comparisons to Grade 2 measurement.
+
 - Grade 2 learners can [count equal measurement units](manuals/teachers.md#teach-measurement-in-grade-2) using tappable strips, weights and bottles. Placement and the CASE skill map connect these skills to Grade 3 calculations. The placement limit stays at 15 questions.
 
 - Grade 3 learners can solve [measurement problems](manuals/teachers.md#teach-measurement-in-grade-3) offline in metres, kilograms and litres. Placement allows one extra question per eligible measurement topic, up to 15 questions overall. The CASE export includes all three new skills.

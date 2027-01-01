@@ -37,6 +37,7 @@ STEPS: tuple[HintStep, ...] = ("nudge", "picture", "worked-example")
 class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
+    - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
     - measure:      count and unit (1 metre, 2 kilogram, 3 litre).
     - objects:      count, or first and second (two groups to put together), or
                     total and parts (total things dealt out into `parts` equal groups).
@@ -150,6 +151,8 @@ def _exchange(p: Problem) -> int:
 
 
 def _strategy(p: Problem) -> str | None:
+    if p.kind == "compare-measures":
+        return "smaller" if p.operands[3] == 1 else "larger"
     if p.kind in ("column-add", "column-subtract"):
         return "columns-exchange" if _exchange(p) else "columns"
     if p.kind == "add":
@@ -211,6 +214,8 @@ def _nudge(p: Problem) -> str:
         case "missing-addend":
             a, target = p.operands
             return msg("hint.nudge.missing-addend", a=a, target=target)
+        case "compare-measures":
+            return msg("hint.nudge.comparison")
         case "measure-units":
             return msg("hint.nudge.measure")
         case "count":
@@ -307,6 +312,9 @@ def _visual(p: Problem) -> Visual | None:
         case "missing-addend":
             a, target = p.operands
             return Visual("ten-frame", {"filled": a, "size": target})
+        case "compare-measures":
+            first, second, topic, _ = p.operands
+            return Visual("comparison", {"first": first, "second": second, "topic": topic})
         case "measure-units":
             count, unit = p.operands
             return Visual("measure", {"count": count, "unit": unit})
@@ -399,6 +407,8 @@ def _picture_text(p: Problem) -> str:
                     return msg("hint.picture.subtract-other")
         case "missing-addend":
             return msg("hint.picture.missing-addend")
+        case "compare-measures":
+            return msg("hint.picture.comparison")
         case "measure-units":
             return msg("hint.picture.measure")
         case "count":
@@ -657,6 +667,12 @@ def _steps(p: Problem) -> tuple[str, ...]:
                 msg("hint.steps.start-at", n=a),
                 msg("hint.steps.count-up-to", target=target, counted=counted),
                 msg("hint.steps.jumps-so", answer=p.answer, a=a, target=target),
+            )
+        case "compare-measures":
+            first, second, _, direction = p.operands
+            return (
+                msg("hint.steps.compare-rows", first=first, second=second),
+                msg(f"hint.steps.compare-{direction}", answer=p.answer),
             )
         case "measure-units":
             n, unit = p.operands

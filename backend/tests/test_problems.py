@@ -42,6 +42,9 @@ def _expected_answer(p: Problem) -> int:
         case "missing-addend":
             a, target = p.operands
             return target - a
+        case "compare-measures":
+            a, b, _, direction = p.operands
+            return sorted((a, b))[direction - 1]
         case "count" | "measure-units":
             return p.operands[0]
         case "number-after":
@@ -461,3 +464,19 @@ def test_equal_measurement_units(unit, code):
         assert p.operands == (p.answer, code)
         assert unit in p.question
         assert not p.choices
+
+
+@pytest.mark.parametrize("topic,code", [("length", 1), ("mass", 2), ("capacity", 3)])
+def test_informal_units_compare_both_rows_and_directions(topic, code):
+    items = _many(f"compare-{topic}", 200)
+    assert {(p.operands[3], p.answer == p.operands[0]) for p in items} == {
+        (1, True),
+        (1, False),
+        (2, True),
+        (2, False),
+    }
+    for p in items:
+        a, b, unit, direction = p.operands
+        assert a != b and unit == code
+        assert p.answer == (min(a, b) if direction == 1 else max(a, b))
+        assert ("cups" if topic == "capacity" else "blocks") in p.question

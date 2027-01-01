@@ -209,6 +209,13 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "block": "Block",
+    "cup": "Cup",
+    "ribbons": "Two ribbons measured with equal blocks",
+    "bagsMeasured": "Equal blocks balancing two bags",
+    "jugs": "Equal cups filling two jugs",
+    "firstRow": "First row",
+    "secondRow": "Second row",
     "strip": "One-metre strip",
     "weight": "One-kilogram weight",
     "bottle": "One-litre bottle",

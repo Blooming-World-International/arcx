@@ -128,6 +128,9 @@ def test_keeps_practising_an_unmastered_skill():
 def test_follows_teaching_order_across_sub_strands():
     addition = ["count-to-20", "add-within-10", "make-10", "add-within-20"]
     done = {s: "mastered" for s in addition}
+    for skill in ("compare-capacity", "compare-length", "compare-mass"):
+        assert next_skill(SKILL_MAP, done).skill.id == skill
+        done[skill] = "mastered"
     assert next_skill(SKILL_MAP, done).skill.id == "count-coins"
     done["count-coins"] = "mastered"
     assert next_skill(SKILL_MAP, done).skill.id == "name-shapes"

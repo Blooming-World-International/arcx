@@ -378,7 +378,6 @@ def test_extra_placement_slots_are_reserved_for_measurement(grade):
     topics = [SKILL_MAP.get(a.skill_id).substrand for a in answers]
     measured = {topic for topic in topics if topic in {"length", "mass", "capacity"}}
     assert len(answers) <= 12 + len(measured)
-    if grade >= 2:
-        assert measured == {"length", "mass", "capacity"}
-    else:
-        assert not measured
+    assert measured == {"length", "mass", "capacity"}
+    if grade == 1:
+        assert {f"compare-{topic}" for topic in measured} <= {a.skill_id for a in answers}
