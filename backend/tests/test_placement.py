@@ -113,10 +113,15 @@ def test_a_learner_who_knows_everything_reaches_grade_3_in_every_topic_asked():
     assert state.not_known == frozenset()
 
 
-def test_every_topic_gets_a_question():
-    _, answers = _run(UP_TO[2])
+@pytest.mark.parametrize("grade", [1, 2, 3])
+def test_every_eligible_topic_is_checked_directly_or_by_prerequisite(grade):
+    state, answers = _run(UP_TO[grade])
     asked = {SKILL_MAP.get(a.skill_id).substrand for a in answers}
-    assert asked >= {s.substrand for s in SKILL_MAP} - CORE_SUBSTRANDS
+    eligible = {s.substrand for s in SKILL_MAP if s.grade <= grade} - CORE_SUBSTRANDS
+    # Grade 3 division can already establish multiplication through prerequisites.
+    established = {SKILL_MAP.get(sid).substrand for sid in state.known}
+    assert asked | established >= eligible
+    assert asked >= eligible - {"multiplication"}
 
 
 def test_a_beginner_stops_early_and_knows_nothing():
@@ -365,3 +370,15 @@ def test_an_older_database_gets_the_new_column_and_keeps_its_checks(tmp_path):
     assert placement.undecided_skills == ()
     problem = ProblemStore(old_db).get("p1").problem  # schema 6 added problems.choices
     assert (problem.answer, problem.choices) == (7, ())
+
+
+@pytest.mark.parametrize("grade", [1, 2, 3])
+def test_extra_placement_slots_are_reserved_for_measurement(grade):
+    _, answers = _run(UP_TO[grade])
+    topics = [SKILL_MAP.get(a.skill_id).substrand for a in answers]
+    measured = {topic for topic in topics if topic in {"length", "mass", "capacity"}}
+    assert len(answers) <= 12 + len(measured)
+    if grade == 3:
+        assert measured == {"length", "mass", "capacity"}
+    else:
+        assert not measured

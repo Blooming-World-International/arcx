@@ -1,0 +1,15 @@
+strand: measurement
+substrand: capacity
+
+skills:
+  - id: calculate-litres
+    name: Add and subtract litres
+    grade: 3
+    requires: [add-within-10, subtract-within-10]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Solve word problems with whole litres up to 5.
+      Use the same unit throughout and give the number of litres.
+    examples:
+      - One jug holds 2 litres. Another holds 3 litres. How many litres do they hold altogether?
+      - A bucket contains 5 litres of water. Amina pours out 2 litres. How many litres remain?

@@ -45,7 +45,9 @@ from typing import Literal
 
 from services.skill_map import SkillMap
 
-MAX_PROBLEMS = 12  # never more than this many questions in all
+BASE_PROBLEMS = 12
+MEASUREMENT_TOPICS = {"length", "mass", "capacity"}
+MAX_PROBLEMS = BASE_PROBLEMS + len(MEASUREMENT_TOPICS)
 CORE_PROBLEMS = 5  # at most this many on the number skills, so other topics get a turn
 MAX_WRONG = 3  # wrong answers that end the number skills, or the check if none were right
 MAX_WRONG_IN_ALL = 5  # the check ends after this many wrong answers: enough hard questions
@@ -105,7 +107,12 @@ def placement_state(
     nxt = check.next_skill()
     if nxt is None:
         return state(None, "all-decided")
-    if len(answers) >= MAX_PROBLEMS or check.wrong_count >= MAX_WRONG_IN_ALL:
+    # Reserve the extra slots for measurement, preserving the shorter check
+    # for learners who have not reached these topics.
+    topics = {skill_map.get(answer.skill_id).substrand for answer in answers}
+    topics.add(skill_map.get(nxt).substrand)
+    limit = BASE_PROBLEMS + len(topics & MEASUREMENT_TOPICS)
+    if len(answers) >= limit or check.wrong_count >= MAX_WRONG_IN_ALL:
         return state(None, "enough-problems")
     return state(nxt, None)
 
@@ -133,7 +140,7 @@ class _Check:
                 topics.setdefault(s.substrand, []).append(s.id)
         # Test division before its supporting topics when the learner is ready.
         # One typed answer can settle multiplication, patterns and sharing too,
-        # leaving room for other topics within the twelve-question limit.
+        # leaving room for other topics within the question limit.
         self.topics = [topics[name] for name in sorted(topics, key=lambda name: name != "division")]
         self.topic_of = {sid: i for i, topic in enumerate(self.topics) for sid in topic}
 

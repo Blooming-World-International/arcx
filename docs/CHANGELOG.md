@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- Grade 3 learners can solve [measurement problems](manuals/teachers.md#teach-measurement-in-grade-3) offline in metres, kilograms and litres. Placement allows one extra question per eligible measurement topic, up to 15 questions overall. The CASE export includes all three new skills.
+
 - Grade 3 learners can practise [three-digit addition and subtraction](manuals/teachers.md#teach-three-digit-arithmetic) offline with place-value diagrams, worked examples and feedback on missed exchanges. The CASE export includes the four new skills.
 
 - Grade 2 and 3 learners can practise [multiplication and exact division](CURRICULUM.md#equal-groups-in-grades-2-and-3) with interactive arrays, sharing, countable bags, offline word problems and read-aloud symbols. The teacher guide and placement check include four new skills. The term assessment bank is unchanged by this addition.

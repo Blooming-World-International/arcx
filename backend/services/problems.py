@@ -497,6 +497,26 @@ def _read_clock(skill: Skill, hour: int, minute: int) -> Problem:
     )
 
 
+@generator("calculate-metres")
+@generator("calculate-kilograms")
+@generator("calculate-litres")
+def _measurement(skill: Skill, rng: random.Random) -> Problem:
+    total = rng.randint(2, skill.numbers.max)
+    part = rng.randint(1, total - 1)
+    if rng.choice((True, False)):
+        problem = _add(skill, part, total - part)
+    else:
+        problem = _subtract(skill, total, part)
+    a, b = problem.operands
+    unit = f"problem.{skill.substrand}-unit"
+    question = msg(
+        f"problem.{skill.substrand}-{problem.kind}",
+        a=msg(unit, count=a),
+        b=msg(unit, count=b),
+    )
+    return Problem(skill.id, problem.kind, question, problem.operands, problem.answer)
+
+
 def exchange_places(a: int, b: int, subtract: bool) -> tuple[int, ...]:
     """Place values receiving a carry or lending a unit. Include chained exchanges."""
     return tuple(

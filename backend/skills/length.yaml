@@ -1,0 +1,15 @@
+strand: measurement
+substrand: length
+
+skills:
+  - id: calculate-metres
+    name: Add and subtract metres
+    grade: 3
+    requires: [add-within-10, subtract-within-10]
+    numbers: { min: 1, max: 10 }
+    description: >
+      Solve word problems with whole metres up to 10.
+      Use the same unit throughout and give the number of metres.
+    examples:
+      - A red ribbon is 2 metres long. A blue ribbon is 3 metres long. How many metres long are they together?
+      - A red ribbon is 5 metres long. A blue ribbon is 2 metres long. How many metres longer is the red ribbon?
