@@ -1,5 +1,5 @@
 # Common developer tasks. Run `make help` to list them.
-.PHONY: help setup model backend frontend start test lint format build skills misconceptions problems package-linux docs eval benchmark loadtest
+.PHONY: help setup model backend frontend start test lint format build skills misconceptions problems package-linux docs docs-build eval benchmark loadtest
 
 OLLAMA_MODEL ?= qwen2.5:1.5b
 # Where `make start` listens. ARCX_HOST=0.0.0.0 is hub mode (needs ARCX_ADMIN_PIN).
@@ -39,8 +39,13 @@ skills: ## Check the skill map files and list skills in teaching order
 misconceptions: ## List how many mistakes each skill recognises (aim: 3)
 	cd backend && uv run python -m services.misconceptions
 
+MKDOCS := uv run --python 3.12 --with-requirements docs/requirements.txt mkdocs
+
 docs: ## Preview the documentation site on http://localhost:8001 (needs uv)
-	uvx --with-requirements docs/requirements.txt mkdocs serve -a localhost:8001
+	$(MKDOCS) serve -a localhost:8001
+
+docs-build: ## Validate documentation and generate site/
+	$(MKDOCS) build --strict
 
 problems: ## Print sample problems for every skill
 	cd backend && uv run python -m services.problems

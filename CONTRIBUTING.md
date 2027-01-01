@@ -30,6 +30,17 @@ Read [docs/PEDAGOGY.md](docs/PEDAGOGY.md) first. It explains how the tutor teach
 
 Follow the [Quick start](README.md#quick-start-for-developers) or the detailed [docs/SETUP.md](docs/SETUP.md). You don't need the model to run the tests, because Ollama is mocked.
 
+## Documentation
+
+With Make and uv installed, run these commands from the repository root. uv sets up Python 3.12 and the documentation dependencies automatically.
+
+- `make docs` starts a live preview at <http://localhost:8001>.
+- `make docs-build` generates `site/` and fails on missing navigation entries or broken internal page and anchor links. CI runs this command on pull requests and pushes to main.
+
+Edit Markdown in `docs/` and specifications in `specs/` (linked from `docs/specs`). Add new pages to `nav` in `mkdocs.yml`. Leave the generated `site/` directory out of commits.
+
+Read the Docs builds separately using [the hosting configuration](.readthedocs.yaml). Check [latest](https://arcx.readthedocs.io/en/latest/) after merging and [stable](https://arcx.readthedocs.io/en/stable/) after releasing.
+
 ## Workflow
 
 1. **Find or open an issue.** Comment "I'd like to work on this" so others know. For anything large, discuss the approach in the issue before writing code.
