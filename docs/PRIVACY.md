@@ -23,17 +23,19 @@ ARC<sub>x</sub> is open-source software made by its contributors. **The contribu
 
 ## What ARC<sub>x</sub> stores, and where
 
-Everything is stored **only on the device ARC<sub>x</sub> runs on**, in one SQLite database file. Nothing is sent to the contributors, to the AI model's makers, or to anyone else.
+The hub keeps learner records in SQLite. A browser can also hold unsent answers in `arcx-outbox`. Home practice stores a learner code, nickname, avatar, exercises and progress in `arcx-home-practice` on the phone. Answers sync to the hub when it becomes reachable. Before handing a device to another family, confirm that answers have synced, then clear the site's browser data. Clearing it early can lose answers. Include these devices, database backups and exported files in deletion requests.
+
+**AI questions.** Some questions go to Ollama as typed. Keep `OLLAMA_BASE_URL` at its default (`http://localhost:11434`) and use a locally running model. A remote endpoint or cloud model can disclose free text, including personal details typed by mistake. Check both settings before learners use the tutor. Core lessons work without Ollama.
 
 | Data | Personal? | Why |
 | --- | --- | --- |
 | A nickname and an animal per learner (never a real full name), and the class | Yes, in context | So a child can find their card |
-| 3 secret pictures per learner, a random id and a 6-character code | No (random) | Signing in, and syncing answers from tablets |
+| 3 secret pictures per learner, a random id and a 6-character code | Yes, when linked to a learner | Signing in, and syncing answers from tablets |
 | Answers, hints used, skills practised and mastered, placement and assessment results | Yes | Teaching: choosing the next skill and showing progress to the teacher |
 | Grown-ups' PINs (hashed) | No | Keeping children out of the grown-ups' screens |
 | Weekly class summaries (no names, ids or nicknames, nothing about fewer than 5 learners) | No | Only for the optional county export |
 
-ARC<sub>x</sub> collects no names, birth dates, photos, voices, locations, phone numbers or contact details, and has no telemetry, analytics or advertising. Full detail: [Child safety](CHILD_SAFETY.md#data-and-privacy).
+ARC<sub>x</sub> does not request real names, birth dates, photos, voices, locations, phone numbers or contact details, and has no telemetry, analytics or advertising. Full detail: [Child safety](CHILD_SAFETY.md#data-and-privacy).
 
 ## How it follows the Act
 
@@ -44,10 +46,10 @@ ARC<sub>x</sub> collects no names, birth dates, photos, voices, locations, phone
 - **Accuracy:** a teacher can re-run a learner's placement check, reset their progress, or move them to the right class.
 - **Storage limitation:** learners are **deleted automatically at the end of their school year** (1 January), unless a teacher keeps the class (`ARCX_RETENTION`, on by default).
 - **Integrity and confidentiality:** grown-ups' screens need a PIN, and each child's lessons need their secret pictures. On the Raspberry Pi hub image, the data is encrypted (LUKS2), so a lost card can't be read.
-- **No transfer out of Kenya:** the data never leaves the device, except the optional county export, which goes to a county server in Kenya.
+- **Data location:** verify where the hub, practice devices, model and any county server process data before deployment.
 
 **Data protection by design and by default (section 41).** The defaults are the private ones:
-- nothing leaves the device;
+- learner answers sync to the school hub when using a connected device;
 - county export is off;
 - automatic deletion is on;
 - the AI runs on the device;
@@ -68,13 +70,13 @@ ARC<sub>x</sub> collects no names, birth dates, photos, voices, locations, phone
 ## Files a hub's runner can make
 
 - **Open data** (**School usage → Download open data**): class totals only, under the same rules as the county export below. Made to be published.
-- **Answers as xAPI statements** (`python -m tools.xapi`, run on the hub, [spec](specs/xapi/v1.md)): one statement per answer, for a learning record store or research. Learners appear only as a code made for that export, which can't be linked to them or to another export, but it is still **data about individual children**. Share it only for research, after a DPIA and under a data agreement.
+- **Answers as xAPI statements** (`python -m tools.xapi`, run on the hub, [spec](specs/xapi/v1.md)): one statement per answer, for a learning record store or research. Learners appear only as a code made for that export, which reduces direct identification but cannot rule out re-identification, but it is still **data about individual children**. Share it only for research, after a DPIA and under a data agreement.
 
 The app never sends either file anywhere.
 
 ## The county export
 
-The only feature that sends data off a hub sends weekly class totals to a county server: no names, nicknames or learner ids, and nothing that counts fewer than 5 learners. It is encrypted to the county's key and signed by the hub.
+The optional county export sends weekly class totals to a county server: no names, nicknames or learner ids, and nothing that counts fewer than 5 learners. It is encrypted to the county's key and signed by the hub.
 
 It ships **switched off**. It needs both `ARCX_EXPORT=1` and the county's public key, and **neither may be set until the DPIA is done, the county is registered with the ODPC, and the county data agreement is signed.**
 

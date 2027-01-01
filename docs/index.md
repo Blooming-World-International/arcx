@@ -52,7 +52,7 @@ You don't have to write code to help: teachers, parents, designers and translato
 
 ## SDG 4: Quality Education
 
-ARC<sub>x</sub> works towards the UN's [Sustainable Development Goal 4](https://sdgs.un.org/goals/goal4), *quality education for all*. It builds early numeracy skill by skill (target 4.1), and runs offline on modest hardware with read-aloud and picture sign-in, so schools without internet and children who can't read yet can use it (4.5). Children's data stays on the school's own device (4.a; see [Privacy](PRIVACY.md)), and teachers get the plans and tools to reach every child at their own level (4.c).
+ARC<sub>x</sub> works towards the UN's [Sustainable Development Goal 4](https://sdgs.un.org/goals/goal4), *quality education for all*. It builds early numeracy skill by skill (target 4.1), and runs offline on modest hardware with read-aloud and picture sign-in, so schools without internet and children who can't read yet can use it (4.5). Schools can run lessons on their own devices (4.a; see [Privacy](PRIVACY.md)), and teachers get the plans and tools to reach every child at their own level (4.c).
 
 ## Ownership and licences
 
