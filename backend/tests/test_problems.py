@@ -34,9 +34,9 @@ def _many(skill_id: str, runs: int = RUNS) -> list[Problem]:
 def _expected_answer(p: Problem) -> int:
     """Recalculate the answer independently from the problem's kind and numbers."""
     match p.kind:
-        case "add":
+        case "add" | "column-add":
             return sum(p.operands)
-        case "subtract":
+        case "subtract" | "column-subtract":
             a, b = p.operands
             return a - b
         case "missing-addend":
@@ -415,3 +415,22 @@ def test_placement_uses_nontrivial_facts_without_stories(skill):
         assert not problems.is_story(problem)
         assert min(*problem.operands, problem.answer) > 1
         assert problem.answer == _expected_answer(problem)
+
+
+@pytest.mark.parametrize("operation", ["add", "subtract"])
+@pytest.mark.parametrize("regroup", [False, True])
+def test_three_digit_arithmetic(operation, regroup):
+    items = _many(f"{operation}-three-digits" + ("-regroup" if regroup else ""))
+    subtract = operation == "subtract"
+    assert {len(str(p.operands[1])) for p in items} == ({2, 3} if subtract else {1, 2, 3})
+    if regroup and not subtract:
+        assert any(p.answer == 1000 for p in items)
+    for p in items:
+        a, b = p.operands
+        assert 100 <= a <= 999 and 0 < p.answer <= 1000
+        exchanges = carry = 0
+        for _ in range(3):
+            carry = int(a % 10 < b % 10 + carry if subtract else a % 10 + b % 10 + carry >= 10)
+            exchanges += carry
+            a, b = a // 10, b // 10
+        assert exchanges == int(regroup)

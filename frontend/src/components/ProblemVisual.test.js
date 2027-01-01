@@ -276,3 +276,10 @@ describe('equal groups in multiplication and division', () => {
     expect(w.find('.plus').exists()).toBe(false)
   })
 })
+
+it('aligns shorter operands and marks the exchange without solving the sum', () => {
+  const w = show('columns', { a: 247, b: 36, exchange: 10, subtract: 0 })
+  expect(w.findAll('td').map(cell => cell.text())).toEqual(['', '2', '4', '7', '+', '', '3', '6'])
+  expect(w.find('th.marked').text()).toBe('Tens')
+  expect(w.find('figure').attributes('aria-label')).toContain('247 plus 36')
+})

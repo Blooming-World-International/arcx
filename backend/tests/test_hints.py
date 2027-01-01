@@ -9,7 +9,7 @@ import re
 import pytest
 
 from services.answer_checker import check_answer
-from services.hints import STEPS, hint_ladder, strategy
+from services.hints import STEPS, hint_ladder, strategy, worked_steps
 from services.problems import DAYS, Problem, answer_text, generate_problem
 from services.skill_map import load_skill_map
 
@@ -21,6 +21,7 @@ VISUAL_TYPES = {
     "base-ten",
     "coins",
     "jumps",
+    "columns",
     "clock",
     "week",
     "shape",
@@ -388,3 +389,29 @@ def test_line_steps_say_one_line_not_one_lines():
     example = hint_ladder(one_curved, skill, random.Random(1))[2].example
     if example.problem.answer == 1:
         assert "There is 1" in example.steps[-1]
+
+
+@pytest.mark.parametrize(
+    "operation,a,b,answer,place,calculation",
+    [
+        ("add", 247, 36, 283, 10, "4 + 3 + 1 = 8"),
+        ("add", 460, 250, 710, 100, "4 + 2 + 1 = 7"),
+        ("add", 400, 600, 1000, 1000, "4 + 6 = 10"),
+        ("subtract", 724, 53, 671, 100, "12 − 5 = 7"),
+        ("subtract", 563, 127, 436, 10, "13 − 7 = 6"),
+    ],
+)
+def test_column_exchange_picture_and_steps(operation, a, b, answer, place, calculation):
+    skill = SKILL_MAP.get(f"{operation}-three-digits-regroup")
+    problem = Problem(skill.id, f"column-{operation}", "", (a, b), answer)
+    picture = hint_ladder(problem, skill, random.Random(42))[1].visual
+    assert picture.type == "columns"
+    assert picture.params == {
+        "a": a,
+        "b": b,
+        "subtract": int(operation == "subtract"),
+        "exchange": place,
+    }
+    steps = worked_steps(problem)
+    assert any(calculation in step for step in steps)
+    assert steps[-1].endswith(f"= {answer}.")

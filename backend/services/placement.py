@@ -12,8 +12,7 @@ It runs in two parts, so every topic gets a look, not only the biggest one:
    MAX_WRONG wrong answers.
 2. **Sample the other topics**, starting with division when the learner is ready.
    It starts at the highest grade of the number skills the learner knows, or a grade
-   above when they got none of the number skills up to it wrong: the number skills only go up to
-   Grade 2, so only the topics can show a learner is at Grade 3. After a wrong topic
+   above when they got none of the number skills up to it wrong. After a wrong topic
    answer the later topics are asked a grade lower. Then, while there is room: one
    easier question in each topic answered wrong, and one harder in each answered right.
    Any room left goes to skills not reached yet whose prerequisites they have shown.
@@ -217,6 +216,11 @@ class _Check:
             if not candidates:
                 return None
         open_core = {s for s in self.core if self.open(s)}
+
+        # After an unbroken run, use the last core slot to check the furthest
+        # reachable skill. A miss still leaves its prerequisites undecided.
+        if self.core_asked == CORE_PROBLEMS - 1 and not self.core_wrong:
+            return max(candidates, key=lambda sid: len(self.below[sid] & open_core))
 
         def settles(sid: str) -> int:
             return min(1 + len(self.below[sid] & open_core), 1 + len(self.above[sid] & open_core))

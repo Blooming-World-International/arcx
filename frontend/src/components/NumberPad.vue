@@ -7,7 +7,7 @@ import { t } from '../lib/i18n.js'
 
 const props = defineProps({
   modelValue: { type: String, required: true },
-  maxLength: { type: Number, default: 3 },
+  maxLength: { type: Number, default: 4 },
   disabled: { type: Boolean, default: false },
 })
 const emit = defineEmits(['update:modelValue', 'submit'])

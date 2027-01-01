@@ -22,7 +22,7 @@ from dataclasses import dataclass
 from typing import Literal
 
 from services.mastery import FirstAnswer
-from services.problems import Problem, generate_problem, pattern_terms
+from services.problems import Problem, exchange_places, generate_problem, pattern_terms
 from services.skill_map import Skill
 
 Size = Literal["small", "medium", "large"]
@@ -65,6 +65,8 @@ def _numbers(p: Problem) -> list[int]:
 def _regrouping(p: Problem) -> bool:
     """Sums and word problems alike. Within 10, 7 + 3 is making ten and 10 − 3 is
     taking from ten, not regrouping: that needs a ten to cross."""
+    if p.kind in ("column-add", "column-subtract"):
+        return bool(exchange_places(*p.operands, p.kind == "column-subtract"))
     if p.kind not in ("add", "subtract") or len(p.operands) != 2:
         return False
     a, b = p.operands

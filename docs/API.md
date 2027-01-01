@@ -123,6 +123,8 @@ The hint ladder, from `start` (`nudge`, `picture` or `worked-example`) onwards. 
 ```
 Visual types and their `params` are listed in `backend/services/hints.py` (`Visual`). For a `number-line`, `blank` is the position the child fills in, so **always draw that box empty**.
 
+For a `columns` picture, align integers `a` and `b` on the ones column. Show subtraction when `subtract` is 1 and addition when it is 0. Mark the place receiving a carry or lending a unit using `exchange` (10, 100 or 1000). Zero means no exchange. Leave the answer blank and allow four digits on the keypad.
+
 Errors: `404` if the problem isn't known, `422` for an invalid `start`.
 
 ### `GET /api/lesson/problems/{id}/solution`

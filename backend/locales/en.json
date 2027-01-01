@@ -1,5 +1,8 @@
 {
+  "place-names": ["Ones", "Tens", "Hundreds"],
   "problem": {
+    "column-add": "A library in Eldoret has {a} books. It receives {b} more. How many books does it have now?",
+    "column-subtract": "A farm in Meru packs {a} oranges. It sends {b} to market. How many are left?",
     "multiply": "At the market in Kisumu, {groups} baskets each hold {size} mangoes. How many mangoes are there altogether?",
     "divide": "A baker in Nakuru shares {total} mandazi equally among {parts} trays. How many go on each tray?",
     "group": "A seller in Kitale packs {total} oranges in bags of {size}. How many bags are filled?",
@@ -106,6 +109,8 @@
   "hint": {
     "story": "The story is the sum {sum}. ",
     "nudge": {
+      "column-add": "Line up the ones, tens and hundreds. Start on the right. Can you make a new bundle?",
+      "column-subtract": "Start at the ones. If there are too few, exchange a bundle from the next place.",
       "multiply": "Make {a} equal rows. Put {b} in each row, then count on by {b}.",
       "divide": "Make {b} equal shares from {a}. Give one to each share in turn.",
       "group": "Take {b} at a time from {a}. Count how many groups you make.",
@@ -151,6 +156,8 @@
       "fallback": "Let's try it together, one small step at a time."
     },
     "picture": {
+      "columns": "Start with the ones on the right. Work across one column at a time.",
+      "columns-exchange": "Look at the highlighted place. Exchange one bundle there for ten smaller units, or bundle ten into one.",
       "multiply": "Tap along each row. Keep counting when you start the next row.",
       "divide": "Look at one share. Count only the things inside that share.",
       "group": "Each box is one group. Count the boxes, not all the things.",
@@ -188,6 +195,8 @@
     },
     "example": "Here's one I solved. Now you try yours the same way.",
     "steps": {
+      "borrow-column": "{label}: trade one from the column on the left for ten here.",
+      "carry-column": "Write {digit}. Carry one to the next place on the left.",
       "multiply": "Count {a} rows in steps of {b}: {totals}.",
       "divide": "Share {a} equally among {b}. Check by multiplying: {b} × {each} = {a}.",
       "group": "Jump back by {b}: {jumps}. Count the jumps to zero.",
