@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arcx.readthedocs.io/en/stable/specs/class-summary/v2.schema.json",
+  "$defs": {
+    "base64": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9+/]+={0,2}$"
+    },
+    "file": {
+      "title": "Export file (.arcxexport)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "hub",
+        "signature",
+        "data"
+      ],
+      "properties": {
+        "format": {
+          "const": 2
+        },
+        "hub": {
+          "$ref": "#/$defs/base64",
+          "description": "The hub's Ed25519 public key"
+        },
+        "signature": {
+          "$ref": "#/$defs/base64",
+          "description": "The hub's Ed25519 signature of the bytes in data, before base64"
+        },
+        "data": {
+          "$ref": "#/$defs/base64",
+          "description": "The body, as JSON, sealed (libsodium sealed box) to the county's X25519 public key"
+        }
+      }
+    },
+    "body": {
+      "title": "Export body (the file's data, opened)",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hub",
+        "created_at",
+        "items",
+        "format"
+      ],
+      "properties": {
+        "hub": {
+          "$ref": "#/$defs/base64",
+          "description": "The same key as the file's hub"
+        },
+        "created_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(Z|[+-]\\d{2}:\\d{2})$"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "ref",
+              "payload",
+              "revision"
+            ],
+            "properties": {
+              "kind": {
+                "const": "class-week"
+              },
+              "ref": {
+                "type": "string",
+                "pattern": "^\\d+/\\d{4}-\\d{2}-\\d{2}$",
+                "description": "class_id/week: the same ref again replaces the earlier summary"
+              },
+              "payload": {
+                "anyOf": [
+                  {
+                    "$ref": "https://arcx.readthedocs.io/en/stable/specs/class-summary/v1.schema.json"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9223372036854775807
+              }
+            }
+          }
+        },
+        "format": {
+          "const": 2
+        }
+      }
+    }
+  },
+  "$ref": "#/$defs/file"
+}

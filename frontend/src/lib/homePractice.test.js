@@ -37,3 +37,13 @@ describe('homePractice', () => {
     expect(homePractice.get()).toBeNull()
   })
 })
+
+it('clears only the deleted learner on a confirmed hub response', async () => {
+  homePractice.save(AMANI, BATCH)
+  const error = (status, detail) => () => Promise.reject({ status, detail })
+  await homePractice.reconcile(error(0))
+  await homePractice.reconcile(error(404))
+  expect(homePractice.get()).toBeTruthy()
+  await homePractice.reconcile(error(404, 'Learner not found'))
+  expect(homePractice.get()).toBeNull()
+})

@@ -171,6 +171,8 @@ The guides in `docs/` are also published as a website: **https://arcx.readthedoc
 | --- | --- |
 | [docs/PRIVACY.md](docs/PRIVACY.md) | What is stored and where, and how it follows Kenya's Data Protection Act |
 | [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md) | Every dependency and the AI model, with their licences |
+| [Dashboard access](docs/DASHBOARDS.md) | School, teacher, parent and county sign-in, ports and configuration |
+| [County setup](docs/manuals/county.md) | Run a fictional demo, register schools and verify transfers |
 | [docs/WHO_USES_WHAT.md](docs/WHO_USES_WHAT.md) | **Which part is yours:** learners, teachers, parents, whoever runs the hub, county staff and developers, each with a step-by-step manual |
 | [docs/manuals/linux-hub.md](docs/manuals/linux-hub.md) | Setting up a Linux computer as a school's hub, from the `.deb`, and running it day to day |
 | [docs/PEDAGOGY.md](docs/PEDAGOGY.md) | **Start here.** How the tutor teaches, and why, plus an FAQ |

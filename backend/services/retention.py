@@ -59,6 +59,12 @@ def run(db: Database, skill_ids: list[str], timezone: str) -> dict[int, int]:
                 (c.id,),
             ).fetchone()[0]
             learners = conn.execute("DELETE FROM learners WHERE class_id = ?", (c.id,)).rowcount
+            if learners and exporting:
+                # End-of-year retention keeps already delivered aggregate history.
+                conn.execute(
+                    "UPDATE outbox SET archived=1 WHERE kind=? AND ref LIKE ?",
+                    (aggregates.KIND, f"{c.id}/%"),
+                )
             if learners:
                 log.warning(
                     "Retention: deleted %d learners and %d answers from %s (school year %d)",

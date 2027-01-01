@@ -59,3 +59,14 @@ describe('outbox', () => {
     expect(pending()).toBe(0)
   })
 })
+
+it('keeps queued work on transient errors and skips deleted problems on retry', async () => {
+  enqueue('/deleted', {})
+  enqueue('/other', {})
+  for (const status of [401, 408, 429]) {
+    await flush(() => Promise.reject(new ApiError(status)))
+    expect(pending()).toBe(2)
+  }
+  await flush(vi.fn().mockRejectedValueOnce(new ApiError(404)).mockResolvedValue({}))
+  expect(pending()).toBe(0)
+})

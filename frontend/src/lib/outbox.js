@@ -43,8 +43,8 @@ export function flush(send) {
           await send(item.path, item.body)
         } catch (e) {
           // Can't reach the hub, or it's struggling: try again later, in order.
-          if (e.status === 0 || e.status >= 500) break
-          // 409: saved already. Other errors (problem gone): it can never be saved.
+          if (![400, 404, 409, 410, 422].includes(e.status)) break
+          // 409: saved already. Invalid answers or deleted problems: it can never be saved.
         }
         write(read().slice(1))
         delivered++

@@ -59,6 +59,7 @@ def test_with_county_export_on_a_class_waits_for_its_summaries(new_year, switche
     with db.connect() as conn:
         conn.execute("UPDATE outbox SET exported_at = 'now'")
     assert retention.run(db, SKILLS, TZ) == {east.id: len(NAMES)}
+    assert retention.exports.waiting(db, SKILLS) == 0
 
 
 def test_off_or_without_a_year_nothing_is_deleted(new_year, monkeypatch):
@@ -70,3 +71,20 @@ def test_off_or_without_a_year_nothing_is_deleted(new_year, monkeypatch):
     assert retention.deletes_on(ClassStore(db).get(east.id)) is None
     assert retention.run(db, SKILLS, TZ) == {}
     assert len(learners.list(east.id)) == len(NAMES)
+
+
+def test_deletion_audit_checks_snapshots_without_modifying_them(school):  # noqa: F811
+    import sqlite3
+    from contextlib import closing
+    from uuid import UUID
+
+    from tools.check_deletion import check
+
+    db, ids, learners = school
+    uid = UUID(learners.get(ids[0]).public_id)
+    backup = db.path.with_name(db.path.name + ".bak-16")
+    with db.connect() as conn, closing(sqlite3.connect(backup)) as copy:
+        conn.backup(copy)
+    learners.delete(ids[0])
+    assert check(db.path, uid) == {db.path.name: "absent", backup.name: "present"}
+    assert learners.get(ids[1])

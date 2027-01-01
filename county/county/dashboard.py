@@ -2,7 +2,7 @@
 summarised them (backend/services/aggregates.py), and the classes using ARCx too little.
 
 Numbers are shown as the hub sent them. A count the hub left out (null: fewer than
-5 learners) shows as "under 5"; for active learners that means low use.
+5 learners) shows as "under 5"; a suppressed count may leave participation unknown.
 """
 
 from __future__ import annotations
@@ -37,7 +37,9 @@ def schools(store: Store) -> list[School]:
                       (SELECT MAX(i.imported_at) FROM imports i WHERE i.hub = h.key) AS last
                FROM hubs h ORDER BY h.school, h.rowid"""
         ).fetchall()
-        rows = conn.execute("SELECT hub, payload FROM summaries WHERE kind = ?", (KIND,))
+        rows = conn.execute(
+            "SELECT hub, payload FROM summaries WHERE kind = ? AND payload != 'null'", (KIND,)
+        )
         weeks: dict[str, dict[int, list[dict]]] = defaultdict(lambda: defaultdict(list))
         for r in rows:
             p = json.loads(r["payload"])
@@ -56,9 +58,12 @@ def schools(store: Store) -> list[School]:
     ]
 
 
-def low_use(week: dict, share: float) -> bool:
+def low_use(week: dict, share: float) -> bool | None:
     active = week["active_learners"]
-    return active is None or active < share * week["learners"]
+    threshold = share * week["learners"]
+    if active is None:
+        return True if 4 < threshold else None
+    return active < threshold
 
 
 def alerts(found: list[School], share: float) -> list[Alert]:

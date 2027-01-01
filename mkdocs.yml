@@ -41,6 +41,7 @@ nav:
   - What's new: CHANGELOG.md
   - Who uses what:
       - Start here: WHO_USES_WHAT.md
+      - Open the dashboards: DASHBOARDS.md
       - Learners: guides/learners.md
       - Teachers: guides/teachers.md
       - Parents: guides/parents.md
@@ -52,6 +53,7 @@ nav:
       - Install: INSTALL.md
       - Hub image (Raspberry Pi 5): HUB_IMAGE.md
   - Manuals:
+      - County dashboard setup and testing: manuals/county.md
       - A Linux computer as the hub: manuals/linux-hub.md
       - Teachers: manuals/teachers.md
       - Helping children use it: manuals/learners.md
@@ -70,10 +72,12 @@ nav:
       - Releasing: RELEASING.md
   - About:
       - Digital Public Goods review: DPG.md
+      - Pilot privacy review: PILOT_PRIVACY.md
       - Privacy and data protection: PRIVACY.md
       - Dependencies and licences: DEPENDENCIES.md
   - Specifications:
       - Overview and versions: specs/README.md
+      - County exchange v2: specs/class-summary/v2.md
       - Class summary export: specs/class-summary/v1.md
       - Skill map and CASE: specs/skill-map/v1.md
       - Content pack: specs/content-pack/v1.md

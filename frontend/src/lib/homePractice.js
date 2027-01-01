@@ -36,6 +36,21 @@ export const homePractice = {
     kept.done = [...new Set([...kept.done, problemId])]
     localStorage.setItem(KEY, JSON.stringify(kept))
   },
+  async reconcile(lookup) {
+    const id = homePractice.get()?.learner?.public_id
+    if (!id) return false
+    try {
+      await lookup(id)
+    } catch (error) {
+      // Never erase practice on a network failure or a generic proxy 404.
+      if (error.status === 404 && error.detail === 'Learner not found' &&
+          homePractice.get()?.learner?.public_id === id) {
+        homePractice.clear()
+        return true
+      }
+    }
+    return false
+  },
   clear() {
     localStorage.removeItem(KEY)
   },

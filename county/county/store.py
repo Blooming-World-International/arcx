@@ -50,6 +50,9 @@ class Store:
         path.parent.mkdir(parents=True, exist_ok=True)
         with self.connect() as conn:
             conn.executescript(SCHEMA)
+            conn.execute("BEGIN IMMEDIATE")
+            if "revision" not in {r["name"] for r in conn.execute("PRAGMA table_info(summaries)")}:
+                conn.execute("ALTER TABLE summaries ADD COLUMN revision INTEGER NOT NULL DEFAULT 0")
 
     @contextmanager
     def connect(self) -> Iterator[sqlite3.Connection]:

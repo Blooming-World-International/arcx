@@ -132,3 +132,16 @@ def test_refresh_rewrites_only_changed_summaries(school):
     with db.connect() as conn:
         waiting = conn.execute("SELECT COUNT(*) FROM outbox WHERE exported_at IS NULL")
         assert waiting.fetchone()[0] == 2
+
+
+def test_withdraw_previous_weeks_when_class_becomes_too_small(school):
+    db, ids, learners = school
+    assert refresh(db, SKILLS, TZ, 2) == 2
+    for learner in ids[:2]:
+        learners.delete(learner)
+    assert refresh(db, SKILLS, TZ, 1) == 2
+    assert refresh(db, SKILLS, TZ, 1) == 0
+    with db.connect() as conn:
+        assert [tuple(r) for r in conn.execute("SELECT revision,payload FROM outbox")] == [
+            (2, "null")
+        ] * 2

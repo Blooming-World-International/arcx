@@ -102,3 +102,8 @@ def test_every_page_says_it_is_for_county_staff(client, store):
 def test_names_are_escaped(client, store):
     store.add_hub("other-key", "<script>alert(1)</script>")
     assert "<script>alert" not in client.get("/").text
+
+
+@pytest.mark.parametrize("size,result", [(5, None), (8, None), (9, True)])
+def test_hidden_usage_is_only_low_when_certain(size, result):
+    assert low_use({"learners": size, "active_learners": None}, 0.5) is result

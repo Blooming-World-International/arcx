@@ -48,7 +48,7 @@ Give teachers the teacher PIN, never the hub PIN. Without `ARCX_TEACHER_PIN`, yo
 - **End of year:** on 1 January, learners of classes whose school year has ended are deleted, after their county summaries are sent if export is on (`ARCX_RETENTION`, on by default). Teachers see the warning from 1 October.
 - **Capacity:** how many tablets one computer serves is in [Install](../INSTALL.md#how-many-learners-one-computer-can-serve).
 
-**What you don't see** when a teacher PIN is set: the teaching screens (class progress, plan, report). Learners' names never leave the hub.
+**What you don't see** when a teacher PIN is set: the teaching screens (class progress, plan, report). County summaries exclude learner names. See [Connect a school](../manuals/county.md#connect-a-school) for keys and upload settings.
 
 **A Raspberry Pi 5 as the hub:** flash the [hub image](../HUB_IMAGE.md) and set the PIN in `arcx.txt` on the card; no keyboard or screen needed.
 

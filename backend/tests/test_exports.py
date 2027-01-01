@@ -151,3 +151,30 @@ def test_open_data_downloads_while_county_export_is_off(school, monkeypatch):  #
         for who in (lr.nickname, lr.public_id, lr.learner_code):
             assert who.lower() not in text
     assert "grade 2 east" not in text  # class names stay on the hub too
+
+
+def test_real_county_import_and_delayed_usb_after_withdrawal(switched_on, tmp_path, monkeypatch):
+    from pathlib import Path
+
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[2] / "county"))
+    from county.dashboard import schools
+    from county.imports import import_export
+    from county.store import Store
+
+    from tests.test_aggregates import SKILLS
+
+    db, ids, learners = switched_on
+    county = Store(tmp_path / "county.db")
+    county.add_hub(exports.hub_public_key(), "Test school")
+    original = exports.make(db, SKILLS)
+    delayed = exports.make(db, SKILLS)
+    import_export(county, original.data, COUNTY_PRIVATE)
+    assert schools(county)[0].classes
+    for learner in ids[:2]:
+        learners.delete(learner)
+    withdrawal = exports.make(db, SKILLS)
+    exports.mark(db, original)
+    assert exports.waiting(db, SKILLS) > 0
+    import_export(county, withdrawal.data, COUNTY_PRIVATE)
+    import_export(county, delayed.data, COUNTY_PRIVATE)
+    assert not schools(county)[0].classes

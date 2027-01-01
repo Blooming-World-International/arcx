@@ -20,7 +20,7 @@ Assessment averages are percent correct.</p>
     <tr{% if low_use(w) %} class="low"{% endif %}>
       <td>{{ w.week }}</td>
       <td class="num">{{ w.learners }}</td>
-      <td class="num">{{ w.active_learners | or_under_5 }}</td>
+      <td class="num">{{ w.active_learners | or_under_5 }}{% if low_use(w) is none %} (insufficient information){% endif %}</td>
       <td class="num">{{ w.minutes | or_under_5 }}</td>
       <td class="num">{{ w.sessions | or_under_5 }}</td>
       <td class="num">{{ w.mastered | length }}</td>

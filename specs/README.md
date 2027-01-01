@@ -4,6 +4,7 @@ The formats ARC<sub>x</sub> reads and writes, written down so other software can
 
 | Spec | Version | What it describes | Schema |
 | --- | --- | --- | --- |
+| [County exchange](class-summary/v2.md) | 2.0.0 | Revisioned updates and withdrawals using the v1 summary | [v2.schema.json](class-summary/v2.schema.json) |
 | [Class summary export](class-summary/v1.md) | 1.0.0 | Weekly class totals a hub sends to the county, and the open data file | [v1.schema.json](class-summary/v1.schema.json) |
 | [Skill map](skill-map/v1.md) | 1.0.0 | The skills, their grades and what each requires; exported as CASE | [v1.schema.json](skill-map/v1.schema.json) |
 | [Content pack](content-pack/v1.md) | 1.0.0 | The signed `.arcxpack` file and its manifest | [v1.schema.json](content-pack/v1.schema.json) |
@@ -22,7 +23,7 @@ Each spec has its own **semantic version**, `MAJOR.MINOR.PATCH`, independent of 
 
 The folder name holds the major version and the page's first lines hold the full version, with a list of changes at the end. Readers should **ignore fields they don't know**, so a `1.1` file still works for a `1.0` reader.
 
-Files say which major version they are where the format allows: `"format": 1` in packs and export files, `"format": "arcx-open-data-1"` in open data, `version` in each xAPI statement's profile category.
+Files say which major version they are where the format allows: `"format": 1` in packs and legacy export files, `"format": 2` in current county exchanges, `"format": "arcx-open-data-1"` in open data, `version` in each xAPI statement's profile category.
 
 ## Changing a spec
 

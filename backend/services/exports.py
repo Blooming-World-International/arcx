@@ -3,7 +3,7 @@
 Off unless ARCX_EXPORT is set and the county's public key is in
 backend/exports/county_key.txt. The file is JSON:
 
-    {"format": 1, "hub": <hub public key>, "signature": ..., "data": ...}
+    {"format": 2, "hub": <hub public key>, "signature": ..., "data": ...}
 
 `data` is the summaries (services/aggregates.py) encrypted to the county's key
 (a libsodium sealed box: only the county can read it). `signature` is the hub's
@@ -34,7 +34,7 @@ from services import aggregates, packs
 from services.db import Database, now
 
 COUNTY_KEY = Path(__file__).resolve().parent.parent / "exports" / "county_key.txt"
-FORMAT = 1
+FORMAT = 2
 SUFFIX = ".arcxexport"
 
 
@@ -45,7 +45,7 @@ class ExportError(Exception):
 @dataclass(frozen=True)
 class Export:
     data: bytes  # the file
-    rows: list[tuple[int, str]]  # (outbox id, payload) in it, to mark once delivered
+    rows: list[tuple[int, int]]  # (outbox id, revision) in it, to mark once delivered
 
 
 def county_key(path: Path = COUNTY_KEY) -> str | None:
@@ -90,17 +90,25 @@ def make(db: Database, skill_ids: list[str]) -> Export | None:
     aggregates.refresh(db, skill_ids, settings.TIMEZONE)
     with db.connect() as conn:
         rows = conn.execute(
-            "SELECT id, kind, ref, payload FROM outbox WHERE exported_at IS NULL ORDER BY id"
+            "SELECT id, revision, kind, ref, payload FROM outbox "
+            "WHERE exported_at IS NULL ORDER BY id"
         ).fetchall()
     if not rows:
         return None
     key = hub_key()
     hub = hub_public_key()
     body = {
+        "format": FORMAT,
         "hub": hub,
         "created_at": now(),
         "items": [
-            {"kind": r["kind"], "ref": r["ref"], "payload": json.loads(r["payload"])} for r in rows
+            {
+                "revision": r["revision"],
+                "kind": r["kind"],
+                "ref": r["ref"],
+                "payload": json.loads(r["payload"]),
+            }
+            for r in rows
         ],
     }
     sealed = SealedBox(PublicKey(base64.b64decode(county_key()))).encrypt(json.dumps(body).encode())
@@ -110,15 +118,15 @@ def make(db: Database, skill_ids: list[str]) -> Export | None:
         "signature": base64.b64encode(key.sign(sealed).signature).decode(),
         "data": base64.b64encode(sealed).decode(),
     }
-    return Export(json.dumps(data).encode(), [(r["id"], r["payload"]) for r in rows])
+    return Export(json.dumps(data).encode(), [(r["id"], r["revision"]) for r in rows])
 
 
 def mark(db: Database, export: Export) -> None:
     """Delivered. A summary that changed since stays waiting, to go in the next file."""
     with db.connect() as conn:
         conn.executemany(
-            "UPDATE outbox SET exported_at = ? WHERE id = ? AND payload = ?",
-            [(now(), i, payload) for i, payload in export.rows],
+            "UPDATE outbox SET exported_at = ? WHERE id = ? AND revision = ?",
+            [(now(), i, revision) for i, revision in export.rows],
         )
 
 
@@ -169,6 +177,10 @@ def read(data: bytes, county_private_key: str) -> tuple[str, list[dict]]:
         )
     except (ValueError, KeyError, TypeError, BadSignatureError, CryptoError) as e:
         raise ExportError(f"Not a good export file: {e}") from None
-    if file.get("format") != FORMAT or body.get("hub") != file["hub"]:
+    if (
+        file.get("format") not in (1, FORMAT)
+        or body.get("format", 1) != file["format"]
+        or body.get("hub") != file["hub"]
+    ):
         raise ExportError("Not a good export file: wrong format or hub")
     return file["hub"], body["items"]

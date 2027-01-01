@@ -13,18 +13,14 @@ import base64
 import hashlib
 import json
 from dataclasses import dataclass
+from datetime import datetime
 
 from nacl.exceptions import BadSignatureError, CryptoError
 from nacl.public import PrivateKey, SealedBox
 from nacl.signing import VerifyKey
 
+from county.contracts import BadExport, check_body, validate
 from county.store import Store, now
-
-FORMAT = 1
-
-
-class BadExport(Exception):
-    """The file can't be imported; the message says why."""
 
 
 @dataclass(frozen=True)
@@ -38,6 +34,7 @@ def open_export(data: bytes, private_key: str) -> tuple[str, dict]:
     """Check and decrypt a file. Returns (hub key, body)."""
     try:
         file = json.loads(data)
+        validate(file, file.get("format") if isinstance(file, dict) else None, "file")
         sealed = base64.b64decode(file["data"], validate=True)
         VerifyKey(base64.b64decode(file["hub"])).verify(sealed, base64.b64decode(file["signature"]))
         body = json.loads(SealedBox(PrivateKey(base64.b64decode(private_key))).decrypt(sealed))
@@ -45,9 +42,13 @@ def open_export(data: bytes, private_key: str) -> tuple[str, dict]:
         raise BadExport("The file was changed after the hub made it.") from None
     except CryptoError:
         raise BadExport("This file wasn't made for this county's key.") from None
-    except (ValueError, KeyError, TypeError) as e:
-        raise BadExport(f"Not an ARCx export file ({e}).") from None
-    if file.get("format") != FORMAT or body.get("hub") != file["hub"]:
+    except (ValueError, KeyError, TypeError):
+        raise BadExport("Not an ARCx export file.") from None
+    if (
+        not isinstance(body, dict)
+        or file["format"] != body.get("format", 1)
+        or body.get("hub") != file["hub"]
+    ):
         raise BadExport("Not an ARCx export file (wrong format or hub).")
     return file["hub"], body
 
@@ -57,29 +58,40 @@ def import_export(store: Store, data: bytes, private_key: str) -> Imported:
     school = store.hubs().get(hub)
     if school is None:
         raise BadExport(f"This hub isn't registered with the county. Its key: {hub}")
+    check_body(body, body.get("format", 1))
     export_id = hashlib.sha256(data).hexdigest()
     items = body["items"]
     with store.connect() as conn:
+        conn.execute("BEGIN IMMEDIATE")
         if conn.execute("SELECT 1 FROM imports WHERE id = ?", (export_id,)).fetchone():
             return Imported(school, len(items), new=False)
         conn.execute(
             "INSERT INTO imports (id, hub, created_at, imported_at, summaries) VALUES (?,?,?,?,?)",
             (export_id, hub, body["created_at"], now(), len(items)),
         )
-        conn.executemany(
-            """INSERT INTO summaries (hub, kind, ref, payload, created_at) VALUES (?,?,?,?,?)
-               ON CONFLICT (hub, kind, ref) DO UPDATE
-               SET payload = excluded.payload, created_at = excluded.created_at
-               WHERE excluded.created_at >= summaries.created_at""",
-            [
-                (
-                    hub,
-                    i["kind"],
-                    i["ref"],
-                    json.dumps(i["payload"], sort_keys=True),
-                    body["created_at"],
-                )
-                for i in items
-            ],
-        )
+        for i in items:
+            key = (hub, i["kind"], i["ref"])
+            rev = i.get("revision", 0)
+            payload = json.dumps(i["payload"], sort_keys=True)
+            old = conn.execute(
+                "SELECT * FROM summaries WHERE hub=? AND kind=? AND ref=?", key
+            ).fetchone()
+            if old:
+                if rev < old["revision"]:
+                    continue
+                if rev == old["revision"]:
+                    if rev:
+                        if payload != old["payload"]:
+                            raise BadExport("Conflicting summary revision.")
+                        continue
+                    if datetime.fromisoformat(body["created_at"]) < datetime.fromisoformat(
+                        old["created_at"]
+                    ):
+                        continue
+            # A JSON null keeps the revision barrier without retaining the summary.
+            conn.execute(
+                """INSERT OR REPLACE INTO summaries
+                (hub,kind,ref,payload,created_at,revision) VALUES (?,?,?,?,?,?)""",
+                (*key, payload, body["created_at"], rev),
+            )
     return Imported(school, len(items), new=True)

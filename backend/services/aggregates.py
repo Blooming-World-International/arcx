@@ -97,16 +97,28 @@ def class_weeks(db: Database, skill_ids: list[str], weeks: list[date], timezone:
 def refresh(db: Database, skill_ids: list[str], timezone: str, weeks: int = 8) -> int:
     """Put the last `weeks` finished weeks' summaries in the outbox. A summary that
     changed replaces its row and waits to be exported again. Returns rows written."""
-    rows = class_weeks(db, skill_ids, finished_weeks(timezone, weeks), timezone)
+    window = finished_weeks(timezone, weeks)
     with db.connect() as conn:
+        # Serialize refreshes and roster changes while reading the weekly snapshot.
+        conn.execute("BEGIN IMMEDIATE")
+        rows = class_weeks(db, skill_ids, window, timezone)
+        updates = {f"{r['class_id']}/{r['week']}": r for r in rows}
+        eligible = {str(r["class_id"]) for r in rows}
+        for (ref,) in conn.execute(
+            "SELECT ref FROM outbox WHERE kind = ? AND archived = 0", (KIND,)
+        ):
+            # Include historical weeks when a class disappears or drops below five.
+            if ref.split("/")[0] not in eligible:
+                updates[ref] = None
         written = 0
-        for row in rows:
+        for ref, row in updates.items():
             cur = conn.execute(
                 """INSERT INTO outbox (kind, ref, payload, created_at) VALUES (?, ?, ?, ?)
                    ON CONFLICT (kind, ref) DO UPDATE SET payload = excluded.payload,
+                       revision = revision + 1, archived = 0,
                        created_at = excluded.created_at, exported_at = NULL
                    WHERE payload != excluded.payload""",
-                (KIND, f"{row['class_id']}/{row['week']}", json.dumps(row, sort_keys=True), now()),
+                (KIND, ref, json.dumps(row, sort_keys=True), now()),
             )
             written += cur.rowcount
     return written
