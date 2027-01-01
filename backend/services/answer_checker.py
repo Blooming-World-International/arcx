@@ -283,7 +283,23 @@ def _off_by_one_over(p: Problem, g: int) -> bool:
     return _counting_sized(p) and g == p.answer + 1
 
 
+DIVISION_RULES: list[Rule] = [
+    (Misconception("division-divisor", "picture"), lambda p, g: g == p.operands[1]),
+    (
+        Misconception("division-single-step", "picture"),
+        lambda p, g: g == p.operands[0] - p.operands[1],
+    ),
+    (Misconception("division-product", "nudge"), lambda p, g: g == p.operands[0] * p.operands[1]),
+]
+
 RULES: dict[str, list[Rule]] = {
+    "multiply": [
+        (Misconception("added-factors", "picture"), lambda p, g: g == sum(p.operands)),
+        (Misconception("missed-row", "picture"), lambda p, g: g == p.answer - p.operands[1]),
+        (Misconception("extra-row", "picture"), lambda p, g: g == p.answer + p.operands[1]),
+    ],
+    "divide": DIVISION_RULES,
+    "group": DIVISION_RULES,
     "add": [
         (JOINED_DIGITS, lambda p, g: g == int("".join(str(n) for n in p.operands))),
         (

@@ -18,6 +18,17 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach equal groups
+
+Choose **Mathematics curriculum → Grade 2 or 3 → Numbers**. Look for **1.5 Multiplication** and **1.6 Division**. Use **Teach the class** to practise the corresponding skill together.
+
+1. Arrange three rows of four counters. Show the picture hint for a multiplication problem. Tap each item once across all rows. Ask how adding equal groups gives the product.
+2. Share 12 counters among three children. Count the counters in one share. Then pack the same 12 into bags of three. Tap each bag once. Ask how many bags were filled.
+3. In Grade 3, start at 40 and count backwards in fives. Mark each jump, including the jump to zero. Check by multiplying the number of jumps by five.
+4. If the child adds the factors or subtracts only once, open **Class progress** and use the suggested activity for that mistake. A mistake label is a prompt to ask how the learner worked, not a diagnosis.
+
+See [practice limits](../CURRICULUM.md#equal-groups-in-grades-2-and-3) for the tables, totals and divisors used.
+
 ## Before the first lesson
 
 1. **More than one class on this hub?** Under **Classes**, rename "My class" to your class (for example *Grade 2 East*) and choose its grade. Then press **Make the class** for each other class. On each tablet, choose your class under **Cards this device shows**: that tablet then shows only your class's cards, and the cards you make there go into your class. A card made in the wrong class? On **Learners and their pictures**, choose the right class on that child's row: their progress and pictures stay the same.

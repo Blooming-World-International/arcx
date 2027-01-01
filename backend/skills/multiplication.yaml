@@ -1,0 +1,27 @@
+strand: numbers
+substrand: multiplication
+
+skills:
+  - id: multiply-small-tables
+    name: Equal groups and tables of 1 to 5 and 10
+    grade: 2
+    requires: [add-within-20, number-patterns]
+    numbers: { min: 1, max: 90 }
+    description: >
+      Build equal groups and count in steps. Connect repeated addition to multiplying
+      a single digit by 1, 2, 3, 4, 5 or 10.
+    examples:
+      - 3 × 2 = ?
+      - Four trays hold five mangoes each. How many mangoes are there?
+
+  - id: multiply-single-digits
+    name: Multiply single digits and practise tens
+    grade: 3
+    requires: [multiply-small-tables]
+    numbers: { min: 1, max: 90 }
+    description: >
+      Read a multiplication sentence as rows of equal size. Multiply a single
+      digit by another single digit or by ten.
+    examples:
+      - 7 × 8 = ?
+      - Six baskets hold nine oranges each. How many oranges are there?

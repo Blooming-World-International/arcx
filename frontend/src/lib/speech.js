@@ -19,6 +19,8 @@ export function toSpeech(text) {
   return text
     .replace(/(\d)\s*\+\s*(?=[\d?])/g, `$1 ${t('speech.plus')} `)
     .replace(/(\d)\s*[−-]\s*(?=[\d?])/g, `$1 ${t('speech.minus')} `)
+    .replace(/(\d)\s*×\s*(?=[\d?])/g, `$1 ${t('speech.times')} `)
+    .replace(/(\d)\s*÷\s*(?=[\d?])/g, `$1 ${t('speech.dividedBy')} `)
     .replace(/\s*=\s*/g, ` ${t('speech.equals')} `)
     .replace(/(^|\s)\?(?=\s|$|[.,])/g, `$1${t('speech.what')}`)
     .replace(/½/g, t('speech.half'))

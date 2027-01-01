@@ -37,7 +37,7 @@ from services.messages import msg, speaking
 from services.placement import MAX_PROBLEMS, PlacementAnswer, StopReason, placement_state
 from services.placement_store import Placement, PlacementStore, answered
 from services.problem_store import DuplicateAttemptError, ProblemStore
-from services.problems import answered_by_tapping, generate_problem, has_generator
+from services.problems import answered_by_tapping, has_generator, placement_problem
 from services.skill_map import SkillMap
 
 router = APIRouter(prefix="/api", tags=["placement"])
@@ -219,7 +219,7 @@ def _next_step(
         )
 
     assert state.next_skill_id is not None
-    problem = generate_problem(skill_map.get(state.next_skill_id))
+    problem = placement_problem(skill_map.get(state.next_skill_id))
     stored = problems.add(problem, learner_id=placement.learner_id, placement_id=placement.id)
     return PlacementStepOut(
         placement_id=placement.id,

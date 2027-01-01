@@ -155,7 +155,9 @@
     "title": "Multiplication",
     "focus": "Use repeated addition and multiply a single digit by 1–5 or 10.",
     "activity": "Make three equal rows of two beans. Ask for a repeated sum and a multiplication sentence for the same six beans.",
-    "skills": {}
+    "skills": {
+      "multiply-small-tables": "Equal groups and tables of 1 to 5 and 10"
+    }
   },
   {
     "grade": 2,
@@ -164,7 +166,8 @@
     "focus": "Share up to 20 by two and group up to 25 by three, four or five without leftovers.",
     "activity": "Share 16 counters between two learners. Regroup the same 16 into fours. Ask what each quotient counts.",
     "skills": {
-      "halves": "Find half of a number"
+      "halves": "Find half of a number",
+      "divide-within-25": "Share and group within 25"
     }
   },
   {
@@ -279,7 +282,9 @@
     "title": "Multiplication",
     "focus": "Multiply single digits by each other and by ten.",
     "activity": "Arrange seven rows of six. Turn the array and ask the learner to explain why the product stays the same.",
-    "skills": {}
+    "skills": {
+      "multiply-single-digits": "Multiply single digits and practise tens"
+    }
   },
   {
     "grade": 3,
@@ -287,7 +292,9 @@
     "title": "Division",
     "focus": "Use repeated subtraction and exact division of two-digit numbers by one digit or ten.",
     "activity": "Remove groups of five from 40. Record each step and ask how many groups were removed.",
-    "skills": {}
+    "skills": {
+      "divide-two-digits": "Divide two-digit numbers exactly"
+    }
   },
   {
     "grade": 3,

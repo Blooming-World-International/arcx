@@ -62,6 +62,16 @@ curl -X POST http://localhost:8000/api/lesson/problems \
 
 Some problems are answered by tapping a word instead of typing a number. Then `choices` lists the words (for days of the week: `"Which day comes after Tuesday?"` with `["Monday", "Wednesday", "Friday"]`), and the answer sent back is the position of the chosen word, 0 for the first. For days of the week, the operand is the day in the question (0 for Monday). For shapes (`kind: "name-shape"`, `"Which shape is this?"`), the operands are the shape to draw (0 circle, 1 triangle, 2 square, 3 rectangle) and how far it is turned, in steps of 15 degrees. Shape riddles (`kind: "shape-riddle"`, `"I have 5 straight sides and 5 corners. What shape am I?"`) have one operand, the shape (4 pentagon, 5 hexagon), and no picture. For number problems, `choices` is `[]`.
 
+For equal-group practice, the numeric answer is entered on the keypad. The problem and picture hint use these conventions.
+
+| `kind` | `operands` | Example | Picture hint (`objects`) |
+| --- | --- | --- | --- |
+| `multiply` | Rows, items per row | `[3,4]` means 3 × 4 | `{"rows":3,"each":4}` |
+| `divide` | Total, number of shares | `[12,3]` asks for the size of one share | `{"total":12,"parts":3}` |
+| `group` | Total, items per group | `[12,3]` asks how many groups | `{"total":12,"each":3}` |
+
+These skills mix symbolic questions and built-in local stories. The `story` flag distinguishes word questions. `STORY_SHARE` controls the separate AI story bank for addition and subtraction.
+
 For adding and take-away skills, some problems (`STORY_SHARE`, 30% by default) are word problems that the AI wrote earlier in the background. Then `story` is `true` and `question` is the story. `kind`, `operands` and the answer are still the generated sum's, and the first hint starts by turning the story into that sum ("The story is the sum 60 + 20."). When a skill has no saved stories yet, it gets a plain sum.
 ```json
 { "id": "9b1e4c2d7a3f8e05", "skill_id": "add-tens", "kind": "add",
@@ -130,7 +140,7 @@ Learners and their progress are stored **only on this device**, in a local SQLit
 ```json
 { "text": "Here's another way. Start at 9. Count on 3 more, one jump at a time." }
 ```
-Written in code, not by the AI model, so it is instant and works without a model. It only shows the problem's own numbers and their tens and ones, never a worked-out result, so it never gives the answer. `text` is `null` for problems that can't be explained this way (only adding and take-away sums can): show the hints instead. New problems have `can_explain` so the screen knows when to offer it. `404` if the problem isn't known.
+Written in code, not by the AI model, so it is instant and works without a model. It only shows the problem's own numbers and their tens and ones, never a worked-out result, so it never gives the answer. `text` is `null` for problems that can't be explained this way (addition, subtraction, multiplication, sharing and grouping support it): show the hints instead. New problems have `can_explain` so the screen knows when to offer it. `404` if the problem isn't known.
 
 ### `POST /api/learners`
 🔒 Create a learner's card (teacher or parent). Returns `201`, with the card's secret `pictures`.

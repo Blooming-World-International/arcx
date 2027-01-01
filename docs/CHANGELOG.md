@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- Grade 2 and 3 learners can practise [multiplication and exact division](CURRICULUM.md#equal-groups-in-grades-2-and-3) with interactive arrays, sharing, countable bags, offline word problems and read-aloud symbols. The teacher guide and placement check include four new skills. The term assessment bank is unchanged by this addition.
+
 - Teachers can browse [Grades 1–3 mathematics](CURRICULUM.md) offline by KICD sub-strand. Counting and clock practice now follow the revised 2024 progression. The term assessment bank moves to version 2. Compare results only within the same grade and bank version.
 
 **Upgrade the [county service](manuals/county.md) before school hubs.** Deploy the accompanying schemas and back up both databases before migrating. Receivers accept legacy files and [version 2](specs/class-summary/v2.md). Updated hubs send version 2.

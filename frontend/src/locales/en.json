@@ -212,6 +212,9 @@
     "tapToCount": "{label}. Tap each one to count it.",
     "numbered": "{thing}, number {n}",
     "crossedOut": "{things}, {take} crossed out",
+    "rows": "{rows} rows with {each} in each row",
+    "bag": "Bag of {each}",
+    "bags": "{total} objects packed in groups of {each}",
     "shared": "{things}, shared into {parts} equal groups",
     "andMore": "{first} and {second} more",
     "tenFramesTaken": "Ten-frames with {filled} dots, {take} crossed out",
@@ -416,6 +419,8 @@
   "speech": {
     "plus": "plus",
     "minus": "minus",
+    "times": "times",
+    "dividedBy": "divided by",
     "equals": "equals",
     "what": "what",
     "half": "a half",

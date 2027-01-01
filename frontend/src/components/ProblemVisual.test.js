@@ -255,3 +255,24 @@ describe('pattern', () => {
     )
   })
 })
+
+describe('equal groups in multiplication and division', () => {
+  it('lets a child count across rows without reading out the product', async () => {
+    const w = show('objects', { rows: 3, each: 4 })
+    const rows = w.findAll('.things.share')
+    expect(rows.map((row) => row.findAll('button').length)).toEqual([4, 4, 4])
+    expect(w.get('figure').attributes('aria-label')).toContain('3 rows with 4 in each')
+    expect(w.get('figure').attributes('aria-label')).not.toContain('12')
+    await rows[0].get('button').trigger('click')
+    await rows[1].get('button').trigger('click')
+    expect(badges(w)).toEqual(['1', '2'])
+  })
+
+  it('shows bags of a fixed size without naming the number of bags', () => {
+    const w = show('objects', { total: 20, each: 5 })
+    expect(w.findAll('.things.share')).toHaveLength(4)
+    expect(w.findAll('.thing')).toHaveLength(20)
+    expect(w.get('figure').attributes('aria-label')).toContain('20 objects packed in groups of 5')
+    expect(w.find('.plus').exists()).toBe(false)
+  })
+})

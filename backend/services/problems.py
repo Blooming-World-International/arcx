@@ -70,11 +70,11 @@ def skills_without_generators(skill_map: SkillMap) -> list[str]:
 
 
 # "−" is the real minus sign; read-aloud says "minus".
-_SIGNS = {"add": "+", "subtract": "−"}
+_SIGNS = {"add": "+", "subtract": "−", "multiply": "×", "divide": "÷", "group": "÷"}
 
 
 def sum_text(problem: Problem) -> str | None:
-    """An adding or take-away problem written as a sum, like "5 + 3". None for other kinds."""
+    """An arithmetic expression, including the operation behind a story."""
     sign = _SIGNS.get(problem.kind)
     if sign is None or len(problem.operands) != 2:
         return None
@@ -88,7 +88,7 @@ def answer_text(problem: Problem) -> str:
 
 
 def is_story(problem: Problem) -> bool:
-    """True for a word problem: an adding or take-away sum told as a story.
+    """True for a word problem: an arithmetic operation told as a story.
 
     Plain sums ("5 + 3 = ?") never have letters in them; stories always do.
     """
@@ -101,6 +101,63 @@ def _add(skill: Skill, a: int, b: int) -> Problem:
 
 def _subtract(skill: Skill, a: int, b: int) -> Problem:
     return Problem(skill.id, "subtract", f"{a} − {b} = ?", (a, b), a - b)
+
+
+@generator("multiply-small-tables")
+@generator("multiply-single-digits")
+def _multiply(skill: Skill, rng: random.Random) -> Problem:
+    groups = rng.randint(1, 9)
+    size = rng.choice([1, 2, 3, 4, 5, 10]) if skill.grade == 2 else rng.randint(1, 10)
+    return _product(skill, groups, size, story=rng.random() < 0.35)
+
+
+def _product(skill: Skill, groups: int, size: int, story: bool = False) -> Problem:
+    question = f"{groups} × {size} = ?"
+    if groups > 1 and size > 1 and story:
+        question = msg("problem.multiply", groups=groups, size=size)
+    return Problem(skill.id, "multiply", question, (groups, size), groups * size)
+
+
+@generator("divide-within-25")
+@generator("divide-two-digits")
+def _divide(skill: Skill, rng: random.Random) -> Problem:
+    # Construct exact divisions from the quotient. A grouping question asks
+    # for the number of groups, a sharing question for the size of one share.
+    small = skill.grade == 2
+    # Sample grouping directly so it gets regular practice and the worked
+    # example search can always find another question of the same kind.
+    grouping = rng.random() < 0.25
+    if grouping:
+        divisor = rng.randint(3, 5) if small else rng.choice([4, 5])
+        limit = 25 if small else 50
+    else:
+        divisor = rng.randint(2, 5) if small else rng.randint(1, 10)
+        limit = 20 if small and divisor == 2 else skill.numbers.max
+    low = 1 if small else (10 + divisor - 1) // divisor
+    quotient = rng.randint(low, limit // divisor)
+    total = divisor * quotient
+    if grouping:
+        question = msg("problem.group", total=total, size=divisor)
+        return Problem(skill.id, "group", question, (total, divisor), quotient)
+    question = f"{total} ÷ {divisor} = ?"
+    if (divisor == 2 or (not small and divisor > 1)) and rng.random() < 0.4:
+        question = msg("problem.divide", total=total, parts=divisor)
+    return Problem(skill.id, "divide", question, (total, divisor), quotient)
+
+
+def placement_problem(skill: Skill, rng: random.Random | None = None) -> Problem:
+    """Check the operation without reading a story or relying on an identity fact."""
+    rng = rng or random.Random()
+    if skill.substrand == "division":
+        divisor = rng.randint(3, 5) if skill.grade == 2 else rng.randint(6, 9)
+        quotient = rng.randint(3, 25 // divisor if skill.grade == 2 else 9)
+        total = quotient * divisor
+        return Problem(skill.id, "divide", f"{total} ÷ {divisor} = ?", (total, divisor), quotient)
+    if skill.substrand == "multiplication":
+        a = rng.randint(3, 9)
+        b = rng.randint(2, 5) if skill.grade == 2 else rng.randint(6, 9)
+        return _product(skill, a, b)
+    return generate_problem(skill, rng)
 
 
 # --- Whole numbers --------------------------------------------------------------

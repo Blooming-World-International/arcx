@@ -73,6 +73,13 @@ def _expected_answer(p: Problem) -> int:
         case "name-parts":
             _, parts, equal = p.operands
             return {(2, 1): 0, (4, 1): 1}.get((parts, equal), 2)
+        case "multiply":
+            a, b = p.operands
+            return a * b
+        case "divide" | "group":
+            a, b = p.operands
+            assert a % b == 0
+            return a // b
         case "fraction-of":
             total, parts = p.operands
             assert total % parts == 0, p
@@ -367,3 +374,44 @@ def test_patterns_show_the_numbers_with_one_missing():
             ]
     assert {p.operands[2] for p in _many("number-patterns")} == {0}, "Grade 2 counts up"
     assert {p.operands[2] for p in _many("number-patterns-up-and-down")} == {0, 1}
+
+
+@pytest.mark.parametrize(
+    "grade,skill", [(2, "multiply-small-tables"), (3, "multiply-single-digits")]
+)
+def test_multiplication_tables_and_stories(grade, skill):
+    items = _many(skill, 1000)
+    assert {p.operands[1] for p in items} == (
+        {1, 2, 3, 4, 5, 10} if grade == 2 else set(range(1, 11))
+    )
+    assert all(1 <= p.operands[0] <= 9 for p in items)
+    assert {problems.is_story(p) for p in items} == {True, False}
+
+
+@pytest.mark.parametrize("grade,skill", [(2, "divide-within-25"), (3, "divide-two-digits")])
+def test_sharing_grouping_and_exact_division(grade, skill):
+    items = _many(skill, 1000)
+    assert {p.kind for p in items} == {"divide", "group"}
+    assert any(p.kind == "divide" and problems.is_story(p) for p in items)
+    for p in items:
+        total, d = p.operands
+        assert total == p.answer * d
+        if grade == 2:
+            assert 2 <= d <= 5 and total <= (20 if d == 2 else 25)
+        else:
+            assert 10 <= total <= 99 and 1 <= d <= 10
+            if p.kind == "group":
+                assert d in (4, 5) and total <= 50
+
+
+@pytest.mark.parametrize(
+    "skill",
+    ["multiply-small-tables", "multiply-single-digits", "divide-within-25", "divide-two-digits"],
+)
+def test_placement_uses_nontrivial_facts_without_stories(skill):
+    rng = random.Random(7)
+    for _ in range(50):
+        problem = problems.placement_problem(SKILL_MAP.get(skill), rng)
+        assert not problems.is_story(problem)
+        assert min(*problem.operands, problem.answer) > 1
+        assert problem.answer == _expected_answer(problem)

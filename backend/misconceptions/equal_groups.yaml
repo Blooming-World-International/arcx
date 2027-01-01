@@ -1,0 +1,29 @@
+added-factors:
+  feedback: Count the same amount in every row. Add that amount again for each row.
+  teacher_note: Adds the factors (3 × 4 answered 7). Build three rows of four and count along each row.
+  class_activity: Arrange counters on three mats. Compare three plus four with three groups of four.
+
+missed-row:
+  feedback: Did you count every row? Point to each row as you count on.
+  teacher_note: Omits one row (4 × 5 answered 15). Mark each row as it is counted.
+  class_activity: Ask one learner to tap each row while another counts in equal jumps.
+
+extra-row:
+  feedback: Check the number of rows. Count each row just once.
+  teacher_note: Counts an extra group (3 × 4 answered 16). Start at zero and move once per group.
+  class_activity: Lay down three sticks. Make one jump of four per stick on a number line.
+
+division-single-step:
+  feedback: Keep making equal groups. Stop when there is nothing left.
+  teacher_note: Subtracts the divisor once (20 ÷ 5 answered 15). Continue taking away fives and count the jumps.
+  class_activity: Pack twenty counters into fives. Record each remaining total and count the bags.
+
+division-product:
+  feedback: You already have the total. Break it into equal groups.
+  teacher_note: Multiplies instead of dividing (12 ÷ 3 answered 36). Ask which number is the total.
+  class_activity: Build twelve from equal rows and label the total, number of rows and size of a row.
+
+division-divisor:
+  feedback: What does the second number tell you? Check what the question asks you to find.
+  teacher_note: Repeats the divisor (18 ÷ 3 answered 3). Contrast three equal shares with groups of three.
+  class_activity: Share eighteen beans among three bowls. Then make groups of three and compare the two answers.

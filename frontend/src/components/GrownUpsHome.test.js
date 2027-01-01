@@ -301,7 +301,7 @@ it('offers the offline mathematics guide to teachers, including before enrolment
   const [grade, strand] = guide.findAll('select')
   await grade.setValue('2')
   expect(guide.text()).toContain('1.5 · Multiplication')
-  expect(guide.text()).toContain('No dedicated practice skill yet')
+  expect(guide.text()).toContain('Share and group within 25')
   await strand.setValue('2')
   expect(guide.text()).toContain('Read a clock on the hour')
   await grade.setValue('3')
