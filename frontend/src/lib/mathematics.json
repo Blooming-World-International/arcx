@@ -266,7 +266,10 @@
     "title": "Addition",
     "focus": "Add within 1,000 with at most one exchange.",
     "activity": "Use place-value columns for 236 plus 147. Ask which column needs an exchange and why.",
-    "skills": {}
+    "skills": {
+      "add-three-digits": "Add three-digit numbers without regrouping",
+      "add-three-digits-regroup": "Add to 1,000 with one exchange"
+    }
   },
   {
     "grade": 3,
@@ -274,7 +277,10 @@
     "title": "Subtraction",
     "focus": "Subtract from three-digit numbers with at most one exchange.",
     "activity": "Solve 563 minus 127 with bundles. Ask for the missing addend that checks the difference.",
-    "skills": {}
+    "skills": {
+      "subtract-three-digits": "Subtract from three digits without regrouping",
+      "subtract-three-digits-regroup": "Subtract from three digits with one exchange"
+    }
   },
   {
     "grade": 3,

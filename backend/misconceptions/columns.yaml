@@ -1,0 +1,24 @@
+column-missed-carry:
+  feedback: Did you move the new bundle one place to the left? Check that column again.
+  teacher_note: Leaves out the carried unit (247 + 36 answered 273). Circle the ten new ones and add their bundle to the tens.
+  class_activity: Join two groups of sticks and mark each new bundle in the next column before counting again.
+
+column-missed-loan:
+  feedback: One bundle was opened. Check how many bundles are still in the place on the left.
+  teacher_note: Keeps the bundle after exchanging it (563 − 127 answered 446). Remove a ten before placing ten ones on the mat.
+  class_activity: Let one child exchange a bundle and another record the new counts in both places.
+
+column-lost-hundreds:
+  feedback: Look at the hundreds too. What belongs to the left of the tens?
+  teacher_note: Records just the last two places (342 + 56 answered 98). Ask the learner to name each place aloud.
+  class_activity: Cover the hundreds column while working out tens and ones. Uncover it and finish the calculation together.
+
+column-shift:
+  feedback: Start on the right. Put the ones under the ones before you work across.
+  teacher_note: Moves a smaller number one place left (342 + 56 answered 902). Line up the last digits before calculating.
+  class_activity: Write each digit on a separate card. Place each card in a labelled column and read both numbers back.
+
+column-operation:
+  feedback: Read the sign again. Are the groups joining or is something being taken away?
+  teacher_note: Chooses the other operation (478 − 35 answered 513). Have the learner act out the question before choosing the sign.
+  class_activity: Use the same two numbers to tell one joining story and one taking-away story. Compare the signs.

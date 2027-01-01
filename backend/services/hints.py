@@ -21,6 +21,7 @@ from services.problems import (
     SIDES,
     Problem,
     answer_text,
+    exchange_places,
     generate_problem,
     is_story,
     pattern_terms,
@@ -40,6 +41,7 @@ class Visual:
                     rows and each: an array of tappable objects for multiplication.
                     total and each: tappable bags of a fixed size for grouping.
                     With take: the last `take` of `count` are crossed out (take away).
+    - columns:      a, b, subtract (1 or 0) and exchange (0, 10, 100 or 1000).
     - ten-frame:    filled (dots shown), size (frame size, usually 10).
                     With take: the last `take` dots are crossed out.
     - number-line:  start, end (labels shown), blank (the position left empty for the child)
@@ -140,7 +142,14 @@ def _subtract_strategy(p: Problem) -> str:
     return "regroup" if a % 10 < b % 10 else "tens-and-ones"
 
 
+def _exchange(p: Problem) -> int:
+    places = exchange_places(*p.operands, p.kind == "column-subtract")
+    return places[0] if places else 0
+
+
 def _strategy(p: Problem) -> str | None:
+    if p.kind in ("column-add", "column-subtract"):
+        return "columns-exchange" if _exchange(p) else "columns"
     if p.kind == "add":
         return _add_strategy(p)
     if p.kind == "subtract":
@@ -165,6 +174,8 @@ def _strategy(p: Problem) -> str | None:
 
 def _nudge(p: Problem) -> str:
     match p.kind:
+        case "column-add" | "column-subtract":
+            return msg(f"hint.nudge.{p.kind}")
         case "multiply" | "divide" | "group":
             a, b = p.operands
             return msg(f"hint.nudge.{p.kind}", a=a, b=b)
@@ -249,6 +260,17 @@ def _nudge(p: Problem) -> str:
 
 def _visual(p: Problem) -> Visual | None:
     match p.kind:
+        case "column-add" | "column-subtract":
+            a, b = p.operands
+            return Visual(
+                "columns",
+                {
+                    "a": a,
+                    "b": b,
+                    "subtract": int(p.kind == "column-subtract"),
+                    "exchange": _exchange(p),
+                },
+            )
         case "multiply" | "divide" | "group":
             a, b = p.operands
             if p.kind == "multiply":
@@ -344,6 +366,8 @@ def _take_away_blocks(a: int, b: int) -> Visual:
 
 def _picture_text(p: Problem) -> str:
     match p.kind:
+        case "column-add" | "column-subtract":
+            return msg("hint.picture.columns-exchange" if _exchange(p) else "hint.picture.columns")
         case "multiply" | "divide" | "group":
             return msg(f"hint.picture.{p.kind}")
         case "add":
@@ -469,8 +493,35 @@ def _example_problem(problem: Problem, skill: Skill, rng: random.Random) -> Prob
     raise RuntimeError(f"Could not find a worked example for {problem}")
 
 
+def _column_steps(p: Problem) -> tuple[str, ...]:
+    a, b = p.operands
+    subtract = p.kind == "column-subtract"
+    steps = []
+    incoming = 0
+    for place, label in zip((1, 10, 100), names("place-names"), strict=True):
+        left, right = a // place % 10, b // place % 10
+        if subtract:
+            top = left - incoming
+            incoming = int(top < right)
+            if incoming:
+                steps.append(msg("hint.steps.borrow-column", label=label))
+                top += 10
+            steps.append(f"{label}: {top} − {right} = {top - right}.")
+        else:
+            total = left + right + incoming
+            extra = " + 1" if incoming else ""
+            steps.append(f"{label}: {left} + {right}{extra} = {total}.")
+            incoming = int(total >= 10)
+            if incoming:
+                steps.append(msg("hint.steps.carry-column", digit=total % 10))
+    steps.append(f"{sum_text(p)} = {p.answer}.")
+    return tuple(steps)
+
+
 def _steps(p: Problem) -> tuple[str, ...]:
     match p.kind:
+        case "column-add" | "column-subtract":
+            return _column_steps(p)
         case "multiply" | "divide" | "group":
             a, b = p.operands
             if p.kind == "multiply":

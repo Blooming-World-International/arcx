@@ -20,6 +20,14 @@ const props = defineProps({
 
 const p = computed(() => props.visual.params)
 
+const placeName = (place) => ({
+  1: t('visual.place1'),
+  10: t('visual.place10'),
+  100: t('visual.place100'),
+  1000: t('visual.place1000'),
+})[place]
+const places = computed(() => p.value.exchange === 1000 ? [1000, 100, 10, 1] : [100, 10, 1])
+
 const range = (n) => Array.from({ length: Math.max(0, n) }, (_, i) => i)
 
 // --- Things to count -------------------------------------------------------------
@@ -219,6 +227,10 @@ const pattern = computed(() => {
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'columns': {
+      const operation = t(v.subtract ? 'visual.columnSubtract' : 'visual.columnAdd', v)
+      return v.exchange ? operation + ' ' + t('visual.exchange', { place: placeName(v.exchange) }) : operation
+    }
     case 'objects':
       if ('take' in v) return t('visual.crossedOut', { things: countOf(v.count, thing.value), take: v.take })
       if ('rows' in v) return t('visual.rows', v)
@@ -277,8 +289,26 @@ const label = computed(() => {
     :role="visual.type === 'objects' ? 'group' : 'img'"
     :aria-label="visual.type === 'objects' ? t('visual.tapToCount', { label }) : label"
   >
+    <table v-if="visual.type === 'columns'" class="place-values">
+      <thead>
+        <tr>
+          <th></th>
+          <th v-for="place in places" :key="place" :class="{ marked: place === p.exchange }">
+            {{ placeName(place) }}
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr v-for="(key, row) in ['a', 'b']" :key="key">
+          <td>{{ row ? (p.subtract ? '−' : '+') : '' }}</td>
+          <td v-for="place in places" :key="place" :class="{ marked: place === p.exchange }">
+            {{ p[key] >= place ? Math.floor(p[key] / place) % 10 : '' }}
+          </td>
+        </tr>
+      </tbody>
+    </table>
     <!-- Things to count: tap each one to count it -->
-    <div v-if="visual.type === 'objects' && p.each && !p.rows" class="objects">
+    <div v-else-if="visual.type === 'objects' && p.each && !p.rows" class="objects">
       <button
         v-for="(group, gi) in objectGroups"
         :key="gi"
@@ -483,6 +513,23 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.place-values {
+  margin: auto;
+  text-align: center;
+  border-collapse: collapse;
+  border-bottom: 3px solid currentColor;
+  font-size: 1.6rem;
+  font-variant-numeric: tabular-nums;
+}
+.place-values th {
+  font-size: clamp(0.65rem, 3vw, 0.9rem);
+  padding: 0.3em;
+}
+.place-values .marked {
+  background: var(--brand-soft);
+  border-inline: 2px dashed currentColor;
+}
+
 .visual {
   margin: 0;
   padding: 1rem;

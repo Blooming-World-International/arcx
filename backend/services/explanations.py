@@ -33,6 +33,12 @@ def explanation(problem: Problem) -> str | None:
 def _another_way(kind: str, method: str | None, a: int, b: int) -> str:
     big, small = max(a, b), min(a, b)
     match kind, method:
+        case "column-add", _:
+            return (
+                f"Start at {a}. Split {b} into hundreds, tens and ones. Jump forward by each part."
+            )
+        case "column-subtract", _:
+            return f"Start at {b} and count up to {a}. Add the sizes of your jumps."
         case "multiply", _:
             return f"Turn the array around. Try counting {b} rows of {a} instead."
         case "divide", _:

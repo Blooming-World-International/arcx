@@ -209,6 +209,13 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "columnAdd": "{a} plus {b}, lined up by place value.",
+    "columnSubtract": "{a} minus {b}, lined up by place value.",
+    "exchange": "Marked place value is {place}.",
+    "place1": "Ones",
+    "place10": "Tens",
+    "place100": "Hundreds",
+    "place1000": "Thousands",
     "tapToCount": "{label}. Tap each one to count it.",
     "numbered": "{thing}, number {n}",
     "crossedOut": "{things}, {take} crossed out",

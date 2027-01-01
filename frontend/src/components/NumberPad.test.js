@@ -31,8 +31,14 @@ describe('NumberPad', () => {
     expect(typed(w)).toBe('72')
   })
 
+  it('accepts one thousand', async () => {
+    const w = pad({ modelValue: '100' })
+    await button(w, '0').trigger('click')
+    expect(typed(w)).toBe('1000')
+  })
+
   it('stops at the maximum length', async () => {
-    const w = pad({ modelValue: '123' })
+    const w = pad({ modelValue: '123', maxLength: 3 })
     await button(w, '4').trigger('click')
     expect(typed(w)).toBe('123')
   })

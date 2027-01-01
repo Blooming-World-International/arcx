@@ -77,3 +77,27 @@ skills:
     examples:
       - 27 + 15 = ?
       - Kiprop has 38 marbles and wins 24 more. How many marbles does he have?
+
+  - id: add-three-digits
+    name: Add three-digit numbers without regrouping
+    grade: 3
+    requires: [add-within-100-with-regrouping]
+    numbers: { min: 0, max: 999 }
+    description: >
+      Line up hundreds, tens and ones. Add a smaller number or another three-digit
+      number without exchanging any column.
+    examples:
+      - 342 + 56 = ?
+      - 531 + 247 = ?
+
+  - id: add-three-digits-regroup
+    name: Add to 1,000 with one exchange
+    grade: 3
+    requires: [add-three-digits]
+    numbers: { min: 0, max: 1000 }
+    description: >
+      Exchange ten ones for a ten, ten tens for a hundred, or ten hundreds
+      for a thousand. Carry once only.
+    examples:
+      - 247 + 36 = ?
+      - 460 + 250 = ?

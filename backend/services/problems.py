@@ -70,7 +70,15 @@ def skills_without_generators(skill_map: SkillMap) -> list[str]:
 
 
 # "−" is the real minus sign; read-aloud says "minus".
-_SIGNS = {"add": "+", "subtract": "−", "multiply": "×", "divide": "÷", "group": "÷"}
+_SIGNS = {
+    "column-add": "+",
+    "column-subtract": "−",
+    "add": "+",
+    "subtract": "−",
+    "multiply": "×",
+    "divide": "÷",
+    "group": "÷",
+}
 
 
 def sum_text(problem: Problem) -> str | None:
@@ -148,6 +156,13 @@ def _divide(skill: Skill, rng: random.Random) -> Problem:
 def placement_problem(skill: Skill, rng: random.Random | None = None) -> Problem:
     """Check the operation without reading a story or relying on an identity fact."""
     rng = rng or random.Random()
+    if skill.id in (
+        "add-three-digits",
+        "add-three-digits-regroup",
+        "subtract-three-digits",
+        "subtract-three-digits-regroup",
+    ):
+        return _columns(skill, rng, story=False)
     if skill.substrand == "division":
         divisor = rng.randint(3, 5) if skill.grade == 2 else rng.randint(6, 9)
         quotient = rng.randint(3, 25 // divisor if skill.grade == 2 else 9)
@@ -480,6 +495,42 @@ def _read_clock(skill: Skill, hour: int, minute: int) -> Problem:
     return Problem(
         skill.id, "read-clock", msg(f"problem.read-clock.{minute}"), (hour, minute), answer
     )
+
+
+def exchange_places(a: int, b: int, subtract: bool) -> tuple[int, ...]:
+    """Place values receiving a carry or lending a unit. Include chained exchanges."""
+    return tuple(
+        place
+        for place in (10, 100, 1000)
+        if (a % place < b % place if subtract else a % place + b % place >= place)
+    )
+
+
+@generator("add-three-digits")
+@generator("add-three-digits-regroup")
+@generator("subtract-three-digits")
+@generator("subtract-three-digits-regroup")
+def _columns(skill: Skill, rng: random.Random, *, story: bool = True) -> Problem:
+    subtract = skill.substrand == "subtraction"
+    exchange = skill.id.endswith("-regroup")
+    # Only exact hundreds can produce 1,000 with a single carry.
+    if exchange and not subtract and rng.randrange(16) == 0:
+        a = 100 * rng.randint(1, 9)
+        b = 1000 - a
+    else:
+        # Choose operand width before sampling so smaller operands get regular practice.
+        low, high = rng.choice([(10, 99), (100, 999)] + ([] if subtract else [(1, 9)]))
+        while True:
+            a, b = rng.randint(100, 999), rng.randint(low, high)
+            if subtract and b >= a or not subtract and a + b > 999:
+                continue
+            if len(exchange_places(a, b, subtract)) == int(exchange):
+                break
+    kind = "column-subtract" if subtract else "column-add"
+    question = f"{a} {_SIGNS[kind]} {b} = ?"
+    if story and rng.random() < 0.25:
+        question = msg(f"problem.{kind}", a=a, b=b)
+    return Problem(skill.id, kind, question, (a, b), a - b if subtract else a + b)
 
 
 # --- Addition -------------------------------------------------------------------

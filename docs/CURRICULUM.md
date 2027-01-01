@@ -17,7 +17,7 @@ ARCx is independently developed. KICD publishes the source curriculum. ARCx has 
 
 ## Coverage by grade
 
-Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 36 practice skills link to 23 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
+Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 40 practice skills link to 25 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
 
 ### Grade 1
 
@@ -60,8 +60,8 @@ Every row below has an offline classroom activity. A named practice skill suppor
 | --- | --- | --- |
 | 1.1 Number games | Order by size and describe positions from first to twentieth. | — |
 | 1.2 Whole numbers | Use hundreds, tens and ones to 1,000, count back in hundreds and write words to 100. | Number patterns up and down |
-| 1.3 Addition | Add within 1,000 with at most one exchange. | — |
-| 1.4 Subtraction | Subtract from three-digit numbers with at most one exchange. | — |
+| 1.3 Addition | Add within 1,000 with at most one exchange. | Add three-digit numbers without regrouping, Add to 1,000 with one exchange |
+| 1.4 Subtraction | Subtract from three-digit numbers with at most one exchange. | Subtract from three digits without regrouping, Subtract from three digits with one exchange |
 | 1.5 Multiplication | Multiply single digits by each other and by ten. | Multiply single digits and practise tens |
 | 1.6 Division | Use repeated subtraction and exact division of two-digit numbers by one digit or ten. | Divide two-digit numbers exactly |
 | 1.7 Fractions | Explore halves, quarters and eighths of wholes and groups. | Find a half or a quarter |
@@ -89,7 +89,7 @@ Practice and placement include these skills. The version 2 term bank still asses
 ## Where exercises stop
 
 - **Numbers.** Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
-- **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 assessment items use three-digit quantities, while automatic addition and subtraction lessons currently stop at 100.
+- **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 practice includes three-digit addition up to 1,000 and subtraction of two or three digits, with at most one exchange.
 - **Measurement.** Observe actual use of metres, kilograms and litres. Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
 - **Geometry and fractions.** Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
 

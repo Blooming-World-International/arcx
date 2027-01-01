@@ -29,6 +29,13 @@ def _mistake(problem: Problem, given: int) -> str | None:
 
 
 EXAMPLES = [
+    (_p("column-add", (247, 36), 283), 273, "column-missed-carry"),
+    (_p("column-add", (460, 250), 710), 610, "column-missed-carry"),
+    (_p("column-subtract", (563, 127), 436), 446, "column-missed-loan"),
+    (_p("column-subtract", (724, 53), 671), 771, "column-missed-loan"),
+    (_p("column-add", (342, 56), 398), 98, "column-lost-hundreds"),
+    (_p("column-add", (342, 56), 398), 902, "column-shift"),
+    (_p("column-subtract", (478, 35), 443), 513, "column-operation"),
     (_p("multiply", (3, 4), 12), 7, "added-factors"),
     (_p("multiply", (4, 5), 20), 15, "missed-row"),
     (_p("multiply", (3, 4), 12), 16, "extra-row"),

@@ -19,7 +19,15 @@ from typing import Literal
 from services import packs
 from services.messages import names
 from services.misconceptions import MISCONCEPTIONS_DIR, MisconceptionError, Wording, load_wording
-from services.problems import SHAPES, SIDES, Problem, generate_problem, has_generator, pattern_terms
+from services.problems import (
+    SHAPES,
+    SIDES,
+    Problem,
+    exchange_places,
+    generate_problem,
+    has_generator,
+    pattern_terms,
+)
 from services.skill_map import Skill
 
 HintStep = Literal["nudge", "picture", "worked-example"]
@@ -292,7 +300,41 @@ DIVISION_RULES: list[Rule] = [
     (Misconception("division-product", "nudge"), lambda p, g: g == p.operands[0] * p.operands[1]),
 ]
 
+
+def _missed_exchange(p: Problem, given: int) -> bool:
+    subtract = p.kind == "column-subtract"
+    delta = given - p.answer if subtract else p.answer - given
+    return delta in (10, 100, 1000) and delta in exchange_places(*p.operands, subtract)
+
+
+def _shifted(p: Problem, given: int) -> bool:
+    a, b = p.operands
+    return b < 100 and given == (a + b * 10 if p.kind == "column-add" else a - b * 10)
+
+
+COLUMN_RULES: list[Rule] = [
+    (
+        Misconception("column-operation", "nudge"),
+        lambda p, g: (
+            g == (abs(p.operands[0] - p.operands[1]) if p.kind == "column-add" else sum(p.operands))
+        ),
+    ),
+    (Misconception("column-shift", "picture"), _shifted),
+    (
+        Misconception("column-lost-hundreds", "picture"),
+        lambda p, g: p.answer >= 100 and g == p.answer % 100,
+    ),
+]
+
 RULES: dict[str, list[Rule]] = {
+    "column-add": [
+        (Misconception("column-missed-carry", "picture"), _missed_exchange),
+        *COLUMN_RULES,
+    ],
+    "column-subtract": [
+        (Misconception("column-missed-loan", "picture"), _missed_exchange),
+        *COLUMN_RULES,
+    ],
     "multiply": [
         (Misconception("added-factors", "picture"), lambda p, g: g == sum(p.operands)),
         (Misconception("missed-row", "picture"), lambda p, g: g == p.answer - p.operands[1]),

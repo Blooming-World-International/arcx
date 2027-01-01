@@ -18,6 +18,15 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach three-digit arithmetic
+
+In **Teaching → Mathematics curriculum**, choose **Grade 3** and find **1.3 Addition** or **1.4 Subtraction**. Each has separate practice for no exchange and one exchange. Learners reach these skills through placement and lesson progress.
+
+- For **247 + 36**, line up the ones. Bundle 13 ones into one ten and three ones. The marked tens column now has 4 + 3 + 1 tens. The total is 283.
+- For **724 − 53**, exchange one hundred for ten tens. Ask why the hundreds digit becomes 6 and the tens column now holds 12 tens. The difference is 671.
+
+Use sticks and bundles to repeat the exchange if a learner skips a carry or forgets to reduce the lending column. Addition reaches 1,000. Enter it as **1000**. Problems requiring two exchanges are outside this practice set.
+
 ## Teach equal groups
 
 Choose **Mathematics curriculum → Grade 2 or 3 → Numbers**. Look for **1.5 Multiplication** and **1.6 Division**. Use **Teach the class** to practise the corresponding skill together.

@@ -65,3 +65,27 @@ skills:
     examples:
       - 52 − 17 = ?
       - Chebet has 43 marbles and loses 18. How many marbles does she have now?
+
+  - id: subtract-three-digits
+    name: Subtract from three digits without regrouping
+    grade: 3
+    requires: [subtract-within-100-with-regrouping, add-three-digits]
+    numbers: { min: 0, max: 999 }
+    description: >
+      Take a two-digit or three-digit number from a three-digit number,
+      subtracting each place separately without an exchange.
+    examples:
+      - 478 − 35 = ?
+      - 956 − 234 = ?
+
+  - id: subtract-three-digits-regroup
+    name: Subtract from three digits with one exchange
+    grade: 3
+    requires: [subtract-three-digits, add-three-digits-regroup]
+    numbers: { min: 0, max: 999 }
+    description: >
+      Exchange one ten for ten ones or one hundred for ten tens before subtracting.
+      Only one place needs an exchange.
+    examples:
+      - 563 − 127 = ?
+      - 724 − 53 = ?
