@@ -2,10 +2,21 @@ strand: measurement
 substrand: length
 
 skills:
+  - id: measure-metres
+    name: Measure in metres
+    grade: 2
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Count equal one-metre strips and state the measure in metres.
+    examples:
+      - Two one-metre strips. Each strip is one metre long. How many metres long is the whole row?
+      - Five one-metre strips. Each strip is one metre long. How many metres long is the whole row?
+
   - id: calculate-metres
     name: Add and subtract metres
     grade: 3
-    requires: [add-within-10, subtract-within-10]
+    requires: [measure-metres, add-within-10, subtract-within-10]
     numbers: { min: 1, max: 10 }
     description: >
       Solve word problems with whole metres up to 10.

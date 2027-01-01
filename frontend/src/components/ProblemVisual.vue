@@ -224,9 +224,15 @@ const pattern = computed(() => {
   return { boxes, jump: `${down ? '−' : '+'}${step}` }
 })
 
+const interactive = computed(() => ['objects', 'measure'].includes(props.visual.type))
+const unitName = computed(() => [t('visual.strip'), t('visual.weight'), t('visual.bottle')][p.value.unit - 1])
+const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('visual.litre')][p.value.unit - 1])
+
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'measure':
+      return unitName.value
     case 'columns': {
       const operation = t(v.subtract ? 'visual.columnSubtract' : 'visual.columnAdd', v)
       return v.exchange ? operation + ' ' + t('visual.exchange', { place: placeName(v.exchange) }) : operation
@@ -286,10 +292,37 @@ const label = computed(() => {
 <template>
   <figure
     class="visual"
-    :role="visual.type === 'objects' ? 'group' : 'img'"
-    :aria-label="visual.type === 'objects' ? t('visual.tapToCount', { label }) : label"
+    :role="interactive ? 'group' : 'img'"
+    :aria-label="interactive ? t('visual.tapToCount', { label }) : label"
   >
-    <table v-if="visual.type === 'columns'" class="place-values">
+    <div v-if="visual.type === 'measure'" class="measures">
+      <button
+        v-for="i in range(p.count)"
+        :key="i"
+        type="button"
+        class="unit"
+        :aria-pressed="!!countNumber(i)"
+        :aria-label="countNumber(i) ? t('visual.numbered', { thing: unitName, n: countNumber(i) }) : unitName"
+        @click="tap(i, $event)"
+      >
+        <svg viewBox="0 0 60 84" aria-hidden="true">
+          <g stroke="currentColor" stroke-width="2" fill="var(--brand-soft)">
+            <path v-if="p.unit === 1" d="M1 31H59V67H1Z M11 31V38 M21 31V38 M30 31V42 M39 31V38 M49 31V38" />
+            <g v-else-if="p.unit === 2">
+              <circle cx="30" cy="27" r="10" fill="none" stroke-width="5" />
+              <path d="M13 34H47L57 73H3Z" />
+            </g>
+            <g v-else>
+              <path d="M21 14H39V25L49 36V72Q49 78 43 78H17Q11 78 11 72V36L21 25Z" />
+              <path d="M20 9H40V16H20Z M11 39H49 M11 64H49" />
+            </g>
+          </g>
+          <text x="30" y="58" text-anchor="middle" fill="currentColor" font-size="15">{{ unitLabel }}</text>
+        </svg>
+        <span v-if="countNumber(i)" class="count-badge" aria-hidden="true">{{ countNumber(i) }}</span>
+      </button>
+    </div>
+    <table v-else-if="visual.type === 'columns'" class="place-values">
       <thead>
         <tr>
           <th></th>
@@ -513,6 +546,25 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.measures {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+.unit {
+  position: relative;
+  flex: 0 1 4rem;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.unit svg { display: block; width: 100%; }
+.unit[aria-pressed="true"] { background: var(--brand-soft); }
+
 .place-values {
   margin: auto;
   text-align: center;

@@ -497,6 +497,18 @@ def _read_clock(skill: Skill, hour: int, minute: int) -> Problem:
     )
 
 
+MEASURE_TOPICS = ("length", "mass", "capacity")
+
+
+@generator("measure-metres")
+@generator("measure-kilograms")
+@generator("measure-litres")
+def _measure_units(skill: Skill, rng: random.Random) -> Problem:
+    count = rng.randint(skill.numbers.min, skill.numbers.max)
+    unit = MEASURE_TOPICS.index(skill.substrand) + 1
+    return Problem(skill.id, "measure-units", msg(f"problem.{skill.id}"), (count, unit), count)
+
+
 @generator("calculate-metres")
 @generator("calculate-kilograms")
 @generator("calculate-litres")

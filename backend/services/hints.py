@@ -17,6 +17,7 @@ from dataclasses import dataclass, field
 from services.answer_checker import HintStep
 from services.messages import msg, names
 from services.problems import (
+    MEASURE_TOPICS,
     SHAPES,
     SIDES,
     Problem,
@@ -36,6 +37,7 @@ STEPS: tuple[HintStep, ...] = ("nudge", "picture", "worked-example")
 class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
+    - measure:      count and unit (1 metre, 2 kilogram, 3 litre).
     - objects:      count, or first and second (two groups to put together), or
                     total and parts (total things dealt out into `parts` equal groups).
                     rows and each: an array of tappable objects for multiplication.
@@ -209,6 +211,8 @@ def _nudge(p: Problem) -> str:
         case "missing-addend":
             a, target = p.operands
             return msg("hint.nudge.missing-addend", a=a, target=target)
+        case "measure-units":
+            return msg("hint.nudge.measure")
         case "count":
             return msg("hint.nudge.count")
         case "number-after":
@@ -303,6 +307,9 @@ def _visual(p: Problem) -> Visual | None:
         case "missing-addend":
             a, target = p.operands
             return Visual("ten-frame", {"filled": a, "size": target})
+        case "measure-units":
+            count, unit = p.operands
+            return Visual("measure", {"count": count, "unit": unit})
         case "count":
             return Visual("objects", {"count": p.operands[0]})
         case "number-after":
@@ -392,6 +399,8 @@ def _picture_text(p: Problem) -> str:
                     return msg("hint.picture.subtract-other")
         case "missing-addend":
             return msg("hint.picture.missing-addend")
+        case "measure-units":
+            return msg("hint.picture.measure")
         case "count":
             return msg("hint.picture.count")
         case "number-after" | "number-before":
@@ -648,6 +657,14 @@ def _steps(p: Problem) -> tuple[str, ...]:
                 msg("hint.steps.start-at", n=a),
                 msg("hint.steps.count-up-to", target=target, counted=counted),
                 msg("hint.steps.jumps-so", answer=p.answer, a=a, target=target),
+            )
+        case "measure-units":
+            n, unit = p.operands
+            counted = ", ".join(str(i) for i in range(1, n + 1))
+            topic = MEASURE_TOPICS[unit - 1]
+            return (
+                msg("hint.steps.touch-count", counted=counted),
+                msg(f"problem.{topic}-unit", count=n),
             )
         case "count":
             n = p.operands[0]

@@ -186,7 +186,9 @@
     "title": "Length",
     "focus": "Use fixed units and measure in metres.",
     "activity": "Mark a metre on string. Measure a classroom edge, then have a partner check the starting point.",
-    "skills": {}
+    "skills": {
+      "measure-metres": "Measure in metres"
+    }
   },
   {
     "grade": 2,
@@ -194,7 +196,9 @@
     "title": "Mass",
     "focus": "Measure in kilograms.",
     "activity": "Compare a sealed one-kilogram packet with an object on a balance. Ask how to check the estimate.",
-    "skills": {}
+    "skills": {
+      "measure-kilograms": "Measure in kilograms"
+    }
   },
   {
     "grade": 2,
@@ -202,7 +206,9 @@
     "title": "Capacity",
     "focus": "Measure in litres.",
     "activity": "Use a one-litre bottle to measure a jug. Ask how many full bottles it holds and how to record that.",
-    "skills": {}
+    "skills": {
+      "measure-litres": "Measure in litres"
+    }
   },
   {
     "grade": 2,

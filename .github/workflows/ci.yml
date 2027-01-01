@@ -13,6 +13,25 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: make docs-build
 
+  publish-stable-docs:
+    needs: docs
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Advance the Read the Docs stable branch
+        run: |
+          # A newer merge may have completed its build first.
+          if git merge-base --is-ancestor HEAD refs/remotes/origin/stable 2>/dev/null; then
+            echo "Stable already includes this commit."
+            exit 0
+          fi
+          git push origin HEAD:refs/heads/stable
+
   backend:
     runs-on: ubuntu-latest
     defaults:

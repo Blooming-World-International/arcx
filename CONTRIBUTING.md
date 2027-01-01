@@ -39,7 +39,7 @@ With Make and uv installed, run these commands from the repository root. uv sets
 
 Edit Markdown in `docs/` and specifications in `specs/` (linked from `docs/specs`). Add new pages to `nav` in `mkdocs.yml`. Leave the generated `site/` directory out of commits.
 
-Read the Docs builds separately using [the hosting configuration](.readthedocs.yaml). Check [latest](https://arcx.readthedocs.io/en/latest/) after merging and [stable](https://arcx.readthedocs.io/en/stable/) after releasing.
+After a merge, CI advances the `stable` branch only after the strict docs build passes. Read the Docs uses [the hosting configuration](.readthedocs.yaml) to publish [stable](https://arcx.readthedocs.io/en/stable/). Reserve the `stable` branch for CI and avoid creating a tag of that name. See [publishing documentation](docs/guides/developers.md#publishing-documentation) for troubleshooting.
 
 ## Workflow
 

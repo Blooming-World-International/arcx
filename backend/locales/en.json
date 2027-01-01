@@ -1,6 +1,9 @@
 {
   "place-names": ["Ones", "Tens", "Hundreds"],
   "problem": {
+    "measure-litres": "Each full bottle holds one litre. How many litres of water are there altogether?",
+    "measure-kilograms": "Each weight is one kilogram. How many kilograms do they weigh together?",
+    "measure-metres": "Each strip is one metre long. How many metres long is the whole row?",
     "capacity-unit": {"one": "{count} litre", "other": "{count} litres"},
     "mass-unit": {"one": "{count} kilogram", "other": "{count} kilograms"},
     "length-unit": {"one": "{count} metre", "other": "{count} metres"},
@@ -134,6 +137,7 @@
       "subtract-tens-and-ones": "Take away the tens. Then take away the ones.",
       "subtract-regroup": "Are there enough ones to take away? If not, break 1 ten into 10 ones.",
       "missing-addend": "Start at {a}. Count up to {target}. How many jumps did you make?",
+      "measure": "Each picture stands for one unit. Count each unit once.",
       "count": "Touch each one as you count. The last number you say is how many.",
       "number-after": "Say {n}, then count up one more.",
       "number-before": "Count back one from {n}.",
@@ -179,6 +183,7 @@
       "subtract-regroup": "There aren't enough cubes. Break one stick into 10 cubes.",
       "subtract-other": "Take away the sticks, then the cubes. Count what is left.",
       "missing-addend": "Count the empty boxes. That's how many more you need.",
+      "measure": "Tap each unit in order. Say the name of the unit after your last number.",
       "count": "Point to each one and count.",
       "number-line": "Look at the number line. Which number goes in the empty box?",
       "count-tens": "Count the long sticks. Each stick is one ten.",

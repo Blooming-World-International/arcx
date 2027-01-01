@@ -2,10 +2,21 @@ strand: measurement
 substrand: mass
 
 skills:
+  - id: measure-kilograms
+    name: Measure in kilograms
+    grade: 2
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Count equal one-kilogram weights and state the measure in kilograms.
+    examples:
+      - Two one-kilogram weights. Each weight is one kilogram. How many kilograms do they weigh together?
+      - Five one-kilogram weights. Each weight is one kilogram. How many kilograms do they weigh together?
+
   - id: calculate-kilograms
     name: Add and subtract kilograms
     grade: 3
-    requires: [add-within-10, subtract-within-10]
+    requires: [measure-kilograms, add-within-10, subtract-within-10]
     numbers: { min: 1, max: 5 }
     description: >
       Solve word problems with whole kilograms up to 5.

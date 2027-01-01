@@ -141,7 +141,11 @@ class _Check:
         # Test division before its supporting topics when the learner is ready.
         # One typed answer can settle multiplication, patterns and sharing too,
         # leaving room for other topics within the question limit.
-        self.topics = [topics[name] for name in sorted(topics, key=lambda name: name != "division")]
+        # Ask single-answer measurements before topics that may need two answers.
+        order = sorted(
+            topics, key=lambda name: (name != "division", name not in MEASUREMENT_TOPICS)
+        )
+        self.topics = [topics[name] for name in order]
         self.topic_of = {sid: i for i, topic in enumerate(self.topics) for sid in topic}
 
         self.known: set[str] = set()

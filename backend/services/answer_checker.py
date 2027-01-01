@@ -386,6 +386,11 @@ RULES: dict[str, list[Rule]] = {
         (COUNTED_START, _off_by_one_under),
         (COUNTED_EXTRA, _off_by_one_over),
     ],
+    "measure-units": [
+        (Misconception("unit-label", "picture"), lambda p, g: g == 1 and p.answer > 2),
+        (Misconception("unit-double", "picture"), lambda p, g: g == 2 * p.answer and p.answer > 1),
+        (MISCOUNTED, lambda p, g: abs(g - p.answer) == 1),
+    ],
     "count": [
         (TEEN_REVERSED, lambda p, g: _is_teen(p.answer) and g == _reversed_digits(p.answer)),
         # 17 written as 107: "ten" then "seven", as in Kiswahili "kumi na saba".

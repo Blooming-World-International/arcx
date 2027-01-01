@@ -165,7 +165,7 @@ arcx/
 
 ## Documentation
 
-The guides in `docs/` are also published as a website: **https://arcx.readthedocs.io/en/stable/** for the latest release, or [`latest`](https://arcx.readthedocs.io/en/latest/) for what is on `main` (preview it locally with `make docs`).
+[Stable documentation](https://arcx.readthedocs.io/en/stable/) updates automatically after the documentation checks pass on `main`. The guides may cover features ahead of the latest installer. [Latest](https://arcx.readthedocs.io/en/latest/) tracks `main` directly. Preview the guides locally with `make docs`.
 
 | Doc | For |
 | --- | --- |

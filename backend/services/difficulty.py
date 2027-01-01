@@ -30,8 +30,8 @@ Form = Literal["picture", "symbols", "words"]
 
 # Kinds whose problem shows a picture to read (ProblemVisual.vue draws them).
 PICTURE_KINDS = frozenset(
-    {"count", "count-money", "name-shape", "count-sides", "name-parts", "count-lines",
-     "read-clock"}
+    {"measure-units", "count", "count-money", "name-shape", "count-sides", "name-parts",
+     "count-lines", "read-clock"}
 )  # fmt: skip
 # Kinds whose numbers name things, not amounts: a shape, a day, a clock hand, a place.
 NOT_AMOUNTS = frozenset(
@@ -55,8 +55,8 @@ class Difficulty:
 def _numbers(p: Problem) -> list[int]:
     if p.kind == "pattern":
         return pattern_terms(p)
-    if p.kind == "count-money":
-        return [p.answer]  # the total, not each coin
+    if p.kind in ("count-money", "measure-units"):
+        return [p.answer]  # Exclude individual coins and unit codes.
     if p.kind == "missing-addend":
         return [p.operands[0], p.answer]  # not the total, which is the same every time
     return [*p.operands, p.answer]

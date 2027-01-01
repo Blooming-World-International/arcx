@@ -1,0 +1,9 @@
+unit-label:
+  feedback: The label tells you about one unit. How many units are there altogether?
+  teacher_note: Gives the value of one unit for a group (4 one-litre bottles answered 1 litre). Ask what the label describes.
+  class_activity: Show several full one-litre bottles. Point to one bottle and then to the whole group.
+
+unit-double:
+  feedback: Count each unit just once. Move from one end to the other.
+  teacher_note: Gives twice the measure (3 one-metre strips answered 6 metres). Check whether the learner counted both the label and the object.
+  class_activity: Lay equal strips end to end. Touch the middle of each strip once and say the total length.
