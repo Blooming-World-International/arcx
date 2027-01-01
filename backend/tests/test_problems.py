@@ -42,7 +42,7 @@ def _expected_answer(p: Problem) -> int:
         case "missing-addend":
             a, target = p.operands
             return target - a
-        case "count":
+        case "count" | "measure-units":
             return p.operands[0]
         case "number-after":
             return p.operands[0] + 1
@@ -450,3 +450,14 @@ def test_measurement_stories_keep_their_units(unit, limit):
         for n in p.operands:
             assert f"{n} {unit}" + ("s" if n != 1 else "") in p.question
         assert f"1 {unit}s" not in p.question
+
+
+@pytest.mark.parametrize("unit,code", [("metre", 1), ("kilogram", 2), ("litre", 3)])
+def test_equal_measurement_units(unit, code):
+    items = _many(f"measure-{unit}s", 100)
+    assert {p.answer for p in items} == set(range(1, 6))
+    for p in items:
+        assert p.kind == "measure-units"
+        assert p.operands == (p.answer, code)
+        assert unit in p.question
+        assert not p.choices

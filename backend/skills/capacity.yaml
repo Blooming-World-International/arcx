@@ -2,10 +2,21 @@ strand: measurement
 substrand: capacity
 
 skills:
+  - id: measure-litres
+    name: Measure in litres
+    grade: 2
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Count equal one-litre bottles and state the measure in litres.
+    examples:
+      - Two one-litre bottles. Each full bottle holds one litre. How many litres of water are there altogether?
+      - Five one-litre bottles. Each full bottle holds one litre. How many litres of water are there altogether?
+
   - id: calculate-litres
     name: Add and subtract litres
     grade: 3
-    requires: [add-within-10, subtract-within-10]
+    requires: [measure-litres, add-within-10, subtract-within-10]
     numbers: { min: 1, max: 5 }
     description: >
       Solve word problems with whole litres up to 5.

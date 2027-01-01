@@ -69,6 +69,8 @@ export function spokenQuestion(problem) {
 // count, the coins to add up, the shape to look at, or the clock to read. Null for problems that are only words and numbers.
 export function visualFor(problem) {
   switch (problem?.kind) {
+    case 'measure-units':
+      return { type: 'measure', params: { count: problem.operands[0], unit: problem.operands[1] } }
     case 'count':
       return { type: 'objects', params: { count: problem.operands[0] } }
     case 'count-money':

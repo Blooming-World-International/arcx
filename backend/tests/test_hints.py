@@ -15,6 +15,7 @@ from services.skill_map import load_skill_map
 
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
+    "measure",
     "objects",
     "ten-frame",
     "number-line",
@@ -415,3 +416,14 @@ def test_column_exchange_picture_and_steps(operation, a, b, answer, place, calcu
     steps = worked_steps(problem)
     assert any(calculation in step for step in steps)
     assert steps[-1].endswith(f"= {answer}.")
+
+
+@pytest.mark.parametrize("unit,code", [("metre", 1), ("kilogram", 2), ("litre", 3)])
+def test_measurement_picture_and_worked_units(unit, code):
+    skill = SKILL_MAP.get(f"measure-{unit}s")
+    for n in (1, 5):
+        problem = Problem(skill.id, "measure-units", "?", (n, code), n)
+        visual = hint_ladder(problem, skill, random.Random(42))[1].visual
+        assert visual.type == "measure"
+        assert visual.params == {"count": n, "unit": code}
+        assert worked_steps(problem)[-1] == f"{n} {unit}" + ("s" if n > 1 else "")

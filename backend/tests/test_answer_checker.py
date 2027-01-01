@@ -70,6 +70,9 @@ EXAMPLES = [
     (_p("missing-addend", (4, 10), 6), 4, "missing-gave-part"),
     (_p("missing-addend", (4, 10), 6), 5, "counted-start"),
     # Counting
+    (_p("measure-units", (4, 1), 4), 1, "unit-label"),
+    (_p("measure-units", (3, 2), 3), 6, "unit-double"),
+    (_p("measure-units", (5, 3), 5), 4, "miscounted"),
     (_p("count", (7,), 7), 8, "miscounted"),
     (_p("count", (7,), 7), 6, "miscounted"),
     (_p("count", (17,), 17), 71, "teen-reversed"),

@@ -108,3 +108,9 @@ describe('spokenQuestion', () => {
     expect(spokenQuestion({ kind: 'add', question: '3 + 4 = ?', choices: [] })).toBe('3 + 4 = ?')
   })
 })
+
+it('keeps the measurement question and draws its units', () => {
+  const p = { kind: 'measure-units', operands: [4, 2], question: 'How many kilograms?' }
+  expect(questionText(p)).toBe(p.question)
+  expect(visualFor(p)).toEqual({ type: 'measure', params: { count: 4, unit: 2 } })
+})

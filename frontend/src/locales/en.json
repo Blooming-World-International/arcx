@@ -209,6 +209,12 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "strip": "One-metre strip",
+    "weight": "One-kilogram weight",
+    "bottle": "One-litre bottle",
+    "metre": "1 m",
+    "kilogram": "1 kg",
+    "litre": "1 L",
     "columnAdd": "{a} plus {b}, lined up by place value.",
     "columnSubtract": "{a} minus {b}, lined up by place value.",
     "exchange": "Marked place value is {place}.",

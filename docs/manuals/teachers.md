@@ -18,6 +18,20 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach measurement in Grade 2
+
+Under **Teaching → Mathematics curriculum**, select **Grade 2** and **Measurement**. Look for **2.1 Length**, **2.2 Mass** and **2.3 Capacity**. The guide shows activities and links each topic to a practice skill. Learners encounter the exercises through placement and lesson progress.
+
+Each picture shows one to five equal units. Tap each unit once to hear the count. Tap it again to remove its number. Ask the learner to say the total with its unit, then enter the number on the keypad.
+
+| Picture | Question to ask | Hands-on check |
+| --- | --- | --- |
+| Strips marked **1 m** | How long is the whole row? | Place metre strips end to end along a path. Check the starting point and look for gaps or overlaps. |
+| Weights marked **1 kg** | How much do the weights weigh together? | Balance a bag against known one-kilogram weights and count them. |
+| Full bottles marked **1 L** | How much water is there altogether? | Fill a container using a one-litre bottle and tally each full pour. |
+
+If a learner answers **1** for four bottles, ask what the label describes. Then ask what all four hold. The screen checks counting equal units. Observe tool use and record it separately before moving to Grade 3 calculations.
+
 ## Teach measurement in Grade 3
 
 Under **Teaching → Mathematics curriculum**, choose **Grade 3** and **Measurement**. Each practice question uses one unit. Ask learners to say the unit aloud and enter just the number.
