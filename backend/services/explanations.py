@@ -17,7 +17,7 @@ from services.problems import Problem, is_story, sum_text
 
 
 def can_explain(problem: Problem) -> bool:
-    """Adding and take-away sums, as plain sums or word problems."""
+    """Arithmetic exercises, as plain sums or word problems."""
     return sum_text(problem) is not None
 
 
@@ -33,6 +33,12 @@ def explanation(problem: Problem) -> str | None:
 def _another_way(kind: str, method: str | None, a: int, b: int) -> str:
     big, small = max(a, b), min(a, b)
     match kind, method:
+        case "multiply", _:
+            return f"Turn the array around. Try counting {b} rows of {a} instead."
+        case "divide", _:
+            return f"What number times {b} makes {a}? Try a multiplication fact."
+        case "group", _:
+            return f"Start at {a}. Take away {b} each time. Count the jumps back to zero."
         # Adding. Each is a different method from the one the first hint teaches.
         case "add", "count-on":
             return (

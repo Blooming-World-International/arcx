@@ -5,6 +5,8 @@ import { offlineEnglishVoices, offlineVoices, speak, toSpeech, useClips } from '
 
 describe('toSpeech: maths read the way a teacher would say it', () => {
   it.each([
+    ['6 × 4 = ?', '6 times 4 equals what'],
+    ['24 ÷ 4 = ?', '24 divided by 4 equals what'],
     ['6 + 4 = ?', '6 plus 4 equals what'],
     ['4 + ? = 10', '4 plus what equals 10'],
     ['72 + 18 = ?', '72 plus 18 equals what'],

@@ -29,6 +29,12 @@ def _mistake(problem: Problem, given: int) -> str | None:
 
 
 EXAMPLES = [
+    (_p("multiply", (3, 4), 12), 7, "added-factors"),
+    (_p("multiply", (4, 5), 20), 15, "missed-row"),
+    (_p("multiply", (3, 4), 12), 16, "extra-row"),
+    (_p("divide", (18, 3), 6), 3, "division-divisor"),
+    (_p("group", (20, 5), 4), 15, "division-single-step"),
+    (_p("divide", (12, 3), 4), 36, "division-product"),
     # Addition
     (_p("add", (7, 5), 12), 75, "joined-digits"),
     (_p("add", (27, 15), 42), 32, "forgot-to-regroup"),

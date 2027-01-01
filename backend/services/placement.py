@@ -10,7 +10,7 @@ It runs in two parts, so every topic gets a look, not only the biggest one:
    it starts gently. After a wrong answer it never goes above that grade, and asks
    below it while there is anything there. At most CORE_PROBLEMS questions, or
    MAX_WRONG wrong answers.
-2. **One question for each other topic** (money, time, shapes, fractions, patterns).
+2. **Sample the other topics**, starting with division when the learner is ready.
    It starts at the highest grade of the number skills the learner knows, or a grade
    above when they got none of the number skills up to it wrong: the number skills only go up to
    Grade 2, so only the topics can show a learner is at Grade 3. After a wrong topic
@@ -132,7 +132,10 @@ class _Check:
         for s in skill_map:
             if s.id not in self.core:
                 topics.setdefault(s.substrand, []).append(s.id)
-        self.topics = list(topics.values())
+        # Test division before its supporting topics when the learner is ready.
+        # One typed answer can settle multiplication, patterns and sharing too,
+        # leaving room for other topics within the twelve-question limit.
+        self.topics = [topics[name] for name in sorted(topics, key=lambda name: name != "division")]
         self.topic_of = {sid: i for i, topic in enumerate(self.topics) for sid in topic}
 
         self.known: set[str] = set()

@@ -1,0 +1,27 @@
+strand: numbers
+substrand: division
+
+skills:
+  - id: divide-within-25
+    name: Share and group within 25
+    grade: 2
+    requires: [multiply-small-tables, halves]
+    numbers: { min: 1, max: 25 }
+    description: >
+      Share up to 20 objects between two people. Make groups of three, four or
+      five from up to 25 objects. Write the exact answer using the division sign.
+    examples:
+      - 18 ÷ 2 = ?
+      - Pack 20 oranges in groups of 5. How many groups are there?
+
+  - id: divide-two-digits
+    name: Divide two-digit numbers exactly
+    grade: 3
+    requires: [divide-within-25, multiply-single-digits]
+    numbers: { min: 1, max: 99 }
+    description: >
+      Divide two-digit totals by a single digit or ten without a remainder.
+      Count repeated jumps back in fours and fives from totals up to 50.
+    examples:
+      - 72 ÷ 8 = ?
+      - 90 ÷ 10 = ?

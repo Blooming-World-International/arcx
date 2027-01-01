@@ -37,6 +37,8 @@ class Visual:
 
     - objects:      count, or first and second (two groups to put together), or
                     total and parts (total things dealt out into `parts` equal groups).
+                    rows and each: an array of tappable objects for multiplication.
+                    total and each: tappable bags of a fixed size for grouping.
                     With take: the last `take` of `count` are crossed out (take away).
     - ten-frame:    filled (dots shown), size (frame size, usually 10).
                     With take: the last `take` dots are crossed out.
@@ -149,6 +151,8 @@ def _strategy(p: Problem) -> str | None:
         return "past-12" if len(_duration_stops(*p.operands)) == 3 else "same-side"
     if p.kind == "pattern":
         return "down" if p.operands[2] else "up"
+    if p.kind in ("multiply", "divide", "group"):
+        return {"multiply": "repeated-addition", "divide": "sharing", "group": "grouping"}[p.kind]
     if p.kind == "fraction-of":
         return "half" if p.operands[1] == 2 else "quarter"
     if p.kind == "change":
@@ -161,6 +165,9 @@ def _strategy(p: Problem) -> str | None:
 
 def _nudge(p: Problem) -> str:
     match p.kind:
+        case "multiply" | "divide" | "group":
+            a, b = p.operands
+            return msg(f"hint.nudge.{p.kind}", a=a, b=b)
         case "add":
             a, b = p.operands
             big, small = max(a, b), min(a, b)
@@ -242,6 +249,13 @@ def _nudge(p: Problem) -> str:
 
 def _visual(p: Problem) -> Visual | None:
     match p.kind:
+        case "multiply" | "divide" | "group":
+            a, b = p.operands
+            if p.kind == "multiply":
+                return Visual("objects", {"rows": a, "each": b})
+            if p.kind == "group":
+                return Visual("objects", {"total": a, "each": b})
+            return Visual("objects", {"total": a, "parts": b})
         case "add":
             a, b = p.operands
             match _add_strategy(p):
@@ -330,6 +344,8 @@ def _take_away_blocks(a: int, b: int) -> Visual:
 
 def _picture_text(p: Problem) -> str:
     match p.kind:
+        case "multiply" | "divide" | "group":
+            return msg(f"hint.picture.{p.kind}")
         case "add":
             match _add_strategy(p):
                 case "count-on":
@@ -455,6 +471,17 @@ def _example_problem(problem: Problem, skill: Skill, rng: random.Random) -> Prob
 
 def _steps(p: Problem) -> tuple[str, ...]:
     match p.kind:
+        case "multiply" | "divide" | "group":
+            a, b = p.operands
+            if p.kind == "multiply":
+                totals = ", ".join(str(i * b) for i in range(1, a + 1))
+                first = msg("hint.steps.multiply", a=a, b=b, totals=totals)
+            elif p.kind == "group":
+                jumps = ", ".join(str(i) for i in range(a, -1, -b))
+                first = msg("hint.steps.group", b=b, jumps=jumps)
+            else:
+                first = msg("hint.steps.divide", a=a, b=b, each=p.answer)
+            return (first, f"{sum_text(p)} = {p.answer}.")
         case "add":
             a, b = p.operands
             big, small = max(a, b), min(a, b)

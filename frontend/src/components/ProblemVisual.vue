@@ -31,6 +31,10 @@ const thing = computed(() => pickThing(props.seed))
 // Indexes run on across the groups, so counting all of them works.
 const objectGroups = computed(() => {
   const v = p.value
+  if ('each' in v) {
+    const groups = v.rows ?? v.total / v.each
+    return range(groups).map((g) => range(v.each).map((i) => g * v.each + i))
+  }
   if ('count' in v) return [range(v.count)]
   if ('parts' in v) {
     const each = Math.floor(v.total / v.parts)
@@ -217,6 +221,8 @@ const label = computed(() => {
   switch (props.visual.type) {
     case 'objects':
       if ('take' in v) return t('visual.crossedOut', { things: countOf(v.count, thing.value), take: v.take })
+      if ('rows' in v) return t('visual.rows', v)
+      if ('each' in v) return t('visual.bags', v)
       if ('parts' in v) return t('visual.shared', { things: countOf(v.total, thing.value), parts: v.parts })
       return 'count' in v
         ? countOf(v.count, thing.value)
@@ -272,12 +278,26 @@ const label = computed(() => {
     :aria-label="visual.type === 'objects' ? t('visual.tapToCount', { label }) : label"
   >
     <!-- Things to count: tap each one to count it -->
-    <div v-if="visual.type === 'objects'" class="objects">
+    <div v-if="visual.type === 'objects' && p.each && !p.rows" class="objects">
+      <button
+        v-for="(group, gi) in objectGroups"
+        :key="gi"
+        type="button"
+        class="things share bag"
+        :aria-pressed="countNumber(gi) > 0"
+        :aria-label="t('visual.bag', { each: p.each })"
+        @click="tap(gi, $event)"
+      >
+        <span v-for="i in group" :key="i" class="thing emoji" aria-hidden="true">{{ thing.emoji }}</span>
+        <span v-if="countNumber(gi)" class="count-badge">{{ countNumber(gi) }}</span>
+      </button>
+    </div>
+    <div v-else-if="visual.type === 'objects'" class="objects" :class="{ array: p.rows }" :style="p.rows ? { '--columns': p.each } : null">
       <template v-for="(group, gi) in objectGroups" :key="gi">
-        <span v-if="gi > 0 && !('parts' in p)" class="plus" aria-hidden="true">+</span>
+        <span v-if="gi > 0 && !p.parts && !p.each" class="plus" aria-hidden="true">+</span>
         <span
           class="things"
-          :class="'parts' in p ? 'share' : objectGroups.length > 1 && (gi === 0 ? 'first' : 'second')"
+          :class="p.parts || p.each ? 'share' : objectGroups.length > 1 && (gi === 0 ? 'first' : 'second')"
         >
           <template v-for="i in group" :key="i">
             <span v-if="taken(i)" class="thing taken" aria-hidden="true">
@@ -512,6 +532,37 @@ const label = computed(() => {
 
 .things.second {
   border: 2px dashed var(--accent);
+}
+
+.objects.array {
+  flex-direction: column;
+  gap: .25rem;
+  width: 100%;
+}
+
+.bag {
+  position: relative;
+  background: var(--surface);
+  grid-template-columns: repeat(5, auto);
+}
+
+.bag[aria-pressed="true"] { background: var(--brand-soft); }
+.bag .thing { width: 2rem; height: 2rem; font-size: 1.5rem; }
+
+.array .things {
+  width: 100%;
+  grid-template-columns: repeat(var(--columns), minmax(0, 3rem));
+  justify-content: center;
+  gap: 0;
+}
+
+.array .thing {
+  width: 100%;
+  min-width: 0;
+}
+
+.array .emoji {
+  font-size: clamp(1rem, 6vw, 2rem);
 }
 
 .things.share {
