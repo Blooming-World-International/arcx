@@ -1,6 +1,15 @@
 {
   "place-names": ["Ones", "Tens", "Hundreds"],
   "problem": {
+    "capacity-unit": {"one": "{count} litre", "other": "{count} litres"},
+    "mass-unit": {"one": "{count} kilogram", "other": "{count} kilograms"},
+    "length-unit": {"one": "{count} metre", "other": "{count} metres"},
+    "capacity-subtract": "A bucket contains {a} of water. Amina pours out {b}. How many litres remain?",
+    "capacity-add": "One jug holds {a}. Another holds {b}. How many litres do they hold altogether?",
+    "mass-subtract": "A bag of beans weighs {a}. A bag of rice weighs {b}. How many kilograms heavier is the bag of beans?",
+    "mass-add": "A bag of beans weighs {a}. A bag of rice weighs {b}. How many kilograms do they weigh together?",
+    "length-subtract": "A red ribbon is {a} long. A blue ribbon is {b} long. How many metres longer is the red ribbon?",
+    "length-add": "A red ribbon is {a} long. A blue ribbon is {b} long. How many metres long are they together?",
     "column-add": "A library in Eldoret has {a} books. It receives {b} more. How many books does it have now?",
     "column-subtract": "A farm in Meru packs {a} oranges. It sends {b} to market. How many are left?",
     "multiply": "At the market in Kisumu, {groups} baskets each hold {size} mangoes. How many mangoes are there altogether?",

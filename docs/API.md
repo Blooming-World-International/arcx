@@ -229,7 +229,7 @@ Delete the learner and **everything** stored about them. Returns `204`. 🔒 Nee
 
 ## Placement check
 
-A short adaptive check (at most 12 problems) that finds where a learner really is, so they start at the right level. See [PEDAGOGY.md](PEDAGOGY.md#2-teach-at-the-right-level-not-the-right-grade). No AI is used.
+A short adaptive check (up to 12 problems plus one per eligible length, mass or capacity topic, at most 15) that finds where a learner really is, so they start at the right level. See [PEDAGOGY.md](PEDAGOGY.md#2-teach-at-the-right-level-not-the-right-grade). No AI is used.
 
 ### `POST /api/learners/{id}/placement`
 Start a new check. Returns `201` and the first problem. Any unfinished check for this learner is left behind. A learner's first check is open; 🔒 re-running one after a finished check needs the [grown-ups PIN](#grown-ups-pin) when one is set.
@@ -237,7 +237,7 @@ Start a new check. Returns `201` and the first problem. Any unfinished check for
 { "placement_id": 1, "finished": false, "message": "",
   "problem": { "id": "3f9c2a1b7d4e5f60", "skill_id": "make-10", "kind": "missing-addend",
                "question": "6 + ? = 10", "operands": [6, 10] },
-  "problem_number": 1, "max_problems": 12, "result": null }
+  "problem_number": 1, "max_problems": 15, "result": null }
 ```
 
 ### `POST /api/placement/{placement_id}/answer`
@@ -248,7 +248,7 @@ Answer the current problem. Returns the next problem in the same shape, or the r
 When finished, `problem` is `null` and `result` is set:
 ```json
 { "placement_id": 1, "finished": true, "message": "All done. Thank you! Now let's start learning.",
-  "problem": null, "problem_number": null, "max_problems": 12,
+  "problem": null, "problem_number": null, "max_problems": 15,
   "result": { "placement_id": 1, "finished_at": "2026-11-27T08:10:00+00:00",
               "stop_reason": "all-decided",
               "known_skills": ["add-within-10", "add-within-20", "count-to-100", "count-to-20", "make-10"],

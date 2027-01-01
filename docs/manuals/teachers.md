@@ -18,6 +18,18 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach measurement in Grade 3
+
+Under **Teaching → Mathematics curriculum**, choose **Grade 3** and **Measurement**. Each practice question uses one unit. Ask learners to say the unit aloud and enter just the number.
+
+| Topic | Practical activity | Follow-up question |
+| --- | --- | --- |
+| 2.1 Length | Estimate two ribbons, then measure them with a metre rule. | A red ribbon is 7 metres long and a blue one is 4 metres long. How much longer is the red one? **3 metres** |
+| 2.2 Mass | Estimate the mass of two bags, then weigh each on a scale. | What is the combined mass of a 2 kilogram bag and a 3 kilogram bag? **5 kilograms** |
+| 2.3 Capacity | Estimate how much a bucket holds, then check with a one-litre jug. | If you pour 1 litre out of 4 litres, how much remains? **3 litres** |
+
+Record how the learner estimates, uses the measuring tool and names the unit separately. The automatic score covers the calculation only. Practice uses whole metres up to 10 and whole kilograms and litres up to 5.
+
 ## Teach three-digit arithmetic
 
 In **Teaching → Mathematics curriculum**, choose **Grade 3** and find **1.3 Addition** or **1.4 Subtraction**. Each has separate practice for no exchange and one exchange. Learners reach these skills through placement and lesson progress.

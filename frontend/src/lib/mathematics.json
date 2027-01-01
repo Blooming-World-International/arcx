@@ -318,7 +318,9 @@
     "title": "Length",
     "focus": "Estimate to ten metres and combine or compare lengths in metres.",
     "activity": "Estimate two paths, measure each, then ask how much longer one is and what both total.",
-    "skills": {}
+    "skills": {
+      "calculate-metres": "Add and subtract metres"
+    }
   },
   {
     "grade": 3,
@@ -326,7 +328,9 @@
     "title": "Mass",
     "focus": "Estimate to five kilograms and calculate with kilograms.",
     "activity": "Compare bags of two and three kilograms. Ask for their combined mass and the difference.",
-    "skills": {}
+    "skills": {
+      "calculate-kilograms": "Add and subtract kilograms"
+    }
   },
   {
     "grade": 3,
@@ -334,7 +338,9 @@
     "title": "Capacity",
     "focus": "Estimate to five litres and calculate with litres.",
     "activity": "Estimate a jug, measure four litres into it and pour out one litre. Ask the learner to predict and verify what remains.",
-    "skills": {}
+    "skills": {
+      "calculate-litres": "Add and subtract litres"
+    }
   },
   {
     "grade": 3,

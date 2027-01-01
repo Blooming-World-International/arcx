@@ -22,7 +22,7 @@ import sys
 from dataclasses import dataclass
 
 from services import ollama_client
-from services.problems import Problem, generate_problem
+from services.problems import Problem, generate_problem, is_story
 from services.prompts import load_prompt
 from services.skill_map import load_skill_map
 from services.topic_guard import NUMBER_WORDS
@@ -101,7 +101,8 @@ _PERSONAL = re.compile(
 
 
 def can_write_story(problem: Problem) -> bool:
-    return problem.kind in STORY_KINDS and len(problem.operands) == 2
+    # Preserve existing contexts such as measurement units.
+    return problem.kind in STORY_KINDS and len(problem.operands) == 2 and not is_story(problem)
 
 
 @dataclass(frozen=True)

@@ -434,3 +434,19 @@ def test_three_digit_arithmetic(operation, regroup):
             exchanges += carry
             a, b = a // 10, b // 10
         assert exchanges == int(regroup)
+
+
+@pytest.mark.parametrize("unit,limit", [("metre", 10), ("kilogram", 5), ("litre", 5)])
+def test_measurement_stories_keep_their_units(unit, limit):
+    from services.word_problems import can_write_story
+
+    items = _many(f"calculate-{unit}s", 200)
+    assert {p.kind for p in items} == {"add", "subtract"}
+    assert max(p.answer for p in items) == limit
+    for p in items:
+        assert not can_write_story(p)
+        assert p.answer == _expected_answer(p)
+        assert all(1 <= n <= limit for n in (*p.operands, p.answer))
+        for n in p.operands:
+            assert f"{n} {unit}" + ("s" if n != 1 else "") in p.question
+        assert f"1 {unit}s" not in p.question
