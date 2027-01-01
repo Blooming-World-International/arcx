@@ -95,3 +95,11 @@ describe('pack upload', () => {
     expect(options.body.get('file').name).toBe('kenya.arcxpack')
   })
 })
+
+it('checks stored practice without exposing or revoking the current session', async () => {
+  learnerSignIn.token = 'current-child'
+  const fetch = respond(401, { detail: 'Sign in first' })
+  await expect(api.checkSavedLearner('other')).rejects.toMatchObject({ status: 401 })
+  expect(fetch.mock.calls[0][1].headers.Authorization).toBeUndefined()
+  expect(learnerSignIn.token).toBe('current-child')
+})

@@ -2,6 +2,15 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
+## Unreleased
+
+**Upgrade the [county service](manuals/county.md) before school hubs.** Deploy the accompanying schemas and back up both databases before migrating. Receivers accept legacy files and [version 2](specs/class-summary/v2.md). Updated hubs send version 2.
+
+- County imports validate whole batches. Revisions order corrections and withdrawals even when USB files arrive late.
+- [County dashboards](guides/county.md) distinguish low use from insufficient information for small classes.
+- Saved home practice is checked on reconnection. Temporary sync failures keep answers queued. The [pilot checklist](PILOT_PRIVACY.md) covers deletion checks and backup review.
+- Local AI mode defaults to on and is required on shared hubs. Check the loopback address and local GGUF model before upgrading.
+
 ## 0.23.2 (December 2026)
 
 A maintenance release that completes the transition of ARCx repository references to the Blooming World International organization.

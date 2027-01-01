@@ -39,7 +39,7 @@ To build and test only (not shipped): [Vite](https://vite.dev) and `@vitejs/plug
 
 ## The county service (`county/pyproject.toml`)
 
-FastAPI (MIT, as above), pydantic-settings (MIT) and PyNaCl (Apache-2.0).
+FastAPI (MIT, as above), pydantic-settings (MIT) PyNaCl (Apache-2.0), [jsonschema](https://github.com/python-jsonschema/jsonschema) and referencing (MIT) for offline validation.
 
 ## Installers and the hub image
 

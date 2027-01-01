@@ -11,6 +11,8 @@ ARC<sub>x</sub> has six kinds of user. Each one opens a different place, gets in
 | **County staff** | The county service, `https://<county server>/`. The hub never links to it | The county dashboard password | [County staff](guides/county.md) |
 | **A developer** or content author | The code and these docs | GitHub | [Developers](guides/developers.md) |
 
+[Open the dashboards](DASHBOARDS.md) for browser addresses and PIN settings, or [test the county dashboard](manuals/county.md) with fictional classes.
+
 ## Who sees what
 
 Grown-ups always sign in with a PIN, on their own page; going back to the learners signs them out. Each PIN opens only its own part, and every screen says whose it is: the sidebar shows who is signed in (**Teacher**, **Hub admin**, or both), and each screen is tagged **Teacher screen** or **Hub admin screen**. County pages are tagged **County staff**. With only one PIN (the hub's, or the one chosen at home), it opens both parts.
@@ -24,6 +26,6 @@ Grown-ups always sign in with a PIN, on their own page; going back to the learne
 | Content packs, Hub health, app updates, This computer (AI and voice) | | | ✓ | |
 | Every school's summaries, low-use alerts | | | | ✓ |
 
-- **Learners' names never leave the hub.** County staff see only class summaries with no names, nicknames or learner ids, and nothing that counts fewer than 5 learners ([Child safety](CHILD_SAFETY.md#data-and-privacy)).
+- **County exports exclude learner names.** Home practice can store nicknames on a phone. See [Privacy](PRIVACY.md). County staff see only class summaries with no names, nicknames or learner ids, and nothing that counts fewer than 5 learners ([Child safety](CHILD_SAFETY.md#data-and-privacy)).
 - **The hub has no link to the county service**, and the county service has no link back. Each is opened only by the people who use it.
 - The server enforces this, not just the screens: a request with the wrong PIN's token is refused (`403`). See `backend/services/hub_pin.py`.

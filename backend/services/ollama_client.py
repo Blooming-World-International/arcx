@@ -22,7 +22,7 @@ STATUS_TIMEOUT = 2.0  # seconds: the grown-ups' section shouldn't wait on a stuc
 async def ai_status() -> AiStatus:
     """Is the AI helper ready? "on", "no-model" (Ollama runs, the model isn't
     downloaded) or "off" (Ollama can't be reached)."""
-    client = AsyncClient(host=settings.OLLAMA_BASE_URL)
+    client = AsyncClient(host=settings.OLLAMA_BASE_URL, trust_env=False, follow_redirects=False)
     try:
         async with asyncio.timeout(STATUS_TIMEOUT):
             listed = await client.list()
@@ -52,9 +52,15 @@ async def chat(system_prompt: str, user_message: str, max_tokens: int | None = N
     """One model reply, capped at OLLAMA_TIMEOUT seconds and max_tokens tokens
     (OLLAMA_MAX_REPLY_TOKENS if not given)."""
     # Async client so a slow model reply doesn't block other requests.
-    client = AsyncClient(host=settings.OLLAMA_BASE_URL)
+    client = AsyncClient(host=settings.OLLAMA_BASE_URL, trust_env=False, follow_redirects=False)
     try:
         async with asyncio.timeout(settings.OLLAMA_TIMEOUT):
+            if settings.ARCX_LOCAL_AI_ONLY:
+                # Inspect model metadata before sending any learner text. Cloud aliases
+                # have no local weights. Fail closed on missing metadata.
+                model = await client.show(settings.OLLAMA_MODEL)
+                if not model.details or model.details.format != "gguf" or not model.modelinfo:
+                    raise TutorUnavailableError("Local model weights could not be verified.")
             response = await client.chat(
                 model=settings.OLLAMA_MODEL,
                 messages=[

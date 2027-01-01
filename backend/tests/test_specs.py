@@ -26,9 +26,9 @@ def test_the_summaries_a_hub_makes_match_the_spec(switched_on):  # noqa: F811
 
     export = exports.make(db, SKILLS)
     file = json.loads(export.data)
-    assert specs.problems("class-summary#file", file) == []
+    assert specs.problems("exchange#file", file) == []
     body = json.loads(SealedBox(COUNTY).decrypt(base64.b64decode(file["data"])))
-    assert specs.problems("class-summary#body", body) == []
+    assert specs.problems("exchange#body", body) == []
 
     skills = [s for s in load_skill_map() if s.id in SKILLS]
     assert specs.problems("class-summary#open_data", open_data(db, skills, TZ, "0.21.0")) == []

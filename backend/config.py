@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 from typing import Literal
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
@@ -11,6 +12,7 @@ class Settings(BaseSettings):
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
+    ARCX_LOCAL_AI_ONLY: bool = True
     OLLAMA_BASE_URL: str = "http://localhost:11434"
     OLLAMA_MODEL: str = "qwen2.5:1.5b"
     # Max seconds to wait for a full model reply before giving up (returns 504).
@@ -97,6 +99,21 @@ class Settings(BaseSettings):
             raise ValueError("ARCX_TEACHER_PIN needs ARCX_ADMIN_PIN (the hub's PIN) set too")
         if self.ARCX_TEACHER_PIN is not None and self.ARCX_TEACHER_PIN == self.ARCX_ADMIN_PIN:
             raise ValueError("ARCX_TEACHER_PIN must differ from ARCX_ADMIN_PIN")
+        return self
+
+    @model_validator(mode="after")
+    def _local_ai(self) -> "Settings":
+        if self.ARCX_HOST == "0.0.0.0":
+            self.ARCX_LOCAL_AI_ONLY = True
+        if self.ARCX_LOCAL_AI_ONLY:
+            match = re.fullmatch(
+                r"http://(?:localhost|127\.0\.0\.1|\[::1\])(?::([0-9]{1,5}))?/?",
+                self.OLLAMA_BASE_URL,
+            )
+            if not match or not 1 <= int(match[1] or 11434) <= 65535:
+                raise ValueError("Local AI requires a loopback OLLAMA_BASE_URL")
+            if "cloud" in self.OLLAMA_MODEL.lower():
+                raise ValueError("Local AI requires a locally installed model")
         return self
 
     @field_validator("TIMEZONE")

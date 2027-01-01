@@ -31,6 +31,11 @@ class _FakeAsyncClient:
         self.closed = False
         _FakeAsyncClient.instances.append(self)
 
+    async def show(self, name):
+        from types import SimpleNamespace
+
+        return SimpleNamespace(details=SimpleNamespace(format="gguf"), modelinfo={"size": 1})
+
     async def chat(self, **kwargs):
         self.messages = kwargs["messages"]
         self.options = kwargs.get("options")
@@ -46,7 +51,9 @@ class _FakeAsyncClient:
 
 def _use_fake_client(monkeypatch, **kwargs):
     _FakeAsyncClient.instances = []
-    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host: _FakeAsyncClient(**kwargs))
+    monkeypatch.setattr(
+        ollama_client, "AsyncClient", lambda host, **options: _FakeAsyncClient(**kwargs)
+    )
 
 
 def _generate():
@@ -178,7 +185,7 @@ class _FakeListClient:
 def test_ai_status_says_whether_the_helper_is_ready(monkeypatch, models, error, status):
     monkeypatch.setattr(settings, "OLLAMA_MODEL", "qwen2.5:1.5b")
     fake = _FakeListClient(models, error)
-    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host: fake)
+    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host, **options: fake)
     assert asyncio.run(ollama_client.ai_status()) == status
     assert fake.closed
 
@@ -186,7 +193,7 @@ def test_ai_status_says_whether_the_helper_is_ready(monkeypatch, models, error, 
 def test_ai_status_accepts_the_latest_spelling(monkeypatch):
     monkeypatch.setattr(settings, "OLLAMA_MODEL", "llama3")
     fake = _FakeListClient(["llama3:latest"])
-    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host: fake)
+    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host, **options: fake)
     assert asyncio.run(ollama_client.ai_status()) == "on"
 
 
@@ -196,7 +203,7 @@ def test_ai_status_gives_up_quickly_on_a_stuck_ollama(monkeypatch):
             await asyncio.sleep(10)
 
     monkeypatch.setattr(ollama_client, "STATUS_TIMEOUT", 0.05)
-    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host: Stuck())
+    monkeypatch.setattr(ollama_client, "AsyncClient", lambda host, **options: Stuck())
     started = time.monotonic()
     assert asyncio.run(ollama_client.ai_status()) == "off"
     assert time.monotonic() - started < 1
@@ -210,3 +217,43 @@ def test_hub_ai_endpoint_reports_status_and_model(monkeypatch):
     res = TestClient(app).get("/api/hub/ai")
     assert res.status_code == 200
     assert res.json() == {"status": "off", "model": settings.OLLAMA_MODEL}
+
+
+@pytest.mark.parametrize(
+    "value",
+    [
+        "https://example.org",
+        "http://localhost@remote",
+        "http://localhost/path",
+        "http://127.0.0.1:99999",
+    ],
+)
+def test_protected_ai_refuses_remote_targets(value):
+    from config import Settings
+
+    with pytest.raises(ValueError, match="loopback"):
+        Settings(OLLAMA_BASE_URL=value)
+
+
+def test_school_hub_cannot_opt_into_cloud_models():
+    from config import Settings
+
+    with pytest.raises(ValueError, match="installed model"):
+        Settings(
+            ARCX_HOST="0.0.0.0",
+            ARCX_ADMIN_PIN="381625",
+            ARCX_LOCAL_AI_ONLY=False,
+            OLLAMA_MODEL="example:cloud",
+        )
+
+
+def test_unverified_model_receives_no_learner_text(monkeypatch):
+    from types import SimpleNamespace
+    from unittest.mock import AsyncMock
+
+    fake = AsyncMock()
+    fake.show.return_value = SimpleNamespace(details=None)
+    monkeypatch.setattr(ollama_client, "AsyncClient", lambda **kwargs: fake)
+    with pytest.raises(TutorUnavailableError, match="weights"):
+        asyncio.run(generate_tutor_response("3+2"))
+    fake.chat.assert_not_awaited()

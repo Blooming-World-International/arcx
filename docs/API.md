@@ -354,6 +354,18 @@ Back to the previous pack of that kind, or to the app's own content. Returns the
 ### `GET /audio/{language}/{file}`
 Not grown-ups only, and not under `/api`: recordings for read-aloud, from the active audio pack, else the app's own. `404` when neither has the file.
 
+## County reporting service
+
+These routes run on the separate county server. See [county configuration](manuals/county.md) and [dashboard access](DASHBOARDS.md).
+
+| Request | Access and result |
+| --- | --- |
+| `GET /health` | Public process check. Returns `{"status":"ok","app":"arcx-county"}`. |
+| `GET /` and `GET /schools/{school_id}` | Browser HTTP Basic authentication. Overview and school detail HTML. Missing or incorrect credentials return 401. A disabled password with credentials supplied returns 503. |
+| `POST /api/imports` | Send the signed, encrypted file as the raw request body. The receiver checks the registered hub and county key. A successful response includes `summaries` and `new`. Replaying the identical file returns `new: false`. Oversized uploads return 413 and rejected exchanges return 422. |
+
+The [version 2 contract](specs/class-summary/v2.md) defines withdrawals and ordering. The count is the number of items in the file, including withdrawals. It does not measure changed database rows.
+
 ## Exports for the county
 
 🔒 All for whoever runs the hub. Sending to the county is off unless `ARCX_EXPORT` is set and the county key is in `backend/exports/county_key.txt`. See [CHILD_SAFETY.md](CHILD_SAFETY.md#data-and-privacy).
@@ -537,6 +549,7 @@ Set these as environment variables or in `backend/.env` (see `backend/.env.examp
 
 | Variable | Default | Description |
 | --- | --- | --- |
+| `ARCX_LOCAL_AI_ONLY` | true | Requires a loopback Ollama address and local GGUF metadata before chat. Always enabled when `ARCX_HOST=0.0.0.0`. |
 | `OLLAMA_BASE_URL` | `http://localhost:11434` | Where Ollama is listening |
 | `OLLAMA_MODEL` | `qwen2.5:1.5b` | Model tag passed to Ollama |
 | `OLLAMA_TIMEOUT` | `120` | Max seconds to wait for a model reply before returning `504` |
@@ -552,7 +565,7 @@ Set these as environment variables or in `backend/.env` (see `backend/.env.examp
 | `ARCX_KNOWLEDGE` | `false` | The knowledge estimate: put a known skill aside for the day when it can't be mastered until tomorrow, and review skills sooner as the estimate fades. See [PEDAGOGY.md](PEDAGOGY.md) |
 | `ARCX_RETENTION` | `true` | On 1 January, delete the learners (and everything about them) of classes whose school year has ended. See [CHILD_SAFETY.md](CHILD_SAFETY.md#data-and-privacy) |
 | `ARCX_EXPORT` | `false` | Lets grown-ups send weekly class summaries to the county (also needs the county key). Leave off until the DPIA, ODPC registration and county agreement are done |
-| `COUNTY_URL` | none | Where **Upload now** sends exports. None: USB only |
+| `COUNTY_URL` | none | Full receiver URL such as `https://county.example.org/api/imports`. Leave unset for USB only. |
 | `ARCX_UPDATE_CHECK` | `true` | The installed app asks GitHub once at start whether a newer version is out (no learner data sent). A hub (`ARCX_HOST=0.0.0.0`) never asks; it is updated with app packs. `0` or `false` turns it off |
 | `TIMEZONE` | `Africa/Nairobi` | Time zone for counting "different days" in the mastery rule. Must be a valid zone name |
 | `ARCX_HOST` | `127.0.0.1` | Where the app listens. `0.0.0.0` is hub mode: other devices on the network can connect. Needs `ARCX_ADMIN_PIN`, or the app refuses to start |

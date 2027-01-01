@@ -70,11 +70,11 @@ function signIn({ token, roles }) {
   grownUps.roles = roles
 }
 
-async function request(method, path, body) {
+async function request(method, path, body, anonymous = false) {
   const form = body instanceof FormData // a file upload: the browser sets its own Content-Type
   const headers = body === undefined || form ? {} : { 'Content-Type': 'application/json' }
   const token = grownUps.token ?? learnerSignIn.token
-  if (token) headers.Authorization = `Bearer ${token}`
+  if (!anonymous && token) headers.Authorization = `Bearer ${token}`
   let res
   try {
     res = await fetch(`/api${path}`, {
@@ -86,7 +86,7 @@ async function request(method, path, body) {
     throw new ApiError(0, t('app.cantReach'))
   }
   // The token expired or the hub restarted: sign in again next time.
-  if (res.status === 401) {
+  if (!anonymous && res.status === 401) {
     grownUps.signOut()
     learnerSignIn.signOut()
   }
@@ -114,6 +114,8 @@ export const sendOutbox = () => flush(sendQueued)
 export const startSendingOutbox = () => startOutbox(sendQueued)
 
 export const api = {
+  // A phone may hold another child's batch. A 401 here must leave the current session intact.
+  checkSavedLearner: (id) => request('GET', `/learners/${encodeURIComponent(id)}`, undefined, true),
   // The cards to tap: only this device's class, when given.
   listLearners: (classId = null) => request('GET', classId ? `/learners?class_id=${classId}` : '/learners'),
   hubStatus: () => request('GET', '/hub'),

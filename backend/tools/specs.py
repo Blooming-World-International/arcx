@@ -25,6 +25,7 @@ from referencing import Registry, Resource
 BACKEND = Path(__file__).resolve().parent.parent
 SPECS = BACKEND.parent / "specs"
 SCHEMAS = {
+    "exchange": "class-summary/v2.schema.json",
     "class-summary": "class-summary/v1.schema.json",
     "skill-map": "skill-map/v1.schema.json",
     "content-pack": "content-pack/v1.schema.json",
@@ -33,6 +34,7 @@ SCHEMAS = {
 }
 # What `check` checks: (schema, files). Every file the app ships with a spec, and every example.
 SHIPPED = [
+    ("exchange#body", lambda: [SPECS / "class-summary/v2.example.json"]),
     ("skill-map", lambda: sorted((BACKEND / "skills").glob("*.yaml"))),
     ("misconceptions", lambda: sorted((BACKEND / "misconceptions").glob("*.yaml"))),
     ("class-summary#body", lambda: [SPECS / "class-summary/v1.example.json"]),

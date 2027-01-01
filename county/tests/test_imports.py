@@ -22,17 +22,35 @@ HUB_KEY = base64.b64encode(bytes(HUB.verify_key)).decode()
 
 
 def summary(week, minutes):
-    return {"kind": "class-week", "ref": f"3/{week}", "payload": {"week": week, "minutes": minutes}}
+    return {
+        "kind": "class-week",
+        "ref": f"3/{week}",
+        "payload": dict(
+            class_id=3,
+            grade=1,
+            week=week,
+            learners=10,
+            active_learners=5,
+            minutes=minutes,
+            sessions=5,
+            mastered={},
+            top_mistakes=[],
+            pre_average=None,
+            post_average=None,
+        ),
+    }
 
 
-def export(items, created_at, hub=HUB, county=COUNTY):
+def export(items, created_at, hub=HUB, county=COUNTY, version=1):
     """A file as the hub makes it (backend/services/exports.py)."""
     key = base64.b64encode(bytes(hub.verify_key)).decode()
     body = {"hub": key, "created_at": created_at, "items": items}
+    if version == 2:
+        body["format"] = 2
     sealed = SealedBox(county.public_key).encrypt(json.dumps(body).encode())
     return json.dumps(
         {
-            "format": 1,
+            "format": version,
             "hub": key,
             "signature": base64.b64encode(hub.sign(sealed).signature).decode(),
             "data": base64.b64encode(sealed).decode(),
@@ -54,8 +72,8 @@ def test_the_same_file_twice_stores_once(store):
     assert (first.school, first.summaries, first.new) == ("Kilimani Primary", 2, True)
     assert import_export(store, data, COUNTY_KEY).new is False
     assert stored(store) == {
-        "3/2027-01-11": {"week": "2027-01-11", "minutes": 40},
-        "3/2027-01-18": {"week": "2027-01-18", "minutes": 55},
+        "3/2027-01-11": summary("2027-01-11", 40)["payload"],
+        "3/2027-01-18": summary("2027-01-18", 55)["payload"],
     }
     with store.connect() as conn:
         assert conn.execute("SELECT COUNT(*) FROM imports").fetchone()[0] == 1
@@ -79,8 +97,14 @@ def test_a_newer_file_replaces_a_summary_and_an_older_one_does_not(store):
 @pytest.mark.parametrize(
     "make, reason",
     [
-        (lambda: export([], "t", hub=SigningKey.generate()), "isn't registered"),
-        (lambda: export([], "t", county=PrivateKey.generate()), "wasn't made for this county"),
+        (
+            lambda: export([], "2027-01-25T08:00:00+00:00", hub=SigningKey.generate()),
+            "isn't registered",
+        ),
+        (
+            lambda: export([], "2027-01-25T08:00:00+00:00", county=PrivateKey.generate()),
+            "wasn't made for this county",
+        ),
         (lambda: b"not json", "Not an ARCx export"),
     ],
 )
@@ -91,7 +115,7 @@ def test_files_that_are_not_imported(store, make, reason):
 
 
 def test_a_changed_file_is_refused(store):
-    file = json.loads(export([summary("2027-01-11", 40)], "t"))
+    file = json.loads(export([summary("2027-01-11", 40)], "2027-01-25T08:00:00+00:00"))
     sealed = bytearray(base64.b64decode(file["data"]))
     sealed[-1] ^= 1
     file["data"] = base64.b64encode(bytes(sealed)).decode()
@@ -104,7 +128,9 @@ def test_hubs_upload_to_the_service(store):
     data = export([summary("2027-01-11", 40)], "2027-01-18T08:00:00+00:00")
     assert client.post("/api/imports", content=data).json() == {"summaries": 1, "new": True}
     assert client.post("/api/imports", content=data).json()["new"] is False
-    res = client.post("/api/imports", content=export([], "t", hub=SigningKey.generate()))
+    res = client.post(
+        "/api/imports", content=export([], "2027-01-25T08:00:00+00:00", hub=SigningKey.generate())
+    )
     assert res.status_code == 422 and "isn't registered" in res.json()["detail"]
 
 
@@ -113,7 +139,7 @@ def test_the_command_line_registers_hubs_and_imports_files(store, tmp_path, caps
     other_key = base64.b64encode(bytes(other.verify_key)).decode()
     assert main(["add-hub", other_key, "--school", "Mathare North"]) == 0
     good = tmp_path / "a.arcxexport"
-    good.write_bytes(export([summary("2027-01-11", 40)], "t", hub=other))
+    good.write_bytes(export([summary("2027-01-11", 40)], "2027-01-25T08:00:00+00:00", hub=other))
     bad = tmp_path / "b.arcxexport"
     bad.write_bytes(b"junk")
     assert main(["import", str(good), str(bad)]) == 1  # one failed: the exit says so
@@ -140,3 +166,46 @@ def test_a_short_dashboard_password_is_refused():
     with pytest.raises(ValidationError, match="16 characters"):
         Settings(DASHBOARD_PASSWORD="county-staff")
     assert Settings(DASHBOARD_PASSWORD="").DASHBOARD_PASSWORD == ""
+
+
+@pytest.mark.parametrize(
+    "change",
+    [
+        {"nickname": "private"},
+        {"active_learners": 4},
+        {"active_learners": 11},
+        {"active_learners": None},
+        {"class_id": 4},
+        {"mastered": {"count": 11}},
+        {"week": "2027-01-12"},
+    ],
+)
+def test_invalid_batch_is_atomic(store, change):
+    bad = summary("2027-01-11", 40)
+    bad["payload"].update(change)
+    with pytest.raises(BadExport, match="items"):
+        import_export(
+            store, export([summary("2027-01-18", 12), bad], "2027-01-25T08:00:00Z"), COUNTY_KEY
+        )
+    assert stored(store) == {}
+    with store.connect() as conn:
+        assert conn.execute("SELECT COUNT(*) FROM imports").fetchone()[0] == 0
+
+
+def test_revision_beats_clock_and_withdrawal_blocks_old_files(store):
+    from county.dashboard import schools
+
+    row = summary("2027-01-11", 40)
+
+    def send(item, day):
+        import_export(store, export([item], f"2027-01-{day}T08:00:00Z", version=2), COUNTY_KEY)
+
+    send(row | {"revision": 1}, 29)
+    send(row | {"revision": 2, "payload": None}, 24)
+    send(row | {"revision": 1}, 30)
+    import_export(store, export([row], "2027-01-31T08:00:00Z"), COUNTY_KEY)
+    assert not schools(store)[0].classes
+    with pytest.raises(BadExport, match="Conflicting"):
+        send(row | {"revision": 2}, 25)
+    send(row | {"revision": 3}, 23)
+    assert schools(store)[0].classes[3] == [row["payload"]]

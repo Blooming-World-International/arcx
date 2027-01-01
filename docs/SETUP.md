@@ -2,6 +2,8 @@
 
 This guide takes you from a fresh machine to a running tutor, for working on the code. To just use the tutor, see [INSTALL.md](INSTALL.md). If you have `make`, the [Quick start in the README](https://github.com/Blooming-World-International/arcx/blob/main/README.md#quick-start-for-developers) is shorter.
 
+See [dashboard addresses and PINs](DASHBOARDS.md) for local ports and [county setup](manuals/county.md) for the separate reporting service.
+
 ## 1. Prerequisites
 
 | Tool | Version | Why | Install |

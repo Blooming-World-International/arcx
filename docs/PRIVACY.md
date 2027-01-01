@@ -15,6 +15,8 @@ ARC<sub>x</sub> is open-source software made by its contributors. **The contribu
 
 ## Status
 
+Use the [pilot privacy checklist](PILOT_PRIVACY.md) to record decisions and test deletion.
+
 | Step | Status |
 | --- | --- |
 | ODPC registration of a data controller running ARC<sub>x</sub> | **Not done yet.** Each school or county that uses it for its learners must register as the Act and its registration regulations require |

@@ -5,58 +5,22 @@ school hubs and shows them on dashboards. Storage is one SQLite file.
 It holds no names, nicknames or learner ids: hubs never export them (see
 [CHILD_SAFETY.md](../docs/CHILD_SAFETY.md#data-and-privacy)).
 
-## Set up, once
+## Start here
 
-From `backend/`, on the county's computer, make the county's key pair:
+- [Try the fictional three-class preview](../docs/manuals/county.md#run-the-fictional-demo) with an isolated database and a fresh password.
+- [Configure the persistent service](../docs/manuals/county.md#run-a-persistent-county-service) and [register a school](../docs/manuals/county.md#connect-a-school).
+- [Read the dashboard](../docs/guides/county.md) and [check the service routes](../docs/API.md#county-reporting-service).
 
-```bash
-uv run python -m tools.export keygen --out ../county/data/county.key
-```
-
-Put the printed public key in `backend/exports/county_key.txt` for the hubs' next
-release. The private key stays on this machine (`COUNTY_KEY_FILE`, default
-`county/data/county.key`); back it up offline.
-
-Register each school's hub, with the key its **Send to the county** panel shows:
+From the repository root, after setting a private dashboard password in `county/.env`, run the service locally.
 
 ```bash
 cd county
-uv run python -m county add-hub <hub key> --school "Kilimani Primary"
-uv run python -m county hubs
+uv run --locked uvicorn county.app:app --host 127.0.0.1 --port 8010
 ```
 
-## Import
+Open <http://127.0.0.1:8010/>. Any username works with the configured password. Use HTTPS for remote staff. Keep the private key on the county computer and back it up securely offline.
 
-From USB sticks:
-
-```bash
-uv run python -m county import /media/usb/arcx-*.arcxexport
-```
-
-Or run the service and set each hub's `COUNTY_URL` to `https://<this server>/api/imports`
-for **Upload now**:
-
-```bash
-uv run fastapi run county/app.py
-```
-
-A file is imported only if a registered hub signed it and it was made for this
-county's key. The same file imported twice changes nothing (files are recorded by
-their SHA-256), and an older file never replaces a newer summary.
-
-## Dashboards
-
-Set a password, then run the service and open `https://<this server>/` (any user name):
-
-```bash
-COUNTY_DASHBOARD_PASSWORD='<a long password>' uv run fastapi run county/app.py
-```
-
-The first page lists the **low-use** classes (in their latest week, fewer than half
-their learners practised) and every school with its last import. Each school's page
-shows its classes week by week, as the hub summarised them. "under 5" is a number the
-hub left out to protect children's privacy. Without a password the dashboards stay
-closed. Put the service behind HTTPS: the password travels with every request.
+Upgrade this receiver before sending [version 2 files](../specs/class-summary/v2.md). Keep the sibling `specs/` directory in the deployment. A hidden count is flagged only when even four participants would be below the threshold. Otherwise the dashboard shows insufficient information.
 
 ## Settings
 
