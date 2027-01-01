@@ -44,7 +44,7 @@ Full details: **[docs/PEDAGOGY.md](docs/PEDAGOGY.md)**.
 - 👩‍🏫 **Tools for teachers.** This week's plan, class progress with a mark book, term assessments with a printable report, Teach the class on a projector, worksheets with answer keys, and a station timer.
 - 🏠 **Home practice.** A child takes 15 problems home on a phone and practises offline; the answers reach the teacher at school, counted once.
 - 📦 **Updates by USB stick.** Signed content packs bring new stories, recordings, mistake wording and app updates to a hub with no internet.
-- 🛡️ **Private by design.** Learners use nicknames, their data stays on the hub, and it is deleted at the end of their school year. The optional county service gets weekly class totals only, encrypted, never a name. See [Child safety](docs/CHILD_SAFETY.md).
+- 🛡️ **Private by design.** Learners use nicknames, the hub stores progress locally, and browsers can hold offline work. The optional county service gets weekly class totals only, encrypted, never a name. See [Child safety](docs/CHILD_SAFETY.md).
 - 🔌 **Simple API.** A FastAPI backend that any frontend (web, desktop, kiosk) can call.
 
 ## How it works
@@ -194,11 +194,13 @@ The guides in `docs/` are also published as a website: **https://arcx.readthedoc
 
 ## SDG 4: Quality Education
 
+[Review ARCx against the Digital Public Goods Standard](docs/DPG.md).
+
 ARC<sub>x</sub> works towards the UN's [Sustainable Development Goal 4](https://sdgs.un.org/goals/goal4), *quality education for all*:
 
 - **Target 4.1** (every child completes quality primary education with effective learning outcomes): it builds the early numeracy that later learning depends on, one skill at a time until mastered, and measures progress with term assessments.
 - **Target 4.5** (equal access for the vulnerable): it runs offline on one modest laptop or a Raspberry Pi, with no data bundle or cloud account, so schools without internet or money for devices can use it. Read-aloud and picture-based sign-in work for children who can't read yet.
-- **Target 4.a** (safe, inclusive learning environments): it keeps children's data on the school's own device, asks for no real names, and is built to Kenya's Data Protection Act ([Privacy](docs/PRIVACY.md)).
+- **Target 4.a** (safe, inclusive learning environments): it supports local teaching and asks for no real names ([Privacy](docs/PRIVACY.md)).
 - **Target 4.c** (support for teachers): it gives teachers a weekly plan, a mark book, worksheets and projector lessons, so one teacher can reach every child at their own level.
 
 ## Contributing
