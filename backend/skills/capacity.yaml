@@ -2,10 +2,21 @@ strand: measurement
 substrand: capacity
 
 skills:
+  - id: compare-capacity
+    name: Compare capacities with cups
+    grade: 1
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Each row shows how many equal cups fill a jug. Compare two different counts and give the count for the requested item.
+    examples:
+      - Rows of two and four cups. Each row shows how many equal cups fill a jug. How many cups fill the jug that holds less?
+      - Rows of five and three cups. Each row shows how many equal cups fill a jug. How many cups fill the jug that holds more?
+
   - id: measure-litres
     name: Measure in litres
     grade: 2
-    requires: [count-to-20]
+    requires: [compare-capacity]
     numbers: { min: 1, max: 5 }
     description: >
       Count equal one-litre bottles and state the measure in litres.

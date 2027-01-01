@@ -386,6 +386,11 @@ RULES: dict[str, list[Rule]] = {
         (COUNTED_START, _off_by_one_under),
         (COUNTED_EXTRA, _off_by_one_over),
     ],
+    "compare-measures": [
+        (Misconception("other-row", "nudge"), lambda p, g: g in p.operands[:2]),
+        (Misconception("joined-rows", "picture"), lambda p, g: g == sum(p.operands[:2])),
+        (MISCOUNTED, lambda p, g: abs(g - p.answer) == 1),
+    ],
     "measure-units": [
         (Misconception("unit-label", "picture"), lambda p, g: g == 1 and p.answer > 2),
         (Misconception("unit-double", "picture"), lambda p, g: g == 2 * p.answer and p.answer > 1),

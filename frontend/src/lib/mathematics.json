@@ -46,7 +46,9 @@
     "title": "Length",
     "focus": "Compare lengths and measure in informal units.",
     "activity": "Measure a book with identical blocks. Ask why the blocks must touch without overlapping.",
-    "skills": {}
+    "skills": {
+      "compare-length": "Compare lengths with blocks"
+    }
   },
   {
     "grade": 1,
@@ -54,7 +56,9 @@
     "title": "Mass",
     "focus": "Compare masses and use informal units.",
     "activity": "Balance a pencil case against identical blocks. Ask which of two cases is heavier and how to tell.",
-    "skills": {}
+    "skills": {
+      "compare-mass": "Compare masses with blocks"
+    }
   },
   {
     "grade": 1,
@@ -62,7 +66,9 @@
     "title": "Capacity",
     "focus": "Compare what containers hold using one common unit.",
     "activity": "Fill two jugs with the same cup. Which takes more cups? Ask the learner to demonstrate.",
-    "skills": {}
+    "skills": {
+      "compare-capacity": "Compare capacities with cups"
+    }
   },
   {
     "grade": 1,

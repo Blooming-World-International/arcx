@@ -500,6 +500,20 @@ def _read_clock(skill: Skill, hour: int, minute: int) -> Problem:
 MEASURE_TOPICS = ("length", "mass", "capacity")
 
 
+@generator("compare-length")
+@generator("compare-mass")
+@generator("compare-capacity")
+def _compare_measures(skill: Skill, rng: random.Random) -> Problem:
+    first, second = rng.sample(range(skill.numbers.min, skill.numbers.max + 1), 2)
+    topic = MEASURE_TOPICS.index(skill.substrand) + 1
+    direction = rng.choice((1, 2))  # ask for the smaller or larger count
+    answer = min(first, second) if direction == 1 else max(first, second)
+    question = msg(f"problem.{skill.id}-{direction}")
+    return Problem(
+        skill.id, "compare-measures", question, (first, second, topic, direction), answer
+    )
+
+
 @generator("measure-metres")
 @generator("measure-kilograms")
 @generator("measure-litres")

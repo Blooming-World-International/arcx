@@ -2,10 +2,21 @@ strand: measurement
 substrand: length
 
 skills:
+  - id: compare-length
+    name: Compare lengths with blocks
+    grade: 1
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Each row measures a ribbon in equal blocks. Compare two different counts and give the count for the requested item.
+    examples:
+      - Rows of two and four blocks. Each row measures a ribbon in equal blocks. How many blocks long is the shorter ribbon?
+      - Rows of five and three blocks. Each row measures a ribbon in equal blocks. How many blocks long is the longer ribbon?
+
   - id: measure-metres
     name: Measure in metres
     grade: 2
-    requires: [count-to-20]
+    requires: [compare-length]
     numbers: { min: 1, max: 5 }
     description: >
       Count equal one-metre strips and state the measure in metres.

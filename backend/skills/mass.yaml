@@ -2,10 +2,21 @@ strand: measurement
 substrand: mass
 
 skills:
+  - id: compare-mass
+    name: Compare masses with blocks
+    grade: 1
+    requires: [count-to-20]
+    numbers: { min: 1, max: 5 }
+    description: >
+      Each row shows the equal blocks that balance a bag. Compare two different counts and give the count for the requested item.
+    examples:
+      - Rows of two and four blocks. Each row shows the equal blocks that balance a bag. How many blocks balance the lighter bag?
+      - Rows of five and three blocks. Each row shows the equal blocks that balance a bag. How many blocks balance the heavier bag?
+
   - id: measure-kilograms
     name: Measure in kilograms
     grade: 2
-    requires: [count-to-20]
+    requires: [compare-mass]
     numbers: { min: 1, max: 5 }
     description: >
       Count equal one-kilogram weights and state the measure in kilograms.

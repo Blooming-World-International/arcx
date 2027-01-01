@@ -295,3 +295,15 @@ it.each([[1, '1 m'], [2, '1 kg'], [3, '1 L']])('counts equal units of type %i on
   await buttons[4].trigger('click')
   expect(badges(w)).toEqual(['1'])
 })
+
+it.each([1, 2, 3])('counts comparison rows independently for topic %i', async (topic) => {
+  const w = show('comparison', { first: 2, second: 5, topic })
+  const rows = w.findAll('.measure-row')
+  expect(rows.map(r => r.findAll('button').length)).toEqual([2, 5])
+  const buttons = w.findAll('button')
+  expect(buttons[0].attributes('aria-label')).toBe(topic === 3 ? 'Cup' : 'Block')
+  for (const i of [0, 2, 1, 3]) await buttons[i].trigger('click')
+  expect(badges(w)).toEqual(['1', '2', '1', '2'])
+  await buttons[0].trigger('click')
+  expect(badges(w)).toEqual(['1', '1', '2'])
+})

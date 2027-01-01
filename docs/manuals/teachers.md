@@ -18,6 +18,20 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach measurement in Grade 1
+
+Under **Teaching → Mathematics curriculum**, select **Grade 1** and **Measurement**. Choose **2.1 Length**, **2.2 Mass** or **2.3 Capacity**. Use the guide to plan a practical demonstration. In learner practice, each row represents a separate object measured with the same informal unit.
+
+| Topic | Demonstrate | Ask |
+| --- | --- | --- |
+| Length | Measure two ribbons end to end with identical blocks, leaving no gaps. | If the ribbons measure 2 and 4 blocks, how many blocks long is the shorter one? **2** |
+| Mass | Balance each bag separately against identical blocks. | If one bag balances 3 blocks and the other balances 5, how many blocks balance the heavier bag? **5** |
+| Capacity | Fill each jug from empty with the same cup, filled to the same level each time. | If the jugs hold 4 and 2 cups, how many cups fill the jug that holds less? **2** |
+
+Ask the learner to point to the requested row, then enter its count on the keypad. Tapping a block or cup marks it and reads the count aloud. Each row starts at one. Tap again to remove a mark. If the learner adds both rows, place each set beside its own ribbon, bag or jug.
+
+The software checks comparisons using two different counts from one to five. Observe how the learner selects and uses equal units separately. Use real objects to explore equal measures too.
+
 ## Teach measurement in Grade 2
 
 Under **Teaching → Mathematics curriculum**, select **Grade 2** and **Measurement**. Look for **2.1 Length**, **2.2 Mass** and **2.3 Capacity**. The guide shows activities and links each topic to a practice skill. Learners encounter the exercises through placement and lesson progress.

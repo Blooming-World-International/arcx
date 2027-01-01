@@ -114,3 +114,10 @@ it('keeps the measurement question and draws its units', () => {
   expect(questionText(p)).toBe(p.question)
   expect(visualFor(p)).toEqual({ type: 'measure', params: { count: 4, unit: 2 } })
 })
+
+it('shows identical rows for either comparison direction', () => {
+  for (const direction of [1, 2]) {
+    expect(visualFor({ kind: 'compare-measures', operands: [2, 5, 3, direction] }))
+      .toEqual({ type: 'comparison', params: { first: 2, second: 5, topic: 3 } })
+  }
+})
