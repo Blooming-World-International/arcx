@@ -24,7 +24,7 @@ skills:
   - id: count-sides-corners
     name: Count sides and corners
     grade: 2
-    requires: [name-shapes]
+    requires: [name-shapes, lines]
     # The numbers are the shape (0 circle, 1 triangle, 2 square, 3 rectangle,
     # 4 pentagon, 5 hexagon), its turn in steps of 15 degrees (0 to 23), and
     # whether to count corners (1) or straight sides (0).
@@ -53,7 +53,7 @@ skills:
 
   - id: lines
     name: Straight and curved lines
-    grade: 2
+    grade: 1
     requires: [name-shapes]
     # The numbers are which places hold a curved line (a bitmask), how many
     # lines there are (4 to 6), and whether to count curved (1) or straight (0).

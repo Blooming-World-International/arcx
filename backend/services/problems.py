@@ -112,13 +112,15 @@ def _count_to_20(skill: Skill, rng: random.Random) -> Problem:
     return Problem(skill.id, "count", msg("problem.count"), (n,), n)
 
 
+@generator("count-to-50")
 @generator("count-to-100")
-def _count_to_100(skill: Skill, rng: random.Random) -> Problem:
+def _number_neighbour(skill: Skill, rng: random.Random) -> Problem:
     lo, hi = skill.numbers.min, skill.numbers.max
     if rng.random() < 0.5:
         n = rng.randint(lo, hi - 1)
         return Problem(skill.id, "number-after", msg("problem.number-after", n=n), (n,), n + 1)
-    n = rng.randint(lo + 1, hi)
+    backward_limit = 30 if skill.grade == 1 else 50
+    n = rng.randint(lo + 1, min(hi, backward_limit))
     return Problem(skill.id, "number-before", msg("problem.number-before", n=n), (n,), n - 1)
 
 
@@ -377,6 +379,11 @@ def _days_of_week(skill: Skill, rng: random.Random) -> Problem:
     question = msg(f"problem.{kind}", day=days[day])
     words = tuple(days[d] for d in choices)
     return Problem(skill.id, kind, question, (day,), choices.index(right), words)
+
+
+@generator("tell-time-hour")
+def _tell_time_hour(skill: Skill, rng: random.Random) -> Problem:
+    return _read_clock(skill, rng.randint(1, 12), 0)
 
 
 @generator("tell-time-hour-half")

@@ -140,6 +140,8 @@ EXAMPLES = [
     ),
     (_p("read-clock", (3, 30), 3), 4, "clock-next-hour"),
     (_p("read-clock", (12, 30), 12), 1, "clock-next-hour"),
+    (_p("read-clock", (5, 0), 5), 6, "clock-hour-ahead"),
+    (_p("read-clock", (8, 0), 8), 7, "clock-hour-behind"),
     (_p("read-clock", (7, 0), 7), 12, "clock-swapped-hands"),
     (_p("read-clock", (4, 30), 4), 6, "clock-swapped-hands"),
     (_p("read-clock", (2, 15), 2), 3, "clock-next-hour"),

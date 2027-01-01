@@ -36,7 +36,7 @@ Full details: **[docs/PEDAGOGY.md](docs/PEDAGOGY.md)**.
 
 - 📴 **Fully offline.** Everything runs on the learner's device.
 - 🧒 **Made for ages 6–9.** Simple language, short sessions, familiar Kenyan examples (mangoes, shillings, matatus).
-- 📚 **CBE-aligned.** Grades 1–3 Mathematics strands: Numbers, Measurement and Geometry. See [docs/CURRICULUM.md](docs/CURRICULUM.md).
+- 📚 **Mathematics curriculum.** Based on the revised 2024 KICD design for Grades 1–3. The offline guide pairs classroom activities with selected digital exercises. See [what each grade covers](docs/CURRICULUM.md).
 - ✅ **Maths in code.** Correct answers are always calculated in code, never trusted to the AI.
 - 🪶 **Lightweight.** The default model is `qwen2.5:1.5b` (about 1 GB), and you can swap in a different one.
 - 🏫 **One computer, a whole class.** Tick **Let tablets and phones connect** and the class's tablets and phones use one laptop's tutor, on the school Wi-Fi or the laptop's hotspot. Or flash the **Raspberry Pi 5 hub image**: its own Wi-Fi, encrypted data, and it survives power cuts. Answers given while the Wi-Fi drops are kept and sent later.

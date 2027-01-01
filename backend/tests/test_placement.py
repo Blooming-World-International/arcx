@@ -267,7 +267,7 @@ def test_full_check_places_the_learner_and_sets_the_next_skill(db):
             answer = {"answer": _answer_for(db, problem["id"])}
             client.post(f"/api/lesson/problems/{problem['id']}/answer", json=answer)
     assert not unreached
-    assert client.get(next_url).json()["skill_id"] == "place-value-tens-ones"
+    assert client.get(next_url).json()["skill_id"] == "count-to-100"
 
 
 def test_placement_problems_do_not_count_as_practice(db):

@@ -18,10 +18,20 @@ skills:
       - Which day comes after Tuesday? (Monday, Wednesday or Friday)
       - Which day comes before Sunday? (Saturday, Monday or Thursday)
 
-  - id: tell-time-hour-half
-    name: Tell the time to the hour and half hour
+  - id: tell-time-hour
+    name: Read a clock on the hour
     grade: 2
     requires: [count-to-20]
+    numbers: { min: 0, max: 12 }
+    description: >
+      When the long hand points to 12, read the hour from the short hand.
+    examples:
+      - What hour does the clock show when the short hand points to 5?
+
+  - id: tell-time-hour-half
+    name: Tell the time to the hour and half hour
+    grade: 3
+    requires: [tell-time-hour]
     numbers: { min: 0, max: 30 }
     description: >
       Read a clock face: the short hand shows the hour and the long hand shows

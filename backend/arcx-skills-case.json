@@ -10,15 +10,15 @@
       "Mathematics"
     ],
     "language": "en",
-    "version": "0.23.0",
+    "version": "0.23.2",
     "adoptionStatus": "Draft",
-    "notes": "Community-built; not affiliated with or endorsed by KICD.",
+    "notes": "Based on selected KICD Mathematical Activities outcomes (2024). ARCx is independent and has no KICD endorsement.",
     "licenseURI": {
       "title": "CC BY 4.0",
       "identifier": "bbca8ef4-dab8-52c2-828e-c8ae7aa23121",
       "uri": "urn:uuid:bbca8ef4-dab8-52c2-828e-c8ae7aa23121"
     },
-    "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+    "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
   },
   "CFItems": [
     {
@@ -38,7 +38,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
@@ -56,7 +56,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
@@ -73,13 +73,13 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
-      "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
-      "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d",
-      "fullStatement": "Count and read numbers to 100: Count forwards and backwards to 100, read and write numbers to 100, and say the number that comes before or after.",
-      "humanCodingScheme": "count-to-100",
+      "identifier": "30b9536b-e761-5504-a3fb-702ab14f42d2",
+      "uri": "urn:uuid:30b9536b-e761-5504-a3fb-702ab14f42d2",
+      "fullStatement": "Count forward to 50 and back from 30: Find the next number up to 50 or the previous number starting at 30 or below.",
+      "humanCodingScheme": "count-to-50",
       "CFItemType": "Skill",
       "CFItemTypeURI": {
         "title": "Skill",
@@ -90,7 +90,24 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+      "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d",
+      "fullStatement": "Count and read numbers to 100: Count forwards to 100 and backwards from 50, and say the number that comes before or after.",
+      "humanCodingScheme": "count-to-100",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
@@ -107,7 +124,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
@@ -125,7 +142,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
@@ -142,7 +159,7 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
@@ -159,7 +176,7 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
@@ -176,7 +193,7 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
@@ -193,7 +210,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
@@ -210,7 +227,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
@@ -227,7 +244,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
@@ -245,7 +262,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
@@ -262,7 +279,7 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
@@ -276,10 +293,10 @@
         "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
       },
       "educationLevel": [
-        "01"
+        "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
@@ -296,7 +313,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
@@ -313,7 +330,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
@@ -330,7 +347,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
@@ -348,7 +365,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
@@ -365,7 +382,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
@@ -382,7 +399,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "d194b753-2d1a-54ca-9f39-2cce5d24495d",
@@ -399,7 +416,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
@@ -417,7 +434,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
@@ -434,7 +451,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "d8c25369-7237-5c27-aa8b-529575a91707",
@@ -451,7 +468,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
@@ -470,7 +487,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
@@ -489,7 +506,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
@@ -506,7 +523,7 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
@@ -523,7 +540,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
@@ -540,7 +557,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
@@ -559,7 +576,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
@@ -576,7 +593,24 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8",
+      "uri": "urn:uuid:b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8",
+      "fullStatement": "Read a clock on the hour: When the long hand points to 12, read the hour from the short hand.",
+      "humanCodingScheme": "tell-time-hour",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "02"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
@@ -590,10 +624,10 @@
         "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
       },
       "educationLevel": [
-        "02"
+        "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
@@ -610,7 +644,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e670f653-3b94-55e3-80ef-f3a581c1f809",
@@ -627,7 +661,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "a1662795-8b3d-50d2-9c8e-4d38beae51a8",
@@ -646,7 +680,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
@@ -665,7 +699,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
@@ -682,7 +716,24 @@
         "01"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+      "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+      "fullStatement": "Straight and curved lines: Tell straight lines from curved ones in a picture of several lines, and count one kind. A straight line doesn't bend; a curved line does.",
+      "humanCodingScheme": "lines",
+      "CFItemType": "Skill",
+      "CFItemTypeURI": {
+        "title": "Skill",
+        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
+        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
+      },
+      "educationLevel": [
+        "01"
+      ],
+      "language": "en",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
@@ -699,24 +750,7 @@
         "02"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
-      "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7",
-      "fullStatement": "Straight and curved lines: Tell straight lines from curved ones in a picture of several lines, and count one kind. A straight line doesn't bend; a curved line does.",
-      "humanCodingScheme": "lines",
-      "CFItemType": "Skill",
-      "CFItemTypeURI": {
-        "title": "Skill",
-        "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
-        "uri": "urn:uuid:c8775d8a-3931-5820-929c-7049d5899520"
-      },
-      "educationLevel": [
-        "02"
-      ],
-      "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
@@ -733,7 +767,7 @@
         "03"
       ],
       "language": "en",
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     }
   ],
   "CFAssociations": [
@@ -751,7 +785,7 @@
         "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
         "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -768,7 +802,7 @@
         "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
         "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -785,15 +819,32 @@
         "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
         "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
+    },
+    {
+      "identifier": "78634bf1-73d8-54b2-ad25-bf7542bd9e04",
+      "uri": "urn:uuid:78634bf1-73d8-54b2-ad25-bf7542bd9e04",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count forward to 50 and back from 30: Find the next number up to 50 or the previous number starting at 30 or below.",
+        "identifier": "30b9536b-e761-5504-a3fb-702ab14f42d2",
+        "uri": "urn:uuid:30b9536b-e761-5504-a3fb-702ab14f42d2"
+      },
+      "destinationNodeURI": {
+        "title": "Whole numbers",
+        "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
+        "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 2
     },
     {
       "identifier": "a2f7240c-8a26-5024-9bdc-985b9c305478",
       "uri": "urn:uuid:a2f7240c-8a26-5024-9bdc-985b9c305478",
       "associationType": "isChildOf",
       "originNodeURI": {
-        "title": "Count and read numbers to 100: Count forwards and backwards to 100, read and write numbers to 100, and say the number that comes before or after.",
+        "title": "Count and read numbers to 100: Count forwards to 100 and backwards from 50, and say the number that comes before or after.",
         "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
         "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
       },
@@ -802,8 +853,8 @@
         "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
         "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 2
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 3
     },
     {
       "identifier": "e0308eeb-c61d-5775-98ea-f01c198597ab",
@@ -819,8 +870,8 @@
         "identifier": "31da6d64-ded1-5114-a340-d59019621c86",
         "uri": "urn:uuid:31da6d64-ded1-5114-a340-d59019621c86"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 3
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 4
     },
     {
       "identifier": "0b32c9e5-bac4-59c6-9cb1-ed73bec8950d",
@@ -836,7 +887,7 @@
         "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
         "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -853,7 +904,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -870,7 +921,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -887,7 +938,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -904,7 +955,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 4
     },
     {
@@ -921,7 +972,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 5
     },
     {
@@ -938,7 +989,7 @@
         "identifier": "e4afa596-3d10-552b-8d22-d9484395c12c",
         "uri": "urn:uuid:e4afa596-3d10-552b-8d22-d9484395c12c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 6
     },
     {
@@ -955,7 +1006,7 @@
         "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
         "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -972,7 +1023,7 @@
         "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
         "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -989,7 +1040,7 @@
         "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
         "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1006,7 +1057,7 @@
         "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
         "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -1023,7 +1074,7 @@
         "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
         "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 4
     },
     {
@@ -1040,7 +1091,7 @@
         "identifier": "7d5cad04-3e10-5036-b031-792554944d7a",
         "uri": "urn:uuid:7d5cad04-3e10-5036-b031-792554944d7a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 5
     },
     {
@@ -1057,7 +1108,7 @@
         "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
         "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 4
     },
     {
@@ -1074,7 +1125,7 @@
         "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
         "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -1091,7 +1142,7 @@
         "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
         "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1108,7 +1159,7 @@
         "identifier": "b3202033-47ea-5694-b13d-1027fac9bf3c",
         "uri": "urn:uuid:b3202033-47ea-5694-b13d-1027fac9bf3c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -1125,7 +1176,7 @@
         "identifier": "55720c0a-aed1-5744-a6e5-2720433310e2",
         "uri": "urn:uuid:55720c0a-aed1-5744-a6e5-2720433310e2"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 5
     },
     {
@@ -1142,7 +1193,7 @@
         "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
         "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -1159,7 +1210,7 @@
         "identifier": "fde1f224-f5cf-589a-8273-5ce273d93c1e",
         "uri": "urn:uuid:fde1f224-f5cf-589a-8273-5ce273d93c1e"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1176,7 +1227,7 @@
         "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
         "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1193,7 +1244,7 @@
         "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
         "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -1210,7 +1261,7 @@
         "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
         "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -1227,7 +1278,7 @@
         "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
         "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1244,7 +1295,7 @@
         "identifier": "15549438-7941-596a-bb79-f3ca8de82013",
         "uri": "urn:uuid:15549438-7941-596a-bb79-f3ca8de82013"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -1261,7 +1312,7 @@
         "identifier": "b4a8008d-d9ba-54b7-a793-8f39f0205044",
         "uri": "urn:uuid:b4a8008d-d9ba-54b7-a793-8f39f0205044"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 2
     },
     {
@@ -1278,8 +1329,25 @@
         "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
         "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
+    },
+    {
+      "identifier": "ff557637-00a4-584f-8e29-41db1a6b3f51",
+      "uri": "urn:uuid:ff557637-00a4-584f-8e29-41db1a6b3f51",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Read a clock on the hour: When the long hand points to 12, read the hour from the short hand.",
+        "identifier": "b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8",
+        "uri": "urn:uuid:b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8"
+      },
+      "destinationNodeURI": {
+        "title": "Time",
+        "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
+        "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 2
     },
     {
       "identifier": "c2e70b9a-a25f-547a-a3d1-bd523d104a37",
@@ -1295,8 +1363,8 @@
         "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
         "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 2
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 3
     },
     {
       "identifier": "d8cf104b-f268-5ba1-b850-2bb0f37ff4e5",
@@ -1312,8 +1380,8 @@
         "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
         "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 3
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 4
     },
     {
       "identifier": "81762a50-f3a8-558f-9955-3c23e781e814",
@@ -1329,8 +1397,8 @@
         "identifier": "3bce64f8-07d8-5289-8dc4-6441f41d8de7",
         "uri": "urn:uuid:3bce64f8-07d8-5289-8dc4-6441f41d8de7"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 4
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 5
     },
     {
       "identifier": "b9e6b03b-035a-5725-bbe7-2ab71218b889",
@@ -1346,7 +1414,7 @@
         "identifier": "60afdf03-b8ab-5d6b-9e87-394107502c9d",
         "uri": "urn:uuid:60afdf03-b8ab-5d6b-9e87-394107502c9d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -1363,7 +1431,7 @@
         "identifier": "a1662795-8b3d-50d2-9c8e-4d38beae51a8",
         "uri": "urn:uuid:a1662795-8b3d-50d2-9c8e-4d38beae51a8"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
     },
     {
@@ -1380,25 +1448,8 @@
         "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
         "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 1
-    },
-    {
-      "identifier": "2ab4b515-c7f7-5a7a-94f5-34223a611910",
-      "uri": "urn:uuid:2ab4b515-c7f7-5a7a-94f5-34223a611910",
-      "associationType": "isChildOf",
-      "originNodeURI": {
-        "title": "Count sides and corners: Count the straight sides or the corners of a flat shape, going round once without counting the first one twice. A circle has none. Shapes include the pentagon and hexagon, so counting matters more than knowing the name.",
-        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
-        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
-      },
-      "destinationNodeURI": {
-        "title": "Shapes",
-        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
-        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
-      "sequenceNumber": 2
     },
     {
       "identifier": "ad961cfb-ee2b-586f-bda0-bc36d795aeea",
@@ -1414,7 +1465,24 @@
         "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
         "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
+      "sequenceNumber": 2
+    },
+    {
+      "identifier": "2ab4b515-c7f7-5a7a-94f5-34223a611910",
+      "uri": "urn:uuid:2ab4b515-c7f7-5a7a-94f5-34223a611910",
+      "associationType": "isChildOf",
+      "originNodeURI": {
+        "title": "Count sides and corners: Count the straight sides or the corners of a flat shape, going round once without counting the first one twice. A circle has none. Shapes include the pentagon and hexagon, so counting matters more than knowing the name.",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "destinationNodeURI": {
+        "title": "Shapes",
+        "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
+        "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 3
     },
     {
@@ -1431,7 +1499,7 @@
         "identifier": "e233d6dd-568e-5507-af97-65b18901d8f5",
         "uri": "urn:uuid:e233d6dd-568e-5507-af97-65b18901d8f5"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00",
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00",
       "sequenceNumber": 4
     },
     {
@@ -1448,7 +1516,7 @@
         "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
         "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "2870a15b-fbd8-54b4-9193-ca93aa9aeb2a",
@@ -1464,7 +1532,7 @@
         "identifier": "e64946b0-50e0-52b6-a7be-4e9ef6edb82d",
         "uri": "urn:uuid:e64946b0-50e0-52b6-a7be-4e9ef6edb82d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "b1999afd-f5e5-5e2a-85b9-e33e5875bf12",
@@ -1480,7 +1548,7 @@
         "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
         "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e82ee96f-9eb2-5e18-905f-016f2d13a4ed",
@@ -1496,7 +1564,7 @@
         "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
         "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "5a34fc84-88bd-5006-a6f3-f3fa7484fcc7",
@@ -1512,295 +1580,7 @@
         "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
         "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
-      "uri": "urn:uuid:febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-10",
-        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
-        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
-      },
-      "destinationNodeURI": {
-        "title": "subtract-within-10",
-        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
-        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "816a9262-ed24-5b39-b271-c897ca69b56e",
-      "uri": "urn:uuid:816a9262-ed24-5b39-b271-c897ca69b56e",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "subtract-within-10",
-        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
-        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
-      },
-      "destinationNodeURI": {
-        "title": "subtract-within-20",
-        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
-        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "47705184-5421-5021-8618-7d05690cfa3c",
-      "uri": "urn:uuid:47705184-5421-5021-8618-7d05690cfa3c",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-20",
-        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
-        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
-      },
-      "destinationNodeURI": {
-        "title": "subtract-within-20",
-        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
-        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "dbd80e5d-9160-554d-a56a-745a2a4984bd",
-      "uri": "urn:uuid:dbd80e5d-9160-554d-a56a-745a2a4984bd",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "count-to-20",
-        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
-        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
-      },
-      "destinationNodeURI": {
-        "title": "days-of-week",
-        "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
-        "uri": "urn:uuid:f3af943e-e13e-59f7-87fe-ca70bf34425c"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "9d2b3ed0-5bec-551f-8922-b05b81a3841c",
-      "uri": "urn:uuid:9d2b3ed0-5bec-551f-8922-b05b81a3841c",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "count-to-20",
-        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
-        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
-      },
-      "destinationNodeURI": {
-        "title": "count-to-100",
-        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
-        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "252810ee-5513-5bbc-8c2a-085fd5260f98",
-      "uri": "urn:uuid:252810ee-5513-5bbc-8c2a-085fd5260f98",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "count-to-100",
-        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
-        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
-      },
-      "destinationNodeURI": {
-        "title": "place-value-tens-ones",
-        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
-        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "9526a4ab-059c-55ef-9277-bcfd2682abd7",
-      "uri": "urn:uuid:9526a4ab-059c-55ef-9277-bcfd2682abd7",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "place-value-tens-ones",
-        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
-        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
-      },
-      "destinationNodeURI": {
-        "title": "add-tens",
-        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
-        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "8efb3e36-00e0-5c40-a4b6-cc4560094a64",
-      "uri": "urn:uuid:8efb3e36-00e0-5c40-a4b6-cc4560094a64",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-10",
-        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
-        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
-      },
-      "destinationNodeURI": {
-        "title": "add-tens",
-        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
-        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "6be2b596-b413-5030-aab5-60917c30e83f",
-      "uri": "urn:uuid:6be2b596-b413-5030-aab5-60917c30e83f",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-20",
-        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
-        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
-      },
-      "destinationNodeURI": {
-        "title": "add-within-100-no-regrouping",
-        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
-        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "01ce58ec-8807-5400-80a4-815d86cb179d",
-      "uri": "urn:uuid:01ce58ec-8807-5400-80a4-815d86cb179d",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-tens",
-        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
-        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
-      },
-      "destinationNodeURI": {
-        "title": "add-within-100-no-regrouping",
-        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
-        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "22f728fc-b598-5243-9373-b20f32073380",
-      "uri": "urn:uuid:22f728fc-b598-5243-9373-b20f32073380",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-100-no-regrouping",
-        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
-        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
-      },
-      "destinationNodeURI": {
-        "title": "add-within-100-with-regrouping",
-        "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
-        "uri": "urn:uuid:ff8459d4-e8a4-51b6-8f52-df285a7332f1"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "b3e3fa4e-396e-5407-b493-673ef9b04d20",
-      "uri": "urn:uuid:b3e3fa4e-396e-5407-b493-673ef9b04d20",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-within-20",
-        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
-        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
-      },
-      "destinationNodeURI": {
-        "title": "halves",
-        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
-        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "401b1364-1b48-5064-a712-1fc6a5c19b76",
-      "uri": "urn:uuid:401b1364-1b48-5064-a712-1fc6a5c19b76",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "name-shapes",
-        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
-        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
-      },
-      "destinationNodeURI": {
-        "title": "equal-parts",
-        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
-        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "b14d3256-aa2a-56d3-90de-a230826d0b77",
-      "uri": "urn:uuid:b14d3256-aa2a-56d3-90de-a230826d0b77",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "halves",
-        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
-        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
-      },
-      "destinationNodeURI": {
-        "title": "equal-parts",
-        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
-        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "986cf834-8800-5c62-818c-fdc101ee1715",
-      "uri": "urn:uuid:986cf834-8800-5c62-818c-fdc101ee1715",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "count-coins",
-        "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
-        "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
-      },
-      "destinationNodeURI": {
-        "title": "count-money-to-100",
-        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
-        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "9c6d889c-b661-5a2e-9da5-526cfc2308ce",
-      "uri": "urn:uuid:9c6d889c-b661-5a2e-9da5-526cfc2308ce",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "add-tens",
-        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
-        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
-      },
-      "destinationNodeURI": {
-        "title": "count-money-to-100",
-        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
-        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "9e32be37-d267-50ba-bfad-6f8fee5d7c12",
-      "uri": "urn:uuid:9e32be37-d267-50ba-bfad-6f8fee5d7c12",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "count-to-100",
-        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
-        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
-      },
-      "destinationNodeURI": {
-        "title": "number-patterns",
-        "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
-        "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
-    },
-    {
-      "identifier": "a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
-      "uri": "urn:uuid:a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
-      "associationType": "precedes",
-      "originNodeURI": {
-        "title": "name-shapes",
-        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
-        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
-      },
-      "destinationNodeURI": {
-        "title": "count-sides-corners",
-        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
-        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
-      },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "e30eac19-b16b-55de-9704-d8132bd980a0",
@@ -1816,7 +1596,327 @@
         "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
         "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
+      "uri": "urn:uuid:febc97ca-32e6-5c6f-b2f6-caacb4182ab4",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-10",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "dbd80e5d-9160-554d-a56a-745a2a4984bd",
+      "uri": "urn:uuid:dbd80e5d-9160-554d-a56a-745a2a4984bd",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "days-of-week",
+        "identifier": "f3af943e-e13e-59f7-87fe-ca70bf34425c",
+        "uri": "urn:uuid:f3af943e-e13e-59f7-87fe-ca70bf34425c"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "3e51d23d-0867-57b5-8540-5912efc00565",
+      "uri": "urn:uuid:3e51d23d-0867-57b5-8540-5912efc00565",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-20",
+        "identifier": "bda81920-9d0a-53c3-a518-4d3387d628ce",
+        "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
+      },
+      "destinationNodeURI": {
+        "title": "count-to-50",
+        "identifier": "30b9536b-e761-5504-a3fb-702ab14f42d2",
+        "uri": "urn:uuid:30b9536b-e761-5504-a3fb-702ab14f42d2"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "9441c037-b648-5c7e-a62e-ecc85b8a215e",
+      "uri": "urn:uuid:9441c037-b648-5c7e-a62e-ecc85b8a215e",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-50",
+        "identifier": "30b9536b-e761-5504-a3fb-702ab14f42d2",
+        "uri": "urn:uuid:30b9536b-e761-5504-a3fb-702ab14f42d2"
+      },
+      "destinationNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "252810ee-5513-5bbc-8c2a-085fd5260f98",
+      "uri": "urn:uuid:252810ee-5513-5bbc-8c2a-085fd5260f98",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "destinationNodeURI": {
+        "title": "place-value-tens-ones",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "9526a4ab-059c-55ef-9277-bcfd2682abd7",
+      "uri": "urn:uuid:9526a4ab-059c-55ef-9277-bcfd2682abd7",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "place-value-tens-ones",
+        "identifier": "7cf88fae-8b59-5831-979c-0e3af0f2972d",
+        "uri": "urn:uuid:7cf88fae-8b59-5831-979c-0e3af0f2972d"
+      },
+      "destinationNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "8efb3e36-00e0-5c40-a4b6-cc4560094a64",
+      "uri": "urn:uuid:8efb3e36-00e0-5c40-a4b6-cc4560094a64",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-10",
+        "identifier": "a985e361-7243-592f-946a-b03515dbfd11",
+        "uri": "urn:uuid:a985e361-7243-592f-946a-b03515dbfd11"
+      },
+      "destinationNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "6be2b596-b413-5030-aab5-60917c30e83f",
+      "uri": "urn:uuid:6be2b596-b413-5030-aab5-60917c30e83f",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "01ce58ec-8807-5400-80a4-815d86cb179d",
+      "uri": "urn:uuid:01ce58ec-8807-5400-80a4-815d86cb179d",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "22f728fc-b598-5243-9373-b20f32073380",
+      "uri": "urn:uuid:22f728fc-b598-5243-9373-b20f32073380",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-100-no-regrouping",
+        "identifier": "2a293d25-c813-50c1-9d6b-740033aeed72",
+        "uri": "urn:uuid:2a293d25-c813-50c1-9d6b-740033aeed72"
+      },
+      "destinationNodeURI": {
+        "title": "add-within-100-with-regrouping",
+        "identifier": "ff8459d4-e8a4-51b6-8f52-df285a7332f1",
+        "uri": "urn:uuid:ff8459d4-e8a4-51b6-8f52-df285a7332f1"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "b3e3fa4e-396e-5407-b493-673ef9b04d20",
+      "uri": "urn:uuid:b3e3fa4e-396e-5407-b493-673ef9b04d20",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "halves",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "401b1364-1b48-5064-a712-1fc6a5c19b76",
+      "uri": "urn:uuid:401b1364-1b48-5064-a712-1fc6a5c19b76",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "equal-parts",
+        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "b14d3256-aa2a-56d3-90de-a230826d0b77",
+      "uri": "urn:uuid:b14d3256-aa2a-56d3-90de-a230826d0b77",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "halves",
+        "identifier": "9689b05c-72f8-5d95-bd97-2dcc16019563",
+        "uri": "urn:uuid:9689b05c-72f8-5d95-bd97-2dcc16019563"
+      },
+      "destinationNodeURI": {
+        "title": "equal-parts",
+        "identifier": "58c42d22-a932-5e85-a7c4-7bd6fdd75152",
+        "uri": "urn:uuid:58c42d22-a932-5e85-a7c4-7bd6fdd75152"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "986cf834-8800-5c62-818c-fdc101ee1715",
+      "uri": "urn:uuid:986cf834-8800-5c62-818c-fdc101ee1715",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-coins",
+        "identifier": "13e8ae70-a756-5a81-805d-ab6cc346201f",
+        "uri": "urn:uuid:13e8ae70-a756-5a81-805d-ab6cc346201f"
+      },
+      "destinationNodeURI": {
+        "title": "count-money-to-100",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "9c6d889c-b661-5a2e-9da5-526cfc2308ce",
+      "uri": "urn:uuid:9c6d889c-b661-5a2e-9da5-526cfc2308ce",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-tens",
+        "identifier": "d775e26d-476d-564e-a128-0f82da5c2e18",
+        "uri": "urn:uuid:d775e26d-476d-564e-a128-0f82da5c2e18"
+      },
+      "destinationNodeURI": {
+        "title": "count-money-to-100",
+        "identifier": "69cb8c3c-69a9-5123-930a-959a8cee59f0",
+        "uri": "urn:uuid:69cb8c3c-69a9-5123-930a-959a8cee59f0"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "9e32be37-d267-50ba-bfad-6f8fee5d7c12",
+      "uri": "urn:uuid:9e32be37-d267-50ba-bfad-6f8fee5d7c12",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "count-to-100",
+        "identifier": "c86fc320-c773-5cda-867f-4ffb51ea839d",
+        "uri": "urn:uuid:c86fc320-c773-5cda-867f-4ffb51ea839d"
+      },
+      "destinationNodeURI": {
+        "title": "number-patterns",
+        "identifier": "f5968b8f-ceab-58db-bf45-c83f3cbb8785",
+        "uri": "urn:uuid:f5968b8f-ceab-58db-bf45-c83f3cbb8785"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
+      "uri": "urn:uuid:a0a24acf-348b-5dab-bbe8-3fa2d31a1ed4",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "name-shapes",
+        "identifier": "08553040-2d18-5398-9959-47d7cd976f3d",
+        "uri": "urn:uuid:08553040-2d18-5398-9959-47d7cd976f3d"
+      },
+      "destinationNodeURI": {
+        "title": "count-sides-corners",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "c885ee2d-84f7-505d-b33f-19cff9b909e7",
+      "uri": "urn:uuid:c885ee2d-84f7-505d-b33f-19cff9b909e7",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "lines",
+        "identifier": "a8e7cc1d-16fc-5e91-86fd-9849397053f7",
+        "uri": "urn:uuid:a8e7cc1d-16fc-5e91-86fd-9849397053f7"
+      },
+      "destinationNodeURI": {
+        "title": "count-sides-corners",
+        "identifier": "0f5c43ce-53a4-57d3-90a2-d612a33ae04b",
+        "uri": "urn:uuid:0f5c43ce-53a4-57d3-90a2-d612a33ae04b"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "816a9262-ed24-5b39-b271-c897ca69b56e",
+      "uri": "urn:uuid:816a9262-ed24-5b39-b271-c897ca69b56e",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "subtract-within-10",
+        "identifier": "7a533cc9-222f-5087-a392-9c613364c418",
+        "uri": "urn:uuid:7a533cc9-222f-5087-a392-9c613364c418"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-20",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "47705184-5421-5021-8618-7d05690cfa3c",
+      "uri": "urn:uuid:47705184-5421-5021-8618-7d05690cfa3c",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "add-within-20",
+        "identifier": "e8c59589-73f6-5651-ada2-d007c3ac80af",
+        "uri": "urn:uuid:e8c59589-73f6-5651-ada2-d007c3ac80af"
+      },
+      "destinationNodeURI": {
+        "title": "subtract-within-20",
+        "identifier": "467a38a1-4281-5149-8c96-3bbe2a8a6750",
+        "uri": "urn:uuid:467a38a1-4281-5149-8c96-3bbe2a8a6750"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "2b305c2e-c327-5b18-9501-33bec78b2839",
@@ -1832,7 +1932,7 @@
         "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
         "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "c974fa8b-89ac-5cc4-a9c8-3e336cb6bd29",
@@ -1848,7 +1948,7 @@
         "identifier": "c58e9efa-ebdd-5969-a8c4-5dc145ecd339",
         "uri": "urn:uuid:c58e9efa-ebdd-5969-a8c4-5dc145ecd339"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "4317770c-80f2-540c-88a3-ad182e3b4000",
@@ -1864,7 +1964,7 @@
         "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
         "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "0ca95aab-5a7d-5762-a57e-603c217bd02f",
@@ -1880,7 +1980,7 @@
         "identifier": "50d37d60-9c8b-5f6c-99d4-6a32cd1df04a",
         "uri": "urn:uuid:50d37d60-9c8b-5f6c-99d4-6a32cd1df04a"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "10f07e49-472c-57a2-8b99-1599ae9c210f",
@@ -1896,11 +1996,11 @@
         "identifier": "dfa2ef68-76ae-5b1f-b3c6-8a9653b41178",
         "uri": "urn:uuid:dfa2ef68-76ae-5b1f-b3c6-8a9653b41178"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
-      "identifier": "784cb0c9-27d6-5ce0-a594-d70629dda1f8",
-      "uri": "urn:uuid:784cb0c9-27d6-5ce0-a594-d70629dda1f8",
+      "identifier": "4c1b7dcf-6ac6-50f8-9d0d-2e353af7b2a9",
+      "uri": "urn:uuid:4c1b7dcf-6ac6-50f8-9d0d-2e353af7b2a9",
       "associationType": "precedes",
       "originNodeURI": {
         "title": "count-to-20",
@@ -1908,11 +2008,11 @@
         "uri": "urn:uuid:bda81920-9d0a-53c3-a518-4d3387d628ce"
       },
       "destinationNodeURI": {
-        "title": "tell-time-hour-half",
-        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
-        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+        "title": "tell-time-hour",
+        "identifier": "b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8",
+        "uri": "urn:uuid:b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "fa116a33-72f1-58d1-a999-7ad797d1bd65",
@@ -1928,7 +2028,7 @@
         "identifier": "d194b753-2d1a-54ca-9f39-2cce5d24495d",
         "uri": "urn:uuid:d194b753-2d1a-54ca-9f39-2cce5d24495d"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "28c1753d-05f0-5cd1-bb96-fc99ee8dc514",
@@ -1944,7 +2044,7 @@
         "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
         "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "5b4e2964-b7f7-50ae-8e8b-789343134ade",
@@ -1960,7 +2060,7 @@
         "identifier": "a6682211-5fa3-5913-8df1-e90689440d30",
         "uri": "urn:uuid:a6682211-5fa3-5913-8df1-e90689440d30"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "b57a1cfb-9c5c-5178-bccf-4ac0a3050766",
@@ -1976,7 +2076,7 @@
         "identifier": "d8c25369-7237-5c27-aa8b-529575a91707",
         "uri": "urn:uuid:d8c25369-7237-5c27-aa8b-529575a91707"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "27cc7928-88b6-5989-8943-270752b8a24d",
@@ -1992,7 +2092,23 @@
         "identifier": "c2fa2335-4038-5247-9c3b-6b98a4f4d13c",
         "uri": "urn:uuid:c2fa2335-4038-5247-9c3b-6b98a4f4d13c"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
+    },
+    {
+      "identifier": "39e95a7a-7e8a-50be-917f-bb912e3af4da",
+      "uri": "urn:uuid:39e95a7a-7e8a-50be-917f-bb912e3af4da",
+      "associationType": "precedes",
+      "originNodeURI": {
+        "title": "tell-time-hour",
+        "identifier": "b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8",
+        "uri": "urn:uuid:b89f90fa-d74a-5164-9ea0-8b2f6d1dcde8"
+      },
+      "destinationNodeURI": {
+        "title": "tell-time-hour-half",
+        "identifier": "ebe4847c-d640-535f-8358-37d29e5b630e",
+        "uri": "urn:uuid:ebe4847c-d640-535f-8358-37d29e5b630e"
+      },
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "1e68d46f-7288-5a3b-9d7a-65ed6ff3c13e",
@@ -2008,7 +2124,7 @@
         "identifier": "ceff0cc5-7074-5748-8ca6-8ddff4a9bab8",
         "uri": "urn:uuid:ceff0cc5-7074-5748-8ca6-8ddff4a9bab8"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     },
     {
       "identifier": "01cc4677-b5a1-523a-a036-dd45d949bc4e",
@@ -2024,7 +2140,7 @@
         "identifier": "e670f653-3b94-55e3-80ef-f3a581c1f809",
         "uri": "urn:uuid:e670f653-3b94-55e3-80ef-f3a581c1f809"
       },
-      "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+      "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
     }
   ],
   "CFDefinitions": {
@@ -2035,7 +2151,7 @@
         "title": "Strand",
         "description": "Strand",
         "hierarchyCode": "1",
-        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+        "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
       },
       {
         "identifier": "2aa1807d-12b2-5fd9-a6f2-5495ff937571",
@@ -2043,7 +2159,7 @@
         "title": "Sub-strand",
         "description": "Sub-strand",
         "hierarchyCode": "2",
-        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+        "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
       },
       {
         "identifier": "c8775d8a-3931-5820-929c-7049d5899520",
@@ -2051,7 +2167,7 @@
         "title": "Skill",
         "description": "Skill",
         "hierarchyCode": "3",
-        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+        "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
       }
     ],
     "CFLicenses": [
@@ -2060,7 +2176,7 @@
         "uri": "urn:uuid:bbca8ef4-dab8-52c2-828e-c8ae7aa23121",
         "title": "CC BY 4.0",
         "licenseText": "https://creativecommons.org/licenses/by/4.0/",
-        "lastChangeDateTime": "2026-12-15T11:35:03+00:00"
+        "lastChangeDateTime": "2027-01-01T13:35:46+00:00"
       }
     ]
   }

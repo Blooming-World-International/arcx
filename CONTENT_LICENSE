@@ -28,6 +28,7 @@ frontend/public/audio/, whose files are served to devices exactly as they are.
   backend/locales/         words a child reads that the backend writes (JSON)
   frontend/src/locales/    the app's words (JSON)
   frontend/public/audio/   read-aloud recordings and their manifest
+  frontend/src/lib/mathematics.json  original classroom activities and mappings
   backend/eval/cases.yaml  the AI evaluation set
   docs/                    the documentation, including the manuals
   specs/                   the specifications and their JSON Schemas

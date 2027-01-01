@@ -294,3 +294,18 @@ describe('GrownUpsHome tablets and phones switch', () => {
     expect(w.text()).not.toContain('Tablets and phones')
   })
 })
+
+it('offers the offline mathematics guide to teachers, including before enrolment', async () => {
+  const w = await home({ learners: [], roles: ['teacher'] })
+  const guide = w.get('.maths-guide')
+  const [grade, strand] = guide.findAll('select')
+  await grade.setValue('2')
+  expect(guide.text()).toContain('1.5 · Multiplication')
+  expect(guide.text()).toContain('No dedicated practice skill yet')
+  await strand.setValue('2')
+  expect(guide.text()).toContain('Read a clock on the hour')
+  await grade.setValue('3')
+  await strand.setValue('3')
+  expect(guide.text()).toContain('3.1 · Position')
+  expect((await home({ roles: ['hub'] })).find('.maths-guide').exists()).toBe(false)
+})
