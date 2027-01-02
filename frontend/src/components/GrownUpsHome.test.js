@@ -306,6 +306,6 @@ it('offers the offline mathematics guide to teachers, including before enrolment
   expect(guide.text()).toContain('Read a clock on the hour')
   await grade.setValue('3')
   await strand.setValue('3')
-  expect(guide.text()).toContain('3.1 · Position')
+  expect(guide.text()).toContain('3.1 · Position and direction')
   expect((await home({ roles: ['hub'] })).find('.maths-guide').exists()).toBe(false)
 })

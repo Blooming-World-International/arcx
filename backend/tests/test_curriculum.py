@@ -23,6 +23,18 @@ def test_all_mathematics_topics_and_practice_links():
     ]
     assert [(row["grade"], row["code"]) for row in rows] == expected
     guide = (ROOT / "docs/CURRICULUM.md").read_text()
+    # Internal learning progressions can group skills differently from KICD.
+    # Pin every exception to a specific grade and topic so a move is reviewed.
+    exceptions = {
+        "match-bundles": (2, "1.1", "Number concept", "number-games"),
+        "ordinal-positions": (3, "1.1", "Number activities", "number-games"),
+        "follow-directions": (3, "3.1", "Position and direction", "position"),
+        "lines": (1, "3.1", "Lines", "shapes"),
+        "trace-line-paths": (2, "3.1", "Lines", "shapes"),
+        "number-patterns": (2, "1.2", "Whole numbers", "patterns"),
+        "number-patterns-up-and-down": (3, "1.2", "Whole numbers", "patterns"),
+        "halves": (2, "1.6", "Division", "fractions"),
+    }
     mapped = []
     for row in rows:
         assert row["title"] and row["focus"] and row["activity"]
@@ -33,7 +45,16 @@ def test_all_mathematics_topics_and_practice_links():
         for sid, label in row["skills"].items():
             skill = SKILLS.get(sid)
             assert (skill.grade, skill.name) == (row["grade"], label)
+            strand = {"1": "numbers", "2": "measurement", "3": "geometry"}[row["code"][0]]
+            assert skill.strand == strand
+            if sid in exceptions:
+                assert (skill.grade, row["code"], row["title"], skill.substrand) == exceptions.pop(
+                    sid
+                )
+            else:
+                assert skill.substrand == row["title"].lower().replace(" ", "-")
             mapped.append(sid)
+    assert not exceptions
     assert sorted(mapped) == sorted(skill.id for skill in SKILLS)
 
 
@@ -76,5 +97,28 @@ def test_assessment_range_and_exchange_limits():
 def test_committed_case_matches_practice_graph():
     saved = json.loads((ROOT / "backend/arcx-skills-case.json").read_text())
     generated = package(SKILLS, saved["CFDocument"]["lastChangeDateTime"])
-    for key in ("CFItems", "CFAssociations"):
-        assert saved[key] == generated[key]
+    assert saved == generated
+
+
+def test_case_preserves_skill_grades_and_all_prerequisite_edges():
+    saved = json.loads((ROOT / "backend/arcx-skills-case.json").read_text())
+    items = saved["CFItems"]
+    associations = saved["CFAssociations"]
+    assert len({i["identifier"] for i in items}) == len(items)
+    assert len({a["identifier"] for a in associations}) == len(associations)
+    skills = {i["humanCodingScheme"]: i for i in items if i["CFItemType"] == "Skill"}
+    assert set(skills) == {s.id for s in SKILLS}
+    for skill in SKILLS:
+        assert skills[skill.id]["educationLevel"] == [f"{skill.grade:02d}"]
+    expected = {
+        (skills[req]["identifier"], skills[s.id]["identifier"])
+        for s in SKILLS
+        for req in s.requires
+    }
+    actual = [
+        (a["originNodeURI"]["identifier"], a["destinationNodeURI"]["identifier"])
+        for a in associations
+        if a["associationType"] == "precedes"
+    ]
+    assert len(actual) == len(expected)
+    assert set(actual) == expected

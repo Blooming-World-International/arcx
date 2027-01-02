@@ -16,11 +16,11 @@ The PIN keeps working in that browser tab for 8 hours, or until the hub restarts
 
 Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **Strand**. Each topic gives its KICD sub-strand number, a classroom activity and related practice where available. The guide works offline. It starts at the class grade when available. Changing the filters leaves learner progress and placement unchanged.
 
-For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
+For instance, select **Grade 3 → Geometry → 3.1 Position and direction**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
 ## Follow directions in Grade 3
 
-Go to **Teaching → Mathematics curriculum → Grade 3 → Geometry → 3.1 Position**. Look for **Follow straight, left and right moves**. Learners use a grid with five rows of five squares. The top row runs from 1 to 5, the bottom row from 21 to 25.
+Go to **Teaching → Mathematics curriculum → Grade 3 → Geometry → 3.1 Position and direction**. Look for **Follow straight, left and right moves**. Learners use a grid with five rows of five squares. The top row runs from 1 to 5, the bottom row from 21 to 25.
 
 1. Find the starting square. The arrow initially points up. Each button moves one square. **Turn left and move** and **Turn right and move** turn the arrow before moving it. **Go straight** keeps the current heading.
 2. Try starting on **18**. Go straight to **13**, turn left and move to **12**, then turn right and move to **7**. The last right turn takes the arrow up because it was facing left.
@@ -52,7 +52,7 @@ If a learner copies the last lid, say the repeating group aloud and pause at the
 
 ## Play number games in Grade 3
 
-Open **Teaching → Mathematics curriculum** and choose **Grade 3 → Numbers → 1.1 Number games**. Look for **Find positions from first to twentieth**.
+Open **Teaching → Mathematics curriculum** and choose **Grade 3 → Numbers → 1.1 Number activities**. Look for **Find positions from first to twentieth**.
 
 1. Give learners up to twenty cards of different sizes. Ask them to order the cards from smallest to largest. Arrange five per row, starting at the top left.
 2. Mark a card with a star. Ask learners to count from left to right, continuing the count on the next row. Stop at the star and include that card.
@@ -63,7 +63,7 @@ The app supplies ordered cards and scores the numeric position. Observe sorting,
 
 ## Play number games in Grade 2
 
-Open **Teaching → Mathematics curriculum** and select **Grade 2 → Numbers → 1.1 Number games**. The guide lists **Match bundles and sticks to numerals**. Learners encounter it after counting to 100 and before identifying the tens and ones digits.
+Open **Teaching → Mathematics curriculum** and select **Grade 2 → Numbers → 1.1 Number concept**. The guide lists **Match bundles and sticks to numerals**. Learners encounter it after counting to 100 and before identifying the tens and ones digits.
 
 1. Tie ten sticks together. Ask the learner to untie and count them, then make the bundle again.
 2. Lay out six bundles and three loose sticks. Count aloud in tens to 60, then count on to 63. On screen, tap each bundle or stick to mark it. Tap again to clear a mark.

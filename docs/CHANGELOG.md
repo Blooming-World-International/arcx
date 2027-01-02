@@ -4,7 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
-- [Grade 3 Position](manuals/teachers.md#follow-directions-in-grade-3) adds interactive routes using straight, left and right moves. Placement allows one additional question when sampling Position, up to 16 in total. The curriculum guide now links 54 practice skills across all 39 grade-specific sub-strands. Some outcomes still require classroom observation.
+- The teacher guide uses the detailed KICD headings for Grade 2 Number concept, Grade 3 Number activities and Grade 3 Position and direction. The [CASE import check](specs/skill-map/v1.md#imported-into-opensalt) now covers all 54 skills.
+- [Grade 3 Position and direction](manuals/teachers.md#follow-directions-in-grade-3) adds interactive routes using straight, left and right moves. Placement allows one additional question when sampling Position, up to 16 in total. The curriculum guide now links 54 practice skills across all 39 grade-specific sub-strands. Some outcomes still require classroom observation.
 
 - Grade 2 learners can [trace and redraw paths](manuals/teachers.md#draw-lines-in-grade-2), hide the guide and compare their drawing with the original. The app checks the number of straight or curved sections. Teachers assess the drawing.
 
