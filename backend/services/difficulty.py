@@ -30,7 +30,7 @@ Form = Literal["picture", "symbols", "words"]
 
 # Kinds whose problem shows a picture to read (ProblemVisual.vue draws them).
 PICTURE_KINDS = frozenset(
-    {"lid-pattern", "ordinal", "match-bundles", "compare-measures", "measure-units",
+    {"route", "lid-pattern", "ordinal", "match-bundles", "compare-measures", "measure-units",
      "count", "count-money", "name-shape", "count-sides", "name-parts",
      "line-path", "count-lines", "read-clock"}
 )  # fmt: skip
@@ -82,7 +82,9 @@ def _regrouping(p: Problem) -> bool:
 
 def difficulty(p: Problem, skill: Skill) -> Difficulty:
     size: Size | None = None
-    if p.kind not in NOT_AMOUNTS:
+    if p.kind == "route":
+        size = "small" if len(p.operands) == 3 else "large"
+    elif p.kind not in NOT_AMOUNTS:
         lo, hi = skill.numbers.min, skill.numbers.max
         share = (max(_numbers(p)) - lo) / max(1, hi - lo)
         size = "small" if share <= 1 / 3 else "medium" if share <= 2 / 3 else "large"

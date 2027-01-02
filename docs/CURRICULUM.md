@@ -17,7 +17,7 @@ ARCx is independently developed. KICD publishes the source curriculum. ARCx has 
 
 ## Coverage by grade
 
-Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 53 practice skills link to 38 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
+Every row below has an offline classroom activity. A named practice skill supports part of the topic. The 54 practice skills link to all 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
 
 ### Grade 1
 
@@ -70,7 +70,7 @@ Every row below has an offline classroom activity. A named practice skill suppor
 | 2.3 Capacity | Estimate to five litres and calculate with litres. | Add and subtract litres |
 | 2.4 Time | Read analogue and digital time using past and to. Calculate hours and minutes without conversion. | Tell the time to the hour and half hour, Tell the time to the quarter hour, How many hours from one time to another |
 | 2.5 Money | Combine and exchange Kenyan denominations to KSh 1,000 and give change. | Buying and giving change |
-| 3.1 Position | Follow directions using left, right and straight movement. | — |
+| 3.1 Position | Follow directions using left, right and straight movement. | Follow straight, left and right moves |
 | 3.2 Shapes | Identify, draw and construct a figure made of two different shapes. | Describe shapes by sides and corners |
 
 ## Equal groups in Grades 2 and 3
@@ -91,7 +91,7 @@ Practice and placement include these skills. The version 2 term bank still asses
 - **Numbers.** [Grade 1 pre-number practice](manuals/teachers.md#teach-pre-number-activities-in-grade-1) checks the next size in a repeating sequence. Observe sorting and matching with real objects. Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). In [Grade 2 number games](manuals/teachers.md#play-number-games-in-grade-2) learners enter the numeral for a pictured group of 1 to 100 sticks. Use real sticks to check the reverse task. [Grade 3 number games](manuals/teachers.md#play-number-games-in-grade-3) check positions from first to twentieth in a preordered set. Teachers assess sorting and writing ordinal forms. Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
 - **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 practice includes three-digit addition up to 1,000 and subtraction of two or three digits, with at most one exchange.
 - **Measurement.** [Grade 1 practice](manuals/teachers.md#teach-measurement-in-grade-1) compares two different counts of identical blocks or cups. Check equal measures and practical technique in class. [Grade 2 practice](manuals/teachers.md#teach-measurement-in-grade-2) covers one to five equal one-metre strips, one-kilogram weights or full one-litre bottles. This range is a practice choice. Grade 3 stories practise addition and subtraction in one unit at a time. Assess estimation and use of measuring tools through [practical observation](manuals/teachers.md#teach-measurement-in-grade-3). Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
-- **Geometry and fractions.** [Grade 2 line practice](manuals/teachers.md#draw-lines-in-grade-2) supports tracing and redrawing a connected path. The automatic check covers counting straight or curved sections. Teachers assess drawing and modelling. Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
+- **Geometry and fractions.** [Grade 3 Position](manuals/teachers.md#follow-directions-in-grade-3) checks the final square after two or three moves relative to an arrow. Observe physical movement and spoken directions in class. [Grade 2 line practice](manuals/teachers.md#draw-lines-in-grade-2) supports tracing and redrawing a connected path. The automatic check covers counting straight or curved sections. Teachers assess drawing and modelling. Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
 
 ## Term checks and upgrades
 

@@ -208,6 +208,36 @@ def _lid_patterns(skill: Skill, rng: random.Random) -> Problem:
     )
 
 
+def route_squares(start: int, *moves: int) -> list[int]:
+    """Visit squares on a 5 by 5 board. Return an empty route if a move leaves it."""
+    row, col = divmod(start - 1, 5)
+    heading = 0  # up, right, down, left
+    path = [start]
+    for move in moves:
+        heading = (heading + (0, -1, 1)[move]) % 4
+        dy, dx = ((-1, 0), (0, 1), (1, 0), (0, -1))[heading]
+        row, col = row + dy, col + dx
+        if not (0 <= row < 5 and 0 <= col < 5):
+            return []
+        path.append(row * 5 + col + 1)
+    return path
+
+
+@generator("follow-directions")
+def _directions(skill: Skill, rng: random.Random) -> Problem:
+    moves = [0, rng.choice((1, 2))]
+    if rng.choice((True, False)):
+        moves.append(rng.choice((0, 1, 2)))
+    while True:
+        start = rng.randint(6, 25)
+        path = route_squares(start, *moves)
+        if path:
+            break
+    instructions = names("route-moves")
+    question = msg("problem.route", start=start, moves=" ".join(instructions[m] for m in moves))
+    return Problem(skill.id, "route", question, (start, *moves), path[-1])
+
+
 @generator("ordinal-positions")
 def _ordinal_positions(skill: Skill, rng: random.Random) -> Problem:
     position = rng.randint(skill.numbers.min, skill.numbers.max)

@@ -377,11 +377,12 @@ def test_an_older_database_gets_the_new_column_and_keeps_its_checks(tmp_path):
 
 
 @pytest.mark.parametrize("grade", [1, 2, 3])
-def test_extra_placement_slots_are_reserved_for_measurement(grade):
+def test_extra_placement_slots_are_reserved_for_measurement_and_position(grade):
     _, answers = _run(UP_TO[grade])
     topics = [SKILL_MAP.get(a.skill_id).substrand for a in answers]
     measured = {topic for topic in topics if topic in {"length", "mass", "capacity"}}
-    assert len(answers) <= 12 + len(measured)
+    assert ("position" in topics) == (grade == 3)
+    assert len(answers) <= 12 + len(measured) + int("position" in topics)
     assert measured == {"length", "mass", "capacity"}
     if grade == 1:
         assert {f"compare-{topic}" for topic in measured} <= {a.skill_id for a in answers}

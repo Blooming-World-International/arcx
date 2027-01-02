@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- [Grade 3 Position](manuals/teachers.md#follow-directions-in-grade-3) adds interactive routes using straight, left and right moves. Placement allows one additional question when sampling Position, up to 16 in total. The curriculum guide now links 54 practice skills across all 39 grade-specific sub-strands. Some outcomes still require classroom observation.
+
 - Grade 2 learners can [trace and redraw paths](manuals/teachers.md#draw-lines-in-grade-2), hide the guide and compare their drawing with the original. The app checks the number of straight or curved sections. Teachers assess the drawing.
 
 - [Grade 1 pre-number activities](manuals/teachers.md#teach-pre-number-activities-in-grade-1) now include repeating patterns of lids. Learners choose the next size using picture buttons. The CASE map connects this skill to Grade 2 number patterns.

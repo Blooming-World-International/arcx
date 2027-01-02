@@ -26,6 +26,7 @@ from services.problems import (
     generate_problem,
     is_story,
     pattern_terms,
+    route_squares,
     sum_text,
 )
 from services.skill_map import Skill
@@ -39,6 +40,7 @@ class Visual:
 
     - lids:         sizes (0 small, 1 medium, 2 large), period for grouping the hint.
     - line-path:    curved bitmask, total sections and mark (1 curved, 0 straight).
+    - route:        start square and optional first step, facing up on a 5 by 5 grid.
     - ordinal:      total cards, one-based position of the star, five cards per row.
     - bundles:      tens tied in groups of ten sticks, and ones left loose.
     - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
@@ -155,6 +157,8 @@ def _exchange(p: Problem) -> int:
 
 
 def _strategy(p: Problem) -> str | None:
+    if p.kind == "route":
+        return "two-moves" if len(p.operands) == 3 else "three-moves"
     if p.kind == "line-path":
         return "curved" if p.operands[2] else "straight"
     if p.kind == "lid-pattern":
@@ -238,6 +242,8 @@ def _nudge(p: Problem) -> str:
             return msg("hint.nudge.count-ones", n=p.operands[0])
         case "lid-pattern":
             return msg("hint.nudge.lid-pattern")
+        case "route":
+            return msg("hint.nudge.route")
         case "ordinal":
             return msg("hint.nudge.ordinal")
         case "match-bundles":
@@ -345,6 +351,9 @@ def _visual(p: Problem) -> Visual | None:
             return Visual("base-ten", {"tens": n // 10, "ones": n % 10})
         case "lid-pattern":
             return Visual("lids", {"sizes": list(p.operands), "period": len(p.operands) // 2})
+        case "route":
+            start = p.operands[0]
+            return Visual("route", {"start": start, "first": route_squares(start, 0)[-1]})
         case "ordinal":
             total, position = p.operands
             return Visual("ordinal", {"total": total, "position": position})
@@ -444,6 +453,8 @@ def _picture_text(p: Problem) -> str:
             return msg("hint.picture.count-ones")
         case "lid-pattern":
             return msg("hint.picture.lid-pattern")
+        case "route":
+            return msg("hint.picture.route")
         case "ordinal":
             return msg("hint.picture.ordinal")
         case "match-bundles":
@@ -748,6 +759,13 @@ def _steps(p: Problem) -> tuple[str, ...]:
             return (
                 msg("hint.steps.lid-group", count=len(p.operands) // 2),
                 msg("hint.steps.lid-next", size=answer_text(p)),
+            )
+        case "route":
+            moves = names("route-moves")
+            path = route_squares(*p.operands)
+            return tuple(
+                msg("hint.steps.route", move=moves[move], square=square)
+                for move, square in zip(p.operands[1:], path[1:], strict=True)
             )
         case "ordinal":
             rows, offset = divmod(p.answer - 1, 5)

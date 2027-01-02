@@ -26,6 +26,7 @@ def test_all_mathematics_topics_and_practice_links():
     mapped = []
     for row in rows:
         assert row["title"] and row["focus"] and row["activity"]
+        assert row["skills"], (row["grade"], row["code"])
         grade_section = guide.split(f"### Grade {row['grade']}\n")[1].split("\n##")[0]
         names = ", ".join(row["skills"].values()) or "—"
         assert f"| {row['code']} {row['title']} | {row['focus']} | {names} |" in grade_section

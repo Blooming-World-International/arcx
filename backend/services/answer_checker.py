@@ -27,6 +27,7 @@ from services.problems import (
     generate_problem,
     has_generator,
     pattern_terms,
+    route_squares,
 )
 from services.skill_map import Skill
 
@@ -326,6 +327,15 @@ COLUMN_RULES: list[Rule] = [
     ),
 ]
 
+
+def _mirrored_route(p: Problem, given: int) -> bool:
+    if not 1 <= given <= 25:
+        return False
+    start, *moves = p.operands
+    path = route_squares(start, *((0, 2, 1)[move] for move in moves))
+    return bool(path) and given == path[-1]
+
+
 LINE_RULES: list[Rule] = [
     (COUNTED_ALL_LINES, lambda p, g: g == p.operands[1]),
     (STRAIGHT_OR_CURVED, lambda p, g: g == p.operands[1] - p.answer),
@@ -506,6 +516,14 @@ RULES: dict[str, list[Rule]] = {
             lambda p, g: g in range(3) and g not in p.operands,
         ),
         (Misconception("lid-wrong-place", "picture"), lambda p, g: g in p.operands),
+    ],
+    "route": [
+        (Misconception("route-start", "nudge"), lambda p, g: g == p.operands[0]),
+        (
+            Misconception("route-early", "picture"),
+            lambda p, g: 1 <= g <= 25 and g in route_squares(*p.operands)[1:-1],
+        ),
+        (Misconception("route-mirror", "picture"), _mirrored_route),
     ],
     "ordinal": [
         (Misconception("ordinal-total", "nudge"), lambda p, g: g == p.operands[0]),
