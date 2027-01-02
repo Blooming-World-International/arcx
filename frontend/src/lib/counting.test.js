@@ -136,3 +136,10 @@ it('shows only the lid sizes supplied for the question', () => {
   const sizes = [2, 2, 0, 2, 2, 0]
   expect(visualFor({ kind: 'lid-pattern', operands: sizes })).toEqual({ type: 'lids', params: { sizes } })
 })
+
+it('leaves the requested kind unmarked in a line path question', () => {
+  for (const ask of [0, 1]) {
+    expect(visualFor({ kind: 'line-path', operands: [4, 3, ask] }))
+      .toEqual({ type: 'line-path', params: { curved: 4, total: 3 } })
+  }
+})

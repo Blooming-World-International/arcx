@@ -246,7 +246,9 @@
     "title": "Lines",
     "focus": "Model and draw straight and curved lines.",
     "activity": "Make a path from two straight segments and a curve. Ask a partner to draw it from the description.",
-    "skills": {}
+    "skills": {
+      "trace-line-paths": "Trace and redraw straight and curved lines"
+    }
   },
   {
     "grade": 2,

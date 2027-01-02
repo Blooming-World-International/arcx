@@ -32,12 +32,12 @@ Form = Literal["picture", "symbols", "words"]
 PICTURE_KINDS = frozenset(
     {"lid-pattern", "ordinal", "match-bundles", "compare-measures", "measure-units",
      "count", "count-money", "name-shape", "count-sides", "name-parts",
-     "count-lines", "read-clock"}
+     "line-path", "count-lines", "read-clock"}
 )  # fmt: skip
 # Kinds whose numbers name things, not amounts: a shape, a day, a clock hand, a place.
 NOT_AMOUNTS = frozenset(
     {"lid-pattern", "name-shape", "count-sides", "shape-riddle", "name-parts", "count-lines",
-     "day-after", "day-before", "read-clock", "duration-hours"}
+     "line-path", "day-after", "day-before", "read-clock", "duration-hours"}
 )  # fmt: skip
 CANDIDATES = 20  # problems drawn to find one at the level aimed for (each takes microseconds)
 

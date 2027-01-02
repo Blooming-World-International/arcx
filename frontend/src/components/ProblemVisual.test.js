@@ -340,3 +340,37 @@ it('groups the lid hint without filling the next place', () => {
   expect(hint.findAll('svg')).toHaveLength(5)
   expect(hint.text()).toBe('?')
 })
+
+describe('connected line paths', () => {
+  it('keeps the path identical and marks only the requested kind in hints', () => {
+    const params = { total: 3, curved: 4 }
+    const w = show('line-path', params)
+    expect(w.findAll('circle')).toHaveLength(4)
+    expect(w.findAll('path').map(p => p.attributes('d').includes('Q'))).toEqual([false, false, true])
+    expect(w.findAll('.marked')).toHaveLength(0)
+    for (const mark of [0, 1]) {
+      const hint = show('line-path', { ...params, mark })
+      expect(hint.findAll('path').map(p => p.attributes('d'))).toEqual(w.findAll('path').map(p => p.attributes('d')))
+      expect(hint.findAll('.marked')).toHaveLength(mark ? 1 : 2)
+    }
+  })
+
+  it('allows tracing, hiding the guide and clearing without changing the path', async () => {
+    const w = show('line-path', { total: 3, curved: 4 })
+    const svg = w.get('svg')
+    svg.element.getBoundingClientRect = () => ({ left: 10, top: 10, width: 180, height: 74 })
+    svg.element.setPointerCapture = () => {}
+    const [toggle, clear] = w.findAll('button')
+    expect(clear.attributes('disabled')).toBeDefined()
+    await svg.trigger('pointerdown', { pointerId: 1, button: 0, clientX: 16, clientY: 35 })
+    await svg.trigger('pointermove', { pointerId: 1, clientX: 72, clientY: 59 })
+    await svg.trigger('pointerup', { pointerId: 1 })
+    await toggle.trigger('click')
+    expect(w.get('g').classes()).toContain('hidden')
+    expect(w.get('polyline').attributes('points').trim()).toBe('12,50 124,98')
+    await clear.trigger('click')
+    expect(w.find('polyline').exists()).toBe(false)
+    await toggle.trigger('click')
+    expect(w.findAll('path')).toHaveLength(3)
+  })
+})

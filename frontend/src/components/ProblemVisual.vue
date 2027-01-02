@@ -1,4 +1,5 @@
 <script setup>
+import LinePath from './LinePath.vue'
 import PatternLid from './PatternLid.vue'
 // Draws a visual from the backend: { type, params }.
 // Types and params are described in backend/services/hints.py (Visual).
@@ -237,6 +238,8 @@ const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('vi
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'line-path':
+      return t('visual.pathLabel')
     case 'lids': {
       const lids = [t('visual.lidSmall'), t('visual.lidMedium'), t('visual.lidLarge')]
       return t('visual.lidSequence', { sequence: v.sizes.map(size => lids[size]).join(', ') })
@@ -308,10 +311,11 @@ const label = computed(() => {
 <template>
   <figure
     class="visual"
-    :role="interactive || visual.type === 'ordinal' ? 'group' : 'img'"
+    :role="interactive || ['ordinal', 'line-path'].includes(visual.type) ? 'group' : 'img'"
     :aria-label="interactive && visual.type !== 'bundles' ? t('visual.tapToCount', { label }) : label"
   >
-    <div v-if="visual.type === 'lids'" class="lid-sequence">
+    <LinePath v-if="visual.type === 'line-path'" :params="p" />
+    <div v-else-if="visual.type === 'lids'" class="lid-sequence">
       <span
         v-for="(size, i) in [...p.sizes, null]"
         :key="i"

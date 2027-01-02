@@ -31,6 +31,7 @@ VISUAL_TYPES = {
     "week",
     "shape",
     "cut-shape",
+    "line-path",
     "lines",
     "pattern",
 }
@@ -469,3 +470,13 @@ def test_ordinal_steps_continue_across_rows(position, name):
     assert name in result
     if position == 12:
         assert "10" in count and "2 more" in count
+
+
+@pytest.mark.parametrize("ask", [0, 1])
+def test_path_hint_marks_requested_sections_and_keeps_example_kind(ask):
+    skill = SKILL_MAP.get("trace-line-paths")
+    p = Problem(skill.id, "line-path", "?", (4, 3, ask), 1 if ask else 2)
+    _, picture, worked = hint_ladder(p, skill, random.Random(20))
+    assert picture.visual.type == "line-path"
+    assert picture.visual.params == {"curved": 4, "total": 3, "mark": ask}
+    assert worked.example.problem.operands[2] == ask

@@ -69,7 +69,7 @@ def _expected_answer(p: Problem) -> int:
             return paid - price
         case "name-shape" | "shape-riddle":
             return p.choices.index(SHAPES[p.operands[0]])
-        case "count-lines":
+        case "line-path" | "count-lines":
             curved, total, ask = p.operands
             assert 0 < curved < 1 << total, p
             bent = bin(curved).count("1")
@@ -514,3 +514,13 @@ def test_lid_patterns_show_two_repeats_and_ask_for_each_size():
         group = p.operands[:width]
         assert len(set(group)) >= 2
         assert p.operands + (p.answer,) == (group * 3)[: len(p.operands) + 1]
+
+
+def test_line_paths_mix_sections_and_cover_both_questions():
+    paths = _many("trace-line-paths")
+    assert {p.operands[1] for p in paths} == {3, 4, 5, 6}
+    assert {p.operands[2] for p in paths} == {0, 1}
+    for p in paths:
+        mask, total, ask = p.operands
+        assert p.kind == "line-path" and 0 < mask < (1 << total) - 1
+        assert p.answer == sum((mask >> i) & 1 == ask for i in range(total))

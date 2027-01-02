@@ -18,6 +18,17 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Draw lines in Grade 2
+
+Open **Teaching → Mathematics curriculum** and select **Grade 2 → Geometry → 3.1 Lines**. Look for **Trace and redraw straight and curved lines**. The activity builds on Grade 1 recognition of separate lines.
+
+1. Make a path with string or sticks. Include two straight sections and one curve. Mark where each section starts and ends.
+2. In practice, trace the displayed path from left to right with a finger, stylus or mouse. Each pair of neighbouring dots defines one section. A corner at a dot does not make a straight section curved.
+3. Select **Clear drawing**, then **Hide guide**. The dots remain. Ask the learner to draw the path again. Choose **Show guide** to compare the two paths. For paper practice, copy the path from a printed worksheet.
+4. Enter the number of sections the question asks for. The picture hint uses thicker lines for that kind. Ask the learner to explain how they recognised each one.
+
+Only the count is scored. The drawing stays in the current picture and is discarded when the learner moves on. Observe the drawing before advancing and record the learner’s ability to model and draw both kinds separately.
+
 ## Teach pre-number activities in Grade 1
 
 Open **Teaching → Mathematics curriculum** and choose **Grade 1 → Numbers → 1.1 Pre-number activities**. Look for **Extend repeating patterns by size**. This practice works offline and has no counting prerequisite.
