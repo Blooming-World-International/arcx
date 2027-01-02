@@ -2,7 +2,7 @@
 
 ARCx uses the **Kenya Institute of Curriculum Development (KICD) Mathematical Activities design for Grades 1, 2 and 3, revised 2024**. Open [KICD’s Lower Primary library](https://kicd.ac.ke/cbc-materials/lower-primary/) and select **Mathematical Activities**, or open the [combined design in the KICD reader](https://drive.google.com/file/d/1YlwoCFAVxhjUo_V1A-89GRcho0r0Gq1u/preview).
 
-Use the detailed **Specific Learning Outcomes** tables for each grade. The summary tables repeat some headings across grades. For example, the detailed Grade 3 geometry table assigns 3.1 to position, while Grade 1 uses 3.1 for lines. Always cite the grade with the code.
+Use the detailed **Specific Learning Outcomes** tables for each grade. The summary tables repeat some headings across grades. For example, the detailed Grade 3 geometry table assigns 3.1 to position and direction, while Grade 1 uses 3.1 for lines. Always cite the grade with the code.
 
 ARCx is independently developed. KICD publishes the source curriculum. ARCx has no KICD endorsement. The activities, skill names and sequencing choices here are the contributors’ own work. The original KICD document retains its own rights.
 
@@ -39,7 +39,7 @@ Every row below has an offline classroom activity. A named practice skill suppor
 
 | KICD code and topic | Teaching focus | Related practice |
 | --- | --- | --- |
-| 1.1 Number games | Match numerals up to 100 to groups of objects. | Match bundles and sticks to numerals |
+| 1.1 Number concept | Match numerals up to 100 to groups of objects. | Match bundles and sticks to numerals |
 | 1.2 Whole numbers | Count to 100, count back from 50, use tens and ones, write words to twenty and complete patterns. | Count and read numbers to 100, Tens and ones, Number patterns |
 | 1.3 Addition | Add to 100 with and without exchange and complete patterns. | Add tens, Add within 100 without regrouping, Add within 100 with regrouping |
 | 1.4 Subtraction | Subtract within 100 using tens, ones and exchanges. | Subtract within 20, Subtract tens, Subtract within 100 without regrouping, Subtract within 100 with regrouping |
@@ -58,7 +58,7 @@ Every row below has an offline classroom activity. A named practice skill suppor
 
 | KICD code and topic | Teaching focus | Related practice |
 | --- | --- | --- |
-| 1.1 Number games | Order by size and describe positions from first to twentieth. | Find positions from first to twentieth |
+| 1.1 Number activities | Order by size and describe positions from first to twentieth. | Find positions from first to twentieth |
 | 1.2 Whole numbers | Use hundreds, tens and ones to 1,000, count back in hundreds and write words to 100. | Number patterns up and down |
 | 1.3 Addition | Add within 1,000 with at most one exchange. | Add three-digit numbers without regrouping, Add to 1,000 with one exchange |
 | 1.4 Subtraction | Subtract from three-digit numbers with at most one exchange. | Subtract from three digits without regrouping, Subtract from three digits with one exchange |
@@ -70,7 +70,7 @@ Every row below has an offline classroom activity. A named practice skill suppor
 | 2.3 Capacity | Estimate to five litres and calculate with litres. | Add and subtract litres |
 | 2.4 Time | Read analogue and digital time using past and to. Calculate hours and minutes without conversion. | Tell the time to the hour and half hour, Tell the time to the quarter hour, How many hours from one time to another |
 | 2.5 Money | Combine and exchange Kenyan denominations to KSh 1,000 and give change. | Buying and giving change |
-| 3.1 Position | Follow directions using left, right and straight movement. | Follow straight, left and right moves |
+| 3.1 Position and direction | Follow directions using left, right and straight movement. | Follow straight, left and right moves |
 | 3.2 Shapes | Identify, draw and construct a figure made of two different shapes. | Describe shapes by sides and corners |
 
 ## Equal groups in Grades 2 and 3
@@ -91,7 +91,48 @@ Practice and placement include these skills. The version 2 term bank still asses
 - **Numbers.** [Grade 1 pre-number practice](manuals/teachers.md#teach-pre-number-activities-in-grade-1) checks the next size in a repeating sequence. Observe sorting and matching with real objects. Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). In [Grade 2 number games](manuals/teachers.md#play-number-games-in-grade-2) learners enter the numeral for a pictured group of 1 to 100 sticks. Use real sticks to check the reverse task. [Grade 3 number games](manuals/teachers.md#play-number-games-in-grade-3) check positions from first to twentieth in a preordered set. Teachers assess sorting and writing ordinal forms. Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
 - **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 practice includes three-digit addition up to 1,000 and subtraction of two or three digits, with at most one exchange.
 - **Measurement.** [Grade 1 practice](manuals/teachers.md#teach-measurement-in-grade-1) compares two different counts of identical blocks or cups. Check equal measures and practical technique in class. [Grade 2 practice](manuals/teachers.md#teach-measurement-in-grade-2) covers one to five equal one-metre strips, one-kilogram weights or full one-litre bottles. This range is a practice choice. Grade 3 stories practise addition and subtraction in one unit at a time. Assess estimation and use of measuring tools through [practical observation](manuals/teachers.md#teach-measurement-in-grade-3). Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
-- **Geometry and fractions.** [Grade 3 Position](manuals/teachers.md#follow-directions-in-grade-3) checks the final square after two or three moves relative to an arrow. Observe physical movement and spoken directions in class. [Grade 2 line practice](manuals/teachers.md#draw-lines-in-grade-2) supports tracing and redrawing a connected path. The automatic check covers counting straight or curved sections. Teachers assess drawing and modelling. Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
+- **Geometry and fractions.** [Grade 3 Position and direction](manuals/teachers.md#follow-directions-in-grade-3) checks the final square after two or three moves relative to an arrow. Observe physical movement and spoken directions in class. [Grade 2 line practice](manuals/teachers.md#draw-lines-in-grade-2) supports tracing and redrawing a connected path. The automatic check covers counting straight or curved sections. Teachers assess drawing and modelling. Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
+
+## Curriculum quality review
+
+On 2 January 2027 we checked the guide against the 2024 KICD reader linked above and compared the 54 practice skills with the [CASE export](specs/skill-map/v1.md#imported-into-opensalt). Page references below use the reader’s page counter, including the front matter. This is a review of topic mapping and selected outcomes. A practising teacher still needs to assess the activities against the full learning outcomes.
+
+### Locate the detailed tables
+
+We checked the headings for all 39 grade-specific topics. Use these starting pages in the [KICD reader](https://drive.google.com/file/d/1YlwoCFAVxhjUo_V1A-89GRcho0r0Gq1u/preview). Within each cell, pages follow the topic codes in order. For example, Grade 2 division is 1.6, so use the sixth page in the Numbers column, page 57.
+
+| Grade | Numbers (1.1 onwards) | Measurement (2.1–2.5) | Geometry (3.1–3.2) |
+| --- | --- | --- | --- |
+| 1 | 14, 16, 18, 20 | 24, 26, 28, 30, 32 | 36, 38 |
+| 2 | 47, 49, 51, 53, 55, 57, 59 | 64, 66, 68, 70, 72 | 76, 78 |
+| 3 | 86, 88, 90, 92, 94, 96, 98 | 103, 105, 107, 109, 111 | 115, 117 |
+
+### How the guide and CASE map relate
+
+The guide groups practice by KICD grade and topic. The CASE file groups skills by the learning sequence in ARCx. To join the two, match a key in the guide’s `skills` object to a CASE Skill’s `humanCodingScheme`. Use the grade and code together when referring to KICD. Eight links have different topic labels in the two systems.
+
+| Grade and KICD topic | Reader page | ARCx skill ID | CASE parent |
+| --- | --- | --- | --- |
+| 1 · 3.1 Lines | 36 | `lines` | Shapes |
+| 2 · 1.1 Number concept | 47 | `match-bundles` | Number games |
+| 2 · 1.2 Whole numbers | 49 | `number-patterns` | Patterns |
+| 2 · 1.6 Division | 57 | `halves` | Fractions |
+| 2 · 3.1 Lines | 76 | `trace-line-paths` | Shapes |
+| 3 · 1.1 Number activities | 86 | `ordinal-positions` | Number games |
+| 3 · 1.2 Whole numbers | 88 | `number-patterns-up-and-down` | Patterns |
+| 3 · 3.1 Position and direction | 115 | `follow-directions` | Position |
+
+For example, sharing objects equally between two learners supports Grade 2 division. ARCx also uses that skill to prepare learners for fractions. Do not infer the curriculum code from the CASE parent alone.
+
+### Priority checks for teachers
+
+| Grade and topic | What the score establishes | Additional evidence to collect |
+| --- | --- | --- |
+| 1 · 2.5 Money, p. 32 | A learner can total selected KSh 1, 5 and 10 coins. | Ask the learner to identify a KSh 50 note and pay exactly for two items. |
+| 2 · 3.1 Lines, p. 76 | A learner can count the requested sections of a path. | Watch the learner model and draw both straight and curved lines. |
+| 3 · 1.2 Whole numbers, p. 88 | A learner can complete selected number patterns. | Ask the learner to build a three-digit number and explain each digit’s place value. |
+| 3 · 2.5 Money, pp. 111–112 | The learner finds change for one purchase paid with up to KSh 100. | Check equivalent denominations to KSh 1,000 and a purchase involving several items. |
+| 3 · 3.2 Shapes, p. 117 | The learner can identify a single shape from clues. | Have the learner combine two shapes, identify the parts and draw the result. |
 
 ## Term checks and upgrades
 
