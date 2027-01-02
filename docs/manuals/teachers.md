@@ -18,6 +18,14 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position and direction**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Give change in Grade 3
+
+Under **Teaching → Mathematics curriculum**, select **Grade 3 → Measurement → 2.5 Money**. The related skill is **Buying and giving change**. Practice uses one item and one coin or note. For KSh 200, 500 and 1,000 notes, prices are multiples of ten.
+
+For a KSh 670 school bag paid for with KSh 1,000, ask learners to count up KSh 30 to 700, then KSh 300 to 1,000. Enter **330**. Check by adding the change to the price.
+
+In a classroom shop, ask learners to give KSh 330 in two different ways using play money. Then add a second item and have them find the total before giving change. Assess these two tasks separately from the app score.
+
 ## Follow directions in Grade 3
 
 Go to **Teaching → Mathematics curriculum → Grade 3 → Geometry → 3.1 Position and direction**. Look for **Follow straight, left and right moves**. Learners use a grid with five rows of five squares. The top row runs from 1 to 5, the bottom row from 21 to 25.

@@ -205,10 +205,15 @@ def test_count_money_to_100_needs_a_twenty_or_fifty_and_more_than_20():
 
 
 def test_give_change_pays_with_one_coin_or_note_for_a_real_price():
-    for p in _many("give-change"):
+    problems = _many("give-change")
+    assert {p.operands[1] for p in problems} == {20, 50, 100, 200, 500, 1000}
+    for p in problems:
         price, paid = p.operands
-        assert paid in {20, 50, 100}
-        assert paid / 2 < price < paid and price % 10
+        assert paid / 2 < price < paid
+        if paid > 100:
+            assert price % 10 == 0 and price % 100
+        else:
+            assert price % 10
         assert f"KSh {price}" in p.question and f"KSh {paid}" in p.question
 
 

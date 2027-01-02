@@ -82,7 +82,13 @@
       "bread": "A loaf of bread",
       "crayons": "A box of crayons",
       "skipping-rope": "A skipping rope",
-      "socks": "A pair of socks"
+      "socks": "A pair of socks",
+      "notebook": "A notebook",
+      "pencil-case": "A pencil case",
+      "water-bottle": "A water bottle",
+      "football": "A football",
+      "school-bag": "A school bag",
+      "sweater": "A sweater"
     }
   },
   "days": [
@@ -234,7 +240,7 @@
       "read-clock": "Look at the short hand. It shows the hour.",
       "duration-past-12": "Jump to 12 o'clock first, then on to the end. Add up the hours.",
       "duration": "Count the jumps from the start to the end. Each jump is one hour.",
-      "change": "Jump up to the next ten, then jump to the money paid. Add up the jumps.",
+      "change": "Follow the arrows from the price to the money paid. How much did you jump altogether?",
       "fallback": "Look at the picture and try again."
     },
     "example": "Here's one I solved. Now you try yours the same way.",

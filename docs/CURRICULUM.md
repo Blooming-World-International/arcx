@@ -131,7 +131,7 @@ For example, sharing objects equally between two learners supports Grade 2 divis
 | 1 · 2.5 Money, p. 32 | A learner can total selected KSh 1, 5 and 10 coins. | Ask the learner to identify a KSh 50 note and pay exactly for two items. |
 | 2 · 3.1 Lines, p. 76 | A learner can count the requested sections of a path. | Watch the learner model and draw both straight and curved lines. |
 | 3 · 1.2 Whole numbers, p. 88 | A learner can complete selected number patterns. | Ask the learner to build a three-digit number and explain each digit’s place value. |
-| 3 · 2.5 Money, pp. 111–112 | The learner finds change for one purchase paid with up to KSh 100. | Check equivalent denominations to KSh 1,000 and a purchase involving several items. |
+| 3 · 2.5 Money, pp. 111–112 | The learner finds change for one purchase paid with up to KSh 1,000. Prices for notes above KSh 100 use whole tens. | Check equivalent denominations to KSh 1,000 and a purchase involving several items. |
 | 3 · 3.2 Shapes, p. 117 | The learner can identify a single shape from clues. | Have the learner combine two shapes, identify the parts and draw the result. |
 
 ## Term checks and upgrades
