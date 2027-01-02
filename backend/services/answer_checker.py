@@ -326,6 +326,12 @@ COLUMN_RULES: list[Rule] = [
     ),
 ]
 
+LINE_RULES: list[Rule] = [
+    (COUNTED_ALL_LINES, lambda p, g: g == p.operands[1]),
+    (STRAIGHT_OR_CURVED, lambda p, g: g == p.operands[1] - p.answer),
+    (MISCOUNTED, lambda p, g: abs(g - p.answer) == 1),
+]
+
 RULES: dict[str, list[Rule]] = {
     "column-add": [
         (Misconception("column-missed-carry", "picture"), _missed_exchange),
@@ -446,11 +452,8 @@ RULES: dict[str, list[Rule]] = {
         (DAY_REPEATED, lambda p, g: _chose_day(p, g, 0)),
         (DAY_SKIPPED, lambda p, g: _chose_day(p, g, -2)),
     ],
-    "count-lines": [
-        (COUNTED_ALL_LINES, lambda p, g: g == p.operands[1]),
-        (STRAIGHT_OR_CURVED, lambda p, g: g == p.operands[1] - p.answer),
-        (MISCOUNTED, lambda p, g: abs(g - p.answer) == 1),
-    ],
+    "count-lines": LINE_RULES,
+    "line-path": LINE_RULES,
     "pattern": [
         (
             PATTERN_WRONG_WAY,

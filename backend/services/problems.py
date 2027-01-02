@@ -407,17 +407,22 @@ def _equal_parts(skill: Skill, rng: random.Random) -> Problem:
 # --- Lines --------------------------------------------------------------------
 
 
+@generator("trace-line-paths")
 @generator("lines")
 def _lines(skill: Skill, rng: random.Random) -> Problem:
-    # 4 to 6 lines in a grid, some straight and some curved. `curved` is a bitmask
+    # Grid lines or connected sections. `curved` is a bitmask
     # of which places hold a curved line, so the picture is the same every time.
-    total = rng.randint(4, 6)
+    path = skill.id == "trace-line-paths"
+    total = rng.randint(3 if path else 4, 6)
     places = rng.sample(range(total), rng.randint(1, total - 1))
     curved = sum(1 << i for i in places)
     ask = rng.randint(0, 1)  # 1: count the curved lines; 0: the straight ones
     answer = len(places) if ask else total - len(places)
     question = msg("problem.count-curved" if ask else "problem.count-straight")
-    return Problem(skill.id, "count-lines", question, (curved, total, ask), answer)
+    if path:
+        question = msg("problem.path-curved" if ask else "problem.path-straight")
+    kind = "line-path" if path else "count-lines"
+    return Problem(skill.id, kind, question, (curved, total, ask), answer)
 
 
 # --- Number patterns -----------------------------------------------------------

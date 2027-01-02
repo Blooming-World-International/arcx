@@ -64,3 +64,16 @@ skills:
     examples:
       - How many curved lines are there? (5 lines, 2 of them curved; 2)
       - How many straight lines are there? (4 lines, 1 of them curved; 3)
+
+  - id: trace-line-paths
+    name: Trace and redraw straight and curved lines
+    grade: 2
+    requires: [lines]
+    numbers: { min: 0, max: 63 }
+    description: >
+      Trace a path with three to six sections. Model or draw the path and count
+      straight or curved sections between adjacent dots. The teacher observes
+      the drawing and the app checks the count.
+    examples:
+      - Straight, straight, curved. How many straight sections? (2)
+      - Curved, straight, curved, curved. How many curved sections? (3)

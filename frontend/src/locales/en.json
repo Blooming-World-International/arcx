@@ -209,6 +209,12 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "pathLabel": "Trace the sections between dots from left to right.",
+    "pathCurve": "Curved",
+    "pathStraight": "Straight",
+    "hidePath": "Hide guide",
+    "showPath": "Show guide",
+    "clearPath": "Clear drawing",
     "lidSmall": "Small lid",
     "lidMedium": "Medium lid",
     "lidLarge": "Large lid",

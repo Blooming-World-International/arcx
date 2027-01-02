@@ -38,6 +38,7 @@ class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
     - lids:         sizes (0 small, 1 medium, 2 large), period for grouping the hint.
+    - line-path:    curved bitmask, total sections and mark (1 curved, 0 straight).
     - ordinal:      total cards, one-based position of the star, five cards per row.
     - bundles:      tens tied in groups of ten sticks, and ones left loose.
     - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
@@ -154,6 +155,8 @@ def _exchange(p: Problem) -> int:
 
 
 def _strategy(p: Problem) -> str | None:
+    if p.kind == "line-path":
+        return "curved" if p.operands[2] else "straight"
     if p.kind == "lid-pattern":
         return "pair" if len(p.operands) < 6 else "triple"
     if p.kind == "compare-measures":
@@ -243,7 +246,7 @@ def _nudge(p: Problem) -> str:
             return msg("hint.nudge.compose-number")
         case "name-shape":
             return msg("hint.nudge.name-shape")
-        case "count-lines":
+        case "line-path" | "count-lines":
             return msg("hint.nudge.count-curved" if p.operands[2] else "hint.nudge.count-straight")
         case "pattern":
             a, b = _known_pair(p)
@@ -356,9 +359,10 @@ def _visual(p: Problem) -> Visual | None:
         case "name-shape":
             shape, turn = p.operands
             return Visual("shape", {"shape": shape, "turn": turn, "corners": 1})
-        case "count-lines":
+        case "line-path" | "count-lines":
             curved, total, ask = p.operands
-            return Visual("lines", {"curved": curved, "total": total, "mark": ask})
+            visual = "line-path" if p.kind == "line-path" else "lines"
+            return Visual(visual, {"curved": curved, "total": total, "mark": ask})
         case "pattern":
             _, step, down, blank = p.operands
             terms = [n for i, n in enumerate(pattern_terms(p)) if i != blank]
@@ -454,6 +458,8 @@ def _picture_text(p: Problem) -> str:
             if p.operands[0] == 1:
                 return msg("hint.picture.triangle")
             return msg("hint.picture.four-sides")
+        case "line-path":
+            return msg("hint.picture.line-path")
         case "count-lines":
             return msg(
                 "hint.picture.count-curved" if p.operands[2] else "hint.picture.count-straight"
@@ -797,7 +803,7 @@ def _steps(p: Problem) -> tuple[str, ...]:
             return _duration_steps(p)
         case "name-shape":
             return names(f"hint.steps.name-shape.{p.operands[0]}")
-        case "count-lines":
+        case "line-path" | "count-lines":
             curved, total, ask = p.operands
             bent = bin(curved).count("1")
             there = "hint.steps.there-curved" if ask else "hint.steps.there-straight"
