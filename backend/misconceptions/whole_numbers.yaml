@@ -97,3 +97,13 @@ missed-loose-sticks:
   feedback: You counted the bundles. Count on from there for each loose stick.
   teacher_note: Gives only the bundled total (63 answered 60). Point to each loose stick after counting the tens.
   class_activity: Display six bundles of ten. Ask the class to count on as you add three loose sticks.
+
+ordinal-total:
+  feedback: Stop counting when you reach the star. Include that card.
+  teacher_note: Gives the total instead of the position (15 for the twelfth of 15 cards). Cover the cards after the star.
+  class_activity: Line up learners and ask for the position of someone in the middle. Add someone at the end and ask again.
+
+ordinal-row:
+  feedback: Count the cards in the earlier rows too. Keep going when you start a new row.
+  teacher_note: Restarts at each row (2 for the twelfth card). Count the two full rows before moving to the third.
+  class_activity: Arrange cards in rows of five. Count across row boundaries without starting over.

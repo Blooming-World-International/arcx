@@ -18,6 +18,17 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Play number games in Grade 3
+
+Open **Teaching → Mathematics curriculum** and choose **Grade 3 → Numbers → 1.1 Number games**. Look for **Find positions from first to twentieth**.
+
+1. Give learners up to twenty cards of different sizes. Ask them to order the cards from smallest to largest. Arrange five per row, starting at the top left.
+2. Mark a card with a star. Ask learners to count from left to right, continuing the count on the next row. Stop at the star and include that card.
+3. For a star on the second card of the third row, count two full rows of five and two more. Ask the learner to say **twelfth**, write **12th** on paper and enter **12** on the keypad.
+4. Move the star to the first and last positions. Add a card after the star and ask whether the marked card’s position changes.
+
+The app supplies ordered cards and scores the numeric position. Observe sorting, oral naming and written ordinal forms separately. The worked example uses a different answer.
+
 ## Play number games in Grade 2
 
 Open **Teaching → Mathematics curriculum** and select **Grade 2 → Numbers → 1.1 Number games**. The guide lists **Match bundles and sticks to numerals**. Learners encounter it after counting to 100 and before identifying the tens and ones digits.

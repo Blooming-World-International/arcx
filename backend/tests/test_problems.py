@@ -55,6 +55,8 @@ def _expected_answer(p: Problem) -> int:
             return p.operands[0] // 10
         case "count-ones":
             return p.operands[0] % 10
+        case "ordinal":
+            return p.operands[1]
         case "compose-number" | "match-bundles":
             tens, ones = p.operands
             return tens * 10 + ones
@@ -488,3 +490,13 @@ def test_matching_bundles_covers_the_full_range():
     for p in items:
         assert p.operands == divmod(p.answer, 10)
         assert not p.choices
+
+
+def test_ordinal_cards_cover_each_position_and_partial_rows():
+    items = _many("ordinal-positions")
+    assert {p.answer for p in items} == set(range(1, 21))
+    assert {p.operands[0] for p in items} == set(range(5, 21))
+    for p in items:
+        total, position = p.operands
+        assert 1 <= position <= total
+        assert p.kind == "ordinal" and not p.choices

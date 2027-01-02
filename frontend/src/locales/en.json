@@ -209,6 +209,9 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "ordinalCards": "Cards from smallest to largest. Start at the top left and count across each row.",
+    "plainCard": "Card",
+    "starCard": "Card with a star",
     "bundle": "Bundle of ten sticks",
     "stick": "Loose stick",
     "markSticks": "Tap each bundle or loose stick to mark it as counted.",

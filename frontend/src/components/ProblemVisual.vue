@@ -236,6 +236,8 @@ const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('vi
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'ordinal':
+      return t('visual.ordinalCards')
     case 'bundles':
       return t('visual.markSticks')
     case 'comparison':
@@ -301,10 +303,22 @@ const label = computed(() => {
 <template>
   <figure
     class="visual"
-    :role="interactive ? 'group' : 'img'"
+    :role="interactive || visual.type === 'ordinal' ? 'group' : 'img'"
     :aria-label="interactive && visual.type !== 'bundles' ? t('visual.tapToCount', { label }) : label"
   >
-    <div v-if="visual.type === 'bundles'" class="stick-collection">
+    <div v-if="visual.type === 'ordinal'" class="ordinal-cards">
+      <span
+        v-for="n in p.total"
+        :key="n"
+        class="ordinal-card"
+        role="img"
+        :aria-label="n === p.position ? t('visual.starCard') : t('visual.plainCard')"
+        :style="{ height: (1.6 + n * 0.14) + 'rem' }"
+      >
+        <span v-if="n === p.position" aria-hidden="true">★</span>
+      </span>
+    </div>
+    <div v-else-if="visual.type === 'bundles'" class="stick-collection">
       <button
         v-for="i in range(p.tens + p.ones)"
         :key="i"
@@ -601,6 +615,23 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.ordinal-cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: min(100%, 17rem);
+  align-items: end;
+  gap: 0.8rem 0.35rem;
+}
+.ordinal-card {
+  display: grid;
+  place-items: center;
+  background: var(--brand-soft);
+  color: var(--brand);
+  border: 2px solid currentColor;
+  border-radius: 0.3rem;
+  font-size: 1.35rem;
+  line-height: 1;
+}
 .stick-collection {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));

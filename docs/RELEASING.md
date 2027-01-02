@@ -22,7 +22,7 @@ The release also has a **`SHA256SUMS`** file with both installers' checksums. "U
 ## Making a release
 
 1. **Check `main` is green** and has everything you want in the release.
-2. **Update [What's new](CHANGELOG.md):** rename "Next release" to the version, and check "Before you update" lists everything someone updating must do (new PINs, settings, anything deleted or changed).
+2. **Update [What's new](CHANGELOG.md):** rename "Unreleased" to the version, and check "Before you update" lists everything someone updating must do (new PINs, settings, anything deleted or changed).
 3. **Pick the version.** We use [semantic versioning](https://semver.org): `0.x.y` while the project is young. Bump the minor number (`0.2.0`) for new features and the patch number (`0.1.1`) for fixes only.
 4. **Bump it** in `backend/pyproject.toml` (`version = "..."`) and `backend/version.py` (a test checks they match), and run `cd backend && uv lock` so `uv.lock` matches. Open a small PR (`chore: release 0.2.0`) and merge it. This PR also runs the Release workflow's build-and-install checks, without publishing.
 5. **Tag the merge commit** and push the tag:

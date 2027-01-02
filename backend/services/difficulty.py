@@ -30,7 +30,7 @@ Form = Literal["picture", "symbols", "words"]
 
 # Kinds whose problem shows a picture to read (ProblemVisual.vue draws them).
 PICTURE_KINDS = frozenset(
-    {"match-bundles", "compare-measures", "measure-units",
+    {"ordinal", "match-bundles", "compare-measures", "measure-units",
      "count", "count-money", "name-shape", "count-sides", "name-parts",
      "count-lines", "read-clock"}
 )  # fmt: skip
@@ -54,6 +54,8 @@ class Difficulty:
 
 
 def _numbers(p: Problem) -> list[int]:
+    if p.kind == "ordinal":
+        return [p.answer]
     if p.kind == "compare-measures":
         return list(p.operands[:2])
     if p.kind == "pattern":

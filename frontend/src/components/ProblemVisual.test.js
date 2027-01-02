@@ -319,3 +319,13 @@ it.each([[0, 1], [6, 3], [9, 9], [10, 0]])('marks %i bundles and %i loose sticks
   await card.trigger('click')
   expect(w.findAll('[aria-pressed="true"]')).toHaveLength(0)
 })
+
+it.each([[5, 1], [13, 12], [20, 20]])('marks one position among %i ordered cards', (total, position) => {
+  const w = show('ordinal', { total, position })
+  const cards = w.findAll('.ordinal-card')
+  expect(cards).toHaveLength(total)
+  expect(cards.filter(card => card.text() === '★')).toEqual([cards[position - 1]])
+  expect(cards[position - 1].attributes('aria-label')).toBe('Card with a star')
+  const heights = cards.map(card => parseFloat(card.element.style.height))
+  expect(heights.every((h, i) => !i || h > heights[i - 1])).toBe(true)
+})
