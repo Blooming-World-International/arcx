@@ -15,6 +15,7 @@ from services.skill_map import load_skill_map
 
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
+    "ordinal",
     "bundles",
     "comparison",
     "measure",
@@ -454,3 +455,16 @@ def test_bundle_hints_count_tens_before_loose_sticks(n):
     if n == 63:
         assert "10, 20, 30, 40, 50, 60" in steps[0]
         assert "61, 62, 63" in steps[1]
+
+
+@pytest.mark.parametrize("position,name", [(1, "first"), (12, "twelfth"), (20, "twentieth")])
+def test_ordinal_steps_continue_across_rows(position, name):
+    skill = SKILL_MAP.get("ordinal-positions")
+    problem = Problem(skill.id, "ordinal", "?", (20, position), position)
+    picture = hint_ladder(problem, skill, random.Random(7))[1].visual
+    assert picture.type == "ordinal"
+    assert picture.params == {"total": 20, "position": position}
+    count, result = worked_steps(problem)
+    assert name in result
+    if position == 12:
+        assert "10" in count and "2 more" in count

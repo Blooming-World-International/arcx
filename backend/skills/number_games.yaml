@@ -13,3 +13,15 @@ skills:
     examples:
       - Six bundles of ten and three loose sticks. What number is shown?
       - Ten bundles of ten and no loose sticks. What number is shown?
+
+  - id: ordinal-positions
+    name: Find positions from first to twentieth
+    grade: 3
+    requires: [count-to-20]
+    numbers: { min: 1, max: 20 }
+    description: >
+      Follow cards from smallest to largest, reading across each row from the left.
+      Enter the position of the starred card as a number.
+    examples:
+      - The star is on the second card in the first row. Enter 2.
+      - The star is on the last card of four rows of five. Enter 20.

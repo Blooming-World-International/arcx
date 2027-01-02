@@ -4,6 +4,17 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+### Before you update
+
+**Upgrade the [county service](manuals/county.md) before school hubs.** Deploy the accompanying schemas and back up both databases before migrating. Receivers accept legacy files and [version 2](specs/class-summary/v2.md). Updated hubs send version 2.
+
+- Local AI mode defaults to on and is required on shared hubs. Check the loopback address and local GGUF model before upgrading.
+- The term assessment bank moves to version 2. Compare results only within the same grade and bank version.
+
+### Mathematics
+
+- [Grade 3 number games](manuals/teachers.md#play-number-games-in-grade-3) now cover first to twentieth. Learners identify a starred card and practise counting across rows of five. Placement still uses at most 15 questions.
+
 - [Grade 2 number games](manuals/teachers.md#play-number-games-in-grade-2) let learners mark bundles of ten and loose sticks, then enter a numeral up to 100. Placement and the CASE map include this step before tens and ones.
 
 - Grade 1 learners can [compare length, mass and capacity](manuals/teachers.md#teach-measurement-in-grade-1) with equal blocks and cups. Each row counts taps separately. Placement and the CASE export connect these comparisons to Grade 2 measurement.
@@ -16,14 +27,13 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 - Grade 2 and 3 learners can practise [multiplication and exact division](CURRICULUM.md#equal-groups-in-grades-2-and-3) with interactive arrays, sharing, countable bags, offline word problems and read-aloud symbols. The teacher guide and placement check include four new skills. The term assessment bank is unchanged by this addition.
 
-- Teachers can browse [Grades 1–3 mathematics](CURRICULUM.md) offline by KICD sub-strand. Counting and clock practice now follow the revised 2024 progression. The term assessment bank moves to version 2. Compare results only within the same grade and bank version.
+- Teachers can browse [Grades 1–3 mathematics](CURRICULUM.md) offline by KICD sub-strand. Counting and clock practice now follow the revised 2024 progression.
 
-**Upgrade the [county service](manuals/county.md) before school hubs.** Deploy the accompanying schemas and back up both databases before migrating. Receivers accept legacy files and [version 2](specs/class-summary/v2.md). Updated hubs send version 2.
+### County and home practice
 
 - County imports validate whole batches. Revisions order corrections and withdrawals even when USB files arrive late.
 - [County dashboards](guides/county.md) distinguish low use from insufficient information for small classes.
 - Saved home practice is checked on reconnection. Temporary sync failures keep answers queued. The [pilot checklist](PILOT_PRIVACY.md) covers deletion checks and backup review.
-- Local AI mode defaults to on and is required on shared hubs. Check the loopback address and local GGUF model before upgrading.
 
 ## 0.23.2 (December 2026)
 

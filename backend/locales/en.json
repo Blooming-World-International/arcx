@@ -1,4 +1,9 @@
 {
+  "ordinals": [
+    "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
+    "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth",
+    "eighteenth", "nineteenth", "twentieth"
+  ],
   "place-names": ["Ones", "Tens", "Hundreds"],
   "problem": {
     "compare-capacity-1": "Each row shows how many equal cups fill a jug. How many cups fill the jug that holds less?",
@@ -29,6 +34,7 @@
     "number-before": "What number comes before {n}?",
     "count-tens": "How many tens are in {n}?",
     "count-ones": "How many ones are in {n}?",
+    "ordinal": "Start at the top left. Go across each row from left to right. What is the position of the card with a star? Enter a number.",
     "match-bundles": "How many sticks are there altogether? Each bundle holds ten sticks.",
     "compose-number": "{tens} tens and {ones} ones make what number?",
     "change-coin": "{item} costs KSh {price}. You pay with a KSh {paid} coin. How much change do you get?",
@@ -151,6 +157,7 @@
       "number-before": "Count back one from {n}.",
       "count-tens": "In {n}, the digit on the left tells you the tens.",
       "count-ones": "In {n}, the digit on the right tells you the ones.",
+      "ordinal": "The smallest card is first. Count each card up to and including the star.",
       "match-bundles": "Count by tens for each bundle. Then count on by ones.",
       "compose-number": "Count the tens in tens, then count on the ones.",
       "name-shape": "Count its straight sides, then count its corners. How many of each?",
@@ -198,6 +205,7 @@
       "number-line": "Look at the number line. Which number goes in the empty box?",
       "count-tens": "Count the long sticks. Each stick is one ten.",
       "count-ones": "Count the small cubes. Each cube is one.",
+      "ordinal": "Each full row has five cards. Keep counting when you start the next row.",
       "match-bundles": "Tap each bundle to mark it. Then tap the loose sticks one at a time.",
       "compose-number": "Count the long sticks in tens, then count on the small cubes.",
       "count-money": "Here is the money, biggest first. Count on from the first one.",
@@ -260,6 +268,8 @@
       "has-tens": "So {n} has {digit} tens.",
       "right-digit": "In {n}, the digit on the right is {digit}.",
       "has-ones": "So {n} has {digit} ones.",
+      "ordinal-count": "Cards in earlier rows: {before}. Count {across} more to reach the star.",
+      "ordinal-name": "The starred card is {name}. Enter {answer}.",
       "bundle-count": "Count the bundles in tens: {totals}.",
       "loose-count": "Count the loose sticks one by one: {totals}.",
       "stick-total": "The number is {answer}.",

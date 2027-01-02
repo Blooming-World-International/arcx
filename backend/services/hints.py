@@ -37,6 +37,7 @@ STEPS: tuple[HintStep, ...] = ("nudge", "picture", "worked-example")
 class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
+    - ordinal:      total cards, one-based position of the star, five cards per row.
     - bundles:      tens tied in groups of ten sticks, and ones left loose.
     - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
     - measure:      count and unit (1 metre, 2 kilogram, 3 litre).
@@ -229,6 +230,8 @@ def _nudge(p: Problem) -> str:
             return msg("hint.nudge.count-tens", n=p.operands[0])
         case "count-ones":
             return msg("hint.nudge.count-ones", n=p.operands[0])
+        case "ordinal":
+            return msg("hint.nudge.ordinal")
         case "match-bundles":
             return msg("hint.nudge.match-bundles")
         case "compose-number":
@@ -332,6 +335,9 @@ def _visual(p: Problem) -> Visual | None:
         case "count-tens" | "count-ones":
             n = p.operands[0]
             return Visual("base-ten", {"tens": n // 10, "ones": n % 10})
+        case "ordinal":
+            total, position = p.operands
+            return Visual("ordinal", {"total": total, "position": position})
         case "match-bundles":
             tens, ones = p.operands
             return Visual("bundles", {"tens": tens, "ones": ones})
@@ -425,6 +431,8 @@ def _picture_text(p: Problem) -> str:
             return msg("hint.picture.count-tens")
         case "count-ones":
             return msg("hint.picture.count-ones")
+        case "ordinal":
+            return msg("hint.picture.ordinal")
         case "match-bundles":
             return msg("hint.picture.match-bundles")
         case "compose-number":
@@ -720,6 +728,14 @@ def _steps(p: Problem) -> tuple[str, ...]:
             return (
                 msg("hint.steps.right-digit", n=n, digit=n % 10),
                 msg("hint.steps.has-ones", n=n, digit=n % 10),
+            )
+        case "ordinal":
+            rows, offset = divmod(p.answer - 1, 5)
+            return (
+                msg("hint.steps.ordinal-count", before=rows * 5, across=offset + 1),
+                msg(
+                    "hint.steps.ordinal-name", name=names("ordinals")[p.answer - 1], answer=p.answer
+                ),
             )
         case "match-bundles":
             tens, ones = p.operands

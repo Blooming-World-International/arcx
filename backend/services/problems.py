@@ -196,6 +196,13 @@ def _number_neighbour(skill: Skill, rng: random.Random) -> Problem:
     return Problem(skill.id, "number-before", msg("problem.number-before", n=n), (n,), n - 1)
 
 
+@generator("ordinal-positions")
+def _ordinal_positions(skill: Skill, rng: random.Random) -> Problem:
+    position = rng.randint(skill.numbers.min, skill.numbers.max)
+    total = rng.randint(max(5, position), skill.numbers.max)
+    return Problem(skill.id, "ordinal", msg("problem.ordinal"), (total, position), position)
+
+
 @generator("match-bundles")
 def _match_bundles(skill: Skill, rng: random.Random) -> Problem:
     # Include full tens and the ten-bundle boundary regularly.

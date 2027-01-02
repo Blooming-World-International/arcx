@@ -126,3 +126,8 @@ it('draws ten bundles for one hundred', () => {
   expect(visualFor({ kind: 'match-bundles', operands: [10, 0] }))
     .toEqual({ type: 'bundles', params: { tens: 10, ones: 0 } })
 })
+
+it('preserves the one-based position of the star', () => {
+  expect(visualFor({ kind: 'ordinal', operands: [15, 12] }))
+    .toEqual({ type: 'ordinal', params: { total: 15, position: 12 } })
+})

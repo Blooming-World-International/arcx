@@ -228,9 +228,9 @@ class _Check:
                 return None
         open_core = {s for s in self.core if self.open(s)}
 
-        # After an unbroken run, use the last core slot to check the furthest
+        # After an unbroken run, use the last two core slots to check the furthest
         # reachable skill. A miss still leaves its prerequisites undecided.
-        if self.core_asked == CORE_PROBLEMS - 1 and not self.core_wrong:
+        if self.core_asked >= CORE_PROBLEMS - 2 and not self.core_wrong:
             return max(candidates, key=lambda sid: len(self.below[sid] & open_core))
 
         def settles(sid: str) -> int:

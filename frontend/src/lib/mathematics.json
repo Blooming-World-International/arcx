@@ -262,7 +262,9 @@
     "title": "Number games",
     "focus": "Order by size and describe positions from first to twentieth.",
     "activity": "Arrange 20 cards from small to large. Ask for the twelfth card and have the learner write its position both ways.",
-    "skills": {}
+    "skills": {
+      "ordinal-positions": "Find positions from first to twentieth"
+    }
   },
   {
     "grade": 3,
