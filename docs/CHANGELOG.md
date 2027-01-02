@@ -2,7 +2,9 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
-## Unreleased
+## 0.24.0 (January 2027)
+
+This release adds offline mathematics practice for Grades 1–3, a curriculum guide for teachers and revised county reporting. The guide links 51 practice skills to 36 of 39 sub-strands.
 
 ### Before you update
 
