@@ -90,7 +90,7 @@ onBeforeUnmount(stop)
       </button>
       <template v-else>
         <output v-if="!choices.length" class="answer" :aria-label="t('app.yourAnswer')">{{ answer || '?' }}</output>
-        <ChoicePad v-if="choices.length" :choices="choices" :tried="tried" @choose="check" />
+        <ChoicePad :lids="problem.kind === 'lid-pattern'" v-if="choices.length" :choices="choices" :tried="tried" @choose="check" />
         <NumberPad v-else v-model="answer" @submit="check()" />
         <button v-if="!hints" type="button" class="hint-button" @click="hints = true">
           {{ t('lesson.hint') }}

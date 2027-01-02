@@ -191,7 +191,7 @@ onBeforeUnmount(stop)
           >
             {{ answer || '?' }}
           </output>
-          <ChoicePad v-if="choices.length" :choices="choices" :disabled="busy" @choose="choose" />
+          <ChoicePad :lids="problem.kind === 'lid-pattern'" v-if="choices.length" :choices="choices" :disabled="busy" @choose="choose" />
           <NumberPad v-else v-model="answer" :disabled="busy" @submit="check" />
         </div>
       </div>

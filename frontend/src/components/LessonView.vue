@@ -333,7 +333,7 @@ onBeforeUnmount(stop)
           </button>
 
           <template v-else>
-            <ChoicePad
+            <ChoicePad :lids="problem.kind === 'lid-pattern'"
               v-if="choices.length"
               :choices="choices"
               :tried="tried"

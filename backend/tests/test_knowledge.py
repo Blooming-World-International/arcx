@@ -65,6 +65,10 @@ def test_on_a_known_skill_waits_for_tomorrow_then_is_mastered(db, clock, monkeyp
     for _ in range(3):
         assert _next(lid)["skill_id"] == "count-to-20"
         _solve(db, lid, "count-to-20")
+    # Lid patterns are available independently while counting waits for day two.
+    for _ in range(3):
+        assert _next(lid)["skill_id"] == "lid-patterns"
+        _solve(db, lid, "lid-patterns")
     done = _next(lid)
     assert done["skill_id"] is None
     assert done["reason"] == "Great work today! Come back tomorrow to finish learning it."

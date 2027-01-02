@@ -1,4 +1,5 @@
 {
+  "lid-sizes": ["Small", "Medium", "Large"],
   "ordinals": [
     "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
     "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth",
@@ -34,6 +35,7 @@
     "number-before": "What number comes before {n}?",
     "count-tens": "How many tens are in {n}?",
     "count-ones": "How many ones are in {n}?",
+    "lid-pattern": "Which lid comes next?",
     "ordinal": "Start at the top left. Go across each row from left to right. What is the position of the card with a star? Enter a number.",
     "match-bundles": "How many sticks are there altogether? Each bundle holds ten sticks.",
     "compose-number": "{tens} tens and {ones} ones make what number?",
@@ -157,6 +159,7 @@
       "number-before": "Count back one from {n}.",
       "count-tens": "In {n}, the digit on the left tells you the tens.",
       "count-ones": "In {n}, the digit on the right tells you the ones.",
+      "lid-pattern": "Look at the sizes from left to right. Which group keeps repeating?",
       "ordinal": "The smallest card is first. Count each card up to and including the star.",
       "match-bundles": "Count by tens for each bundle. Then count on by ones.",
       "compose-number": "Count the tens in tens, then count on the ones.",
@@ -205,6 +208,7 @@
       "number-line": "Look at the number line. Which number goes in the empty box?",
       "count-tens": "Count the long sticks. Each stick is one ten.",
       "count-ones": "Count the small cubes. Each cube is one.",
+      "lid-pattern": "Look at the groups. Find the same place in the first group.",
       "ordinal": "Each full row has five cards. Keep counting when you start the next row.",
       "match-bundles": "Tap each bundle to mark it. Then tap the loose sticks one at a time.",
       "compose-number": "Count the long sticks in tens, then count on the small cubes.",
@@ -268,6 +272,8 @@
       "has-tens": "So {n} has {digit} tens.",
       "right-digit": "In {n}, the digit on the right is {digit}.",
       "has-ones": "So {n} has {digit} ones.",
+      "lid-group": "Follow the repeating group of {count} lids from left to right.",
+      "lid-next": "The next lid matches this size: {size}.",
       "ordinal-count": "Cards in earlier rows: {before}. Count {across} more to reach the star.",
       "ordinal-name": "The starred card is {name}. Enter {answer}.",
       "bundle-count": "Count the bundles in tens: {totals}.",

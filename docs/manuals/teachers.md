@@ -18,6 +18,17 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Teach pre-number activities in Grade 1
+
+Open **Teaching → Mathematics curriculum** and choose **Grade 1 → Numbers → 1.1 Pre-number activities**. Look for **Extend repeating patterns by size**. This practice works offline and has no counting prerequisite.
+
+1. Ask learners to sort lids into small, medium and large groups. Have partners find lids of the same size and explain how they matched them.
+2. Lay out **small, large, small, large**. Ask which lid comes next and why. Add the small lid and ask again. The next lid is now large.
+3. Try **small, small, large** twice. Ask learners to point to the group that repeats and extend the row.
+4. In the lesson, learners tap a picture labelled **Small**, **Medium** or **Large**. The picture hint separates repeating groups with dashed lines. Ask the learner to compare the empty place with the same place in the first group.
+
+If a learner copies the last lid, say the repeating group aloud and pause at the gap. If the learner introduces another size, set aside the unused pile. The app checks the next choice. Record independent sorting, matching and explanations through observation.
+
 ## Play number games in Grade 3
 
 Open **Teaching → Mathematics curriculum** and choose **Grade 3 → Numbers → 1.1 Number games**. Look for **Find positions from first to twentieth**.

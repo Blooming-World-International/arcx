@@ -196,6 +196,18 @@ def _number_neighbour(skill: Skill, rng: random.Random) -> Problem:
     return Problem(skill.id, "number-before", msg("problem.number-before", n=n), (n,), n - 1)
 
 
+@generator("lid-patterns")
+def _lid_patterns(skill: Skill, rng: random.Random) -> Problem:
+    a, b, c = rng.sample(range(3), 3)
+    group = rng.choice(((a, b), (a, b, c), (a, a, b)))
+    # Sometimes stop inside the next repeat so copying the first lid is not enough.
+    offset = rng.randrange(2) if a != group[1] else 0
+    lids = group * 2 + group[:offset]
+    return Problem(
+        skill.id, "lid-pattern", msg("problem.lid-pattern"), lids, group[offset], names("lid-sizes")
+    )
+
+
 @generator("ordinal-positions")
 def _ordinal_positions(skill: Skill, rng: random.Random) -> Problem:
     position = rng.randint(skill.numbers.min, skill.numbers.max)

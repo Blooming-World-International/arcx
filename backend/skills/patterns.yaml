@@ -9,7 +9,7 @@ skills:
   - id: number-patterns
     name: Number patterns
     grade: 2
-    requires: [count-to-100]
+    requires: [count-to-100, lid-patterns]
     # The numbers are the first number, the step, whether it counts down (0 here)
     # and which of the 5 places is missing.
     numbers: { min: 0, max: 100 }

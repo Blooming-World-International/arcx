@@ -30,14 +30,14 @@ Form = Literal["picture", "symbols", "words"]
 
 # Kinds whose problem shows a picture to read (ProblemVisual.vue draws them).
 PICTURE_KINDS = frozenset(
-    {"ordinal", "match-bundles", "compare-measures", "measure-units",
+    {"lid-pattern", "ordinal", "match-bundles", "compare-measures", "measure-units",
      "count", "count-money", "name-shape", "count-sides", "name-parts",
      "count-lines", "read-clock"}
 )  # fmt: skip
 # Kinds whose numbers name things, not amounts: a shape, a day, a clock hand, a place.
 NOT_AMOUNTS = frozenset(
-    {"name-shape", "count-sides", "shape-riddle", "name-parts", "count-lines", "day-after",
-     "day-before", "read-clock", "duration-hours"}
+    {"lid-pattern", "name-shape", "count-sides", "shape-riddle", "name-parts", "count-lines",
+     "day-after", "day-before", "read-clock", "duration-hours"}
 )  # fmt: skip
 CANDIDATES = 20  # problems drawn to find one at the level aimed for (each takes microseconds)
 

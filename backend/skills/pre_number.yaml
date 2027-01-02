@@ -1,0 +1,15 @@
+strand: numbers
+substrand: pre-number-activities
+
+skills:
+  - id: lid-patterns
+    name: Extend repeating patterns by size
+    grade: 1
+    requires: []
+    numbers: { min: 0, max: 2 }
+    description: >
+      Match lids by size and choose the next lid in a repeating sequence.
+      Small, medium and large are represented by 0, 1 and 2.
+    examples:
+      - Small, large, small, large. Which lid comes next?
+      - Large, large, small, large, large, small. Which lid comes next?

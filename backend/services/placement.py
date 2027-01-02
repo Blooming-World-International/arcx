@@ -142,8 +142,14 @@ class _Check:
         # One typed answer can settle multiplication, patterns and sharing too,
         # leaving room for other topics within the question limit.
         # Ask single-answer measurements before topics that may need two answers.
+        # Defer lid patterns because a correct number pattern already covers them.
         order = sorted(
-            topics, key=lambda name: (name != "division", name not in MEASUREMENT_TOPICS)
+            topics,
+            key=lambda name: (
+                name != "division",
+                name not in MEASUREMENT_TOPICS,
+                name == "pre-number-activities",
+            ),
         )
         self.topics = [topics[name] for name in order]
         self.topic_of = {sid: i for i, topic in enumerate(self.topics) for sid in topic}

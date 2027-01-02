@@ -1,0 +1,14 @@
+lid-copy-last:
+  feedback: Look back at the group. What came after a lid like the last one?
+  teacher_note: Copies the last size (large after 2 small-large pairs). Ask the learner to point to the next place in the repeat.
+  class_activity: Lay out alternating small and large lids. Say the sizes together and pause before the next lid.
+
+lid-new-size:
+  feedback: Find a lid of that size in the pattern. Which sizes repeat?
+  teacher_note: Introduces a new size (medium in a pattern of 2 sizes, small and large). Sort the available lids before repeating.
+  class_activity: Sort lids into three sizes and use only two piles to make a repeating row.
+
+lid-wrong-place:
+  feedback: Match each lid to its place in the first group. Which place is missing?
+  teacher_note: Selects a size from the wrong position (medium instead of small after 2 groups of small, medium, large). Align matching groups.
+  class_activity: Make identical rows of three lids, cover one lid in the last row and compare the same position in each row.
