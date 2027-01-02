@@ -55,6 +55,8 @@ def _expected_answer(p: Problem) -> int:
             return p.operands[0] // 10
         case "count-ones":
             return p.operands[0] % 10
+        case "lid-pattern":
+            return p.operands[-(len(p.operands) // 2)]
         case "ordinal":
             return p.operands[1]
         case "compose-number" | "match-bundles":
@@ -500,3 +502,15 @@ def test_ordinal_cards_cover_each_position_and_partial_rows():
         total, position = p.operands
         assert 1 <= position <= total
         assert p.kind == "ordinal" and not p.choices
+
+
+def test_lid_patterns_show_two_repeats_and_ask_for_each_size():
+    items = _many("lid-patterns", 300)
+    assert {p.answer for p in items} == {0, 1, 2}
+    assert {len(p.operands) for p in items} == {4, 5, 6, 7}
+    for p in items:
+        assert p.choices == ("Small", "Medium", "Large")
+        width = len(p.operands) // 2
+        group = p.operands[:width]
+        assert len(set(group)) >= 2
+        assert p.operands + (p.answer,) == (group * 3)[: len(p.operands) + 1]

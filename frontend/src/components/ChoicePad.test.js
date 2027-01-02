@@ -22,3 +22,11 @@ describe('ChoicePad', () => {
     expect(w.emitted('choose')).toBeUndefined()
   })
 })
+
+it('pairs the three lid sizes with their answer indices', async () => {
+  const w = mount(ChoicePad, { props: { choices: ['Small', 'Medium', 'Large'], lids: true } })
+  const buttons = w.findAll('button')
+  expect(buttons.map(b => b.get('circle').attributes('r'))).toEqual(['10', '16', '22'])
+  await buttons[2].get('svg').trigger('click')
+  expect(w.emitted('choose')).toEqual([[2]])
+})

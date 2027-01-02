@@ -131,3 +131,8 @@ it('preserves the one-based position of the star', () => {
   expect(visualFor({ kind: 'ordinal', operands: [15, 12] }))
     .toEqual({ type: 'ordinal', params: { total: 15, position: 12 } })
 })
+
+it('shows only the lid sizes supplied for the question', () => {
+  const sizes = [2, 2, 0, 2, 2, 0]
+  expect(visualFor({ kind: 'lid-pattern', operands: sizes })).toEqual({ type: 'lids', params: { sizes } })
+})

@@ -37,6 +37,7 @@ STEPS: tuple[HintStep, ...] = ("nudge", "picture", "worked-example")
 class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
+    - lids:         sizes (0 small, 1 medium, 2 large), period for grouping the hint.
     - ordinal:      total cards, one-based position of the star, five cards per row.
     - bundles:      tens tied in groups of ten sticks, and ones left loose.
     - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
@@ -153,6 +154,8 @@ def _exchange(p: Problem) -> int:
 
 
 def _strategy(p: Problem) -> str | None:
+    if p.kind == "lid-pattern":
+        return "pair" if len(p.operands) < 6 else "triple"
     if p.kind == "compare-measures":
         return "smaller" if p.operands[3] == 1 else "larger"
     if p.kind in ("column-add", "column-subtract"):
@@ -230,6 +233,8 @@ def _nudge(p: Problem) -> str:
             return msg("hint.nudge.count-tens", n=p.operands[0])
         case "count-ones":
             return msg("hint.nudge.count-ones", n=p.operands[0])
+        case "lid-pattern":
+            return msg("hint.nudge.lid-pattern")
         case "ordinal":
             return msg("hint.nudge.ordinal")
         case "match-bundles":
@@ -335,6 +340,8 @@ def _visual(p: Problem) -> Visual | None:
         case "count-tens" | "count-ones":
             n = p.operands[0]
             return Visual("base-ten", {"tens": n // 10, "ones": n % 10})
+        case "lid-pattern":
+            return Visual("lids", {"sizes": list(p.operands), "period": len(p.operands) // 2})
         case "ordinal":
             total, position = p.operands
             return Visual("ordinal", {"total": total, "position": position})
@@ -431,6 +438,8 @@ def _picture_text(p: Problem) -> str:
             return msg("hint.picture.count-tens")
         case "count-ones":
             return msg("hint.picture.count-ones")
+        case "lid-pattern":
+            return msg("hint.picture.lid-pattern")
         case "ordinal":
             return msg("hint.picture.ordinal")
         case "match-bundles":
@@ -728,6 +737,11 @@ def _steps(p: Problem) -> tuple[str, ...]:
             return (
                 msg("hint.steps.right-digit", n=n, digit=n % 10),
                 msg("hint.steps.has-ones", n=n, digit=n % 10),
+            )
+        case "lid-pattern":
+            return (
+                msg("hint.steps.lid-group", count=len(p.operands) // 2),
+                msg("hint.steps.lid-next", size=answer_text(p)),
             )
         case "ordinal":
             rows, offset = divmod(p.answer - 1, 5)

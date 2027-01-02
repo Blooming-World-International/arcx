@@ -133,6 +133,8 @@ def test_follows_teaching_order_across_sub_strands():
         done[skill] = "mastered"
     assert next_skill(SKILL_MAP, done).skill.id == "count-coins"
     done["count-coins"] = "mastered"
+    assert next_skill(SKILL_MAP, done).skill.id == "lid-patterns"
+    done["lid-patterns"] = "mastered"
     assert next_skill(SKILL_MAP, done).skill.id == "name-shapes"
     done["name-shapes"] = "mastered"
     assert next_skill(SKILL_MAP, done).skill.id == "lines"

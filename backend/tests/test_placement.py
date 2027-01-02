@@ -121,7 +121,11 @@ def test_every_eligible_topic_is_checked_directly_or_by_prerequisite(grade):
     # Grade 3 division can already establish multiplication through prerequisites.
     established = {SKILL_MAP.get(sid).substrand for sid in state.known}
     assert asked | established >= eligible
-    assert asked >= eligible - {"multiplication"}
+    assert asked >= eligible - {"multiplication", "pre-number-activities"}
+    if grade == 1:
+        assert sum(a.skill_id == "lid-patterns" for a in answers) == 2
+    else:
+        assert "lid-patterns" in state.known
 
 
 def test_a_beginner_stops_early_and_knows_nothing():

@@ -1,4 +1,5 @@
 <script setup>
+import PatternLid from './PatternLid.vue'
 // Draws a visual from the backend: { type, params }.
 // Types and params are described in backend/services/hints.py (Visual).
 // Things to count are friendly emoji (mangoes, goats, balls...). A child can tap
@@ -236,6 +237,10 @@ const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('vi
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'lids': {
+      const lids = [t('visual.lidSmall'), t('visual.lidMedium'), t('visual.lidLarge')]
+      return t('visual.lidSequence', { sequence: v.sizes.map(size => lids[size]).join(', ') })
+    }
     case 'ordinal':
       return t('visual.ordinalCards')
     case 'bundles':
@@ -306,7 +311,17 @@ const label = computed(() => {
     :role="interactive || visual.type === 'ordinal' ? 'group' : 'img'"
     :aria-label="interactive && visual.type !== 'bundles' ? t('visual.tapToCount', { label }) : label"
   >
-    <div v-if="visual.type === 'ordinal'" class="ordinal-cards">
+    <div v-if="visual.type === 'lids'" class="lid-sequence">
+      <span
+        v-for="(size, i) in [...p.sizes, null]"
+        :key="i"
+        :class="{ boundary: p.period && i && i % p.period === 0 }"
+      >
+        <PatternLid v-if="size !== null" :size="size" />
+        <strong v-else>?</strong>
+      </span>
+    </div>
+    <div v-else-if="visual.type === 'ordinal'" class="ordinal-cards">
       <span
         v-for="n in p.total"
         :key="n"
@@ -615,6 +630,20 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.lid-sequence {
+  display: flex;
+  align-items: stretch;
+  width: min(100%, 26rem);
+}
+.lid-sequence span {
+  display: grid;
+  place-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+  font-size: 1.5rem;
+  color: var(--brand);
+}
+.lid-sequence .boundary { border-left: 2px dashed currentColor; }
 .ordinal-cards {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));

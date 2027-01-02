@@ -209,6 +209,10 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "lidSmall": "Small lid",
+    "lidMedium": "Medium lid",
+    "lidLarge": "Large lid",
+    "lidSequence": "{sequence}. Which lid comes next?",
     "ordinalCards": "Cards from smallest to largest. Start at the top left and count across each row.",
     "plainCard": "Card",
     "starCard": "Card with a star",

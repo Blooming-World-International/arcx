@@ -496,6 +496,14 @@ RULES: dict[str, list[Rule]] = {
         (LEFT_OUT_COIN, lambda p, g: g in {p.answer - coin for coin in p.operands}),
         (COUNTED_COIN_TWICE, lambda p, g: g in {p.answer + coin for coin in p.operands}),
     ],
+    "lid-pattern": [
+        (Misconception("lid-copy-last", "nudge"), lambda p, g: g == p.operands[-1]),
+        (
+            Misconception("lid-new-size", "picture"),
+            lambda p, g: g in range(3) and g not in p.operands,
+        ),
+        (Misconception("lid-wrong-place", "picture"), lambda p, g: g in p.operands),
+    ],
     "ordinal": [
         (Misconception("ordinal-total", "nudge"), lambda p, g: g == p.operands[0]),
         (

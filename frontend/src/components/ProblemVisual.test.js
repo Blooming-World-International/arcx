@@ -329,3 +329,14 @@ it.each([[5, 1], [13, 12], [20, 20]])('marks one position among %i ordered cards
   const heights = cards.map(card => parseFloat(card.element.style.height))
   expect(heights.every((h, i) => !i || h > heights[i - 1])).toBe(true)
 })
+
+it('groups the lid hint without filling the next place', () => {
+  const sizes = [0, 2, 0, 2, 0]
+  const question = show('lids', { sizes })
+  expect(question.findAll('.boundary')).toHaveLength(0)
+  expect(question.get('figure').attributes('aria-label')).toContain('Small lid, Large lid')
+  const hint = show('lids', { sizes, period: 2 })
+  expect(hint.findAll('.boundary')).toHaveLength(2)
+  expect(hint.findAll('svg')).toHaveLength(5)
+  expect(hint.text()).toBe('?')
+})

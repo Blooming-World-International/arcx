@@ -1,4 +1,5 @@
 <script setup>
+import PatternLid from './PatternLid.vue'
 // Big word buttons for answers that aren't numbers (days of the week, and later
 // shapes). One tap answers: the backend gets the position of the tapped word.
 // A wrong choice is greyed out, so the child tries one of the others.
@@ -6,6 +7,7 @@ import { releaseFocusAfterPointer } from '../lib/focus.js'
 import { t } from '../lib/i18n.js'
 
 const props = defineProps({
+  lids: Boolean,
   choices: { type: Array, required: true },
   tried: { type: Array, default: () => [] }, // positions already tried and wrong
   disabled: { type: Boolean, default: false },
@@ -28,6 +30,7 @@ function choose(i, event) {
       :disabled="disabled || tried.includes(i)"
       @click="choose(i, $event)"
     >
+      <PatternLid v-if="lids" :size="i" />
       {{ choice }}
     </button>
   </div>

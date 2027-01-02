@@ -15,6 +15,7 @@ from services.skill_map import load_skill_map
 
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
+    "lids",
     "ordinal",
     "bundles",
     "comparison",

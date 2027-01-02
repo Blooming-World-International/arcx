@@ -5,7 +5,9 @@
     "title": "Pre-number activities",
     "focus": "Sort, match and sequence objects.",
     "activity": "Sort lids by size. Make a repeating pattern and ask a partner to extend it. Which rule did they use?",
-    "skills": {}
+    "skills": {
+      "lid-patterns": "Extend repeating patterns by size"
+    }
   },
   {
     "grade": 1,
