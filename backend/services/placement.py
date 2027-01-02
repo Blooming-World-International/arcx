@@ -47,7 +47,8 @@ from services.skill_map import SkillMap
 
 BASE_PROBLEMS = 12
 MEASUREMENT_TOPICS = {"length", "mass", "capacity"}
-MAX_PROBLEMS = BASE_PROBLEMS + len(MEASUREMENT_TOPICS)
+EXTRA_TOPICS = MEASUREMENT_TOPICS | {"position"}
+MAX_PROBLEMS = BASE_PROBLEMS + len(EXTRA_TOPICS)
 CORE_PROBLEMS = 5  # at most this many on the number skills, so other topics get a turn
 MAX_WRONG = 3  # wrong answers that end the number skills, or the check if none were right
 MAX_WRONG_IN_ALL = 5  # the check ends after this many wrong answers: enough hard questions
@@ -107,11 +108,11 @@ def placement_state(
     nxt = check.next_skill()
     if nxt is None:
         return state(None, "all-decided")
-    # Reserve the extra slots for measurement, preserving the shorter check
+    # Reserve the extra slots for measurement and position, preserving the shorter check
     # for learners who have not reached these topics.
     topics = {skill_map.get(answer.skill_id).substrand for answer in answers}
     topics.add(skill_map.get(nxt).substrand)
-    limit = BASE_PROBLEMS + len(topics & MEASUREMENT_TOPICS)
+    limit = BASE_PROBLEMS + len(topics & EXTRA_TOPICS)
     if len(answers) >= limit or check.wrong_count >= MAX_WRONG_IN_ALL:
         return state(None, "enough-problems")
     return state(nxt, None)

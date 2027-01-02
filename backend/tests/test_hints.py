@@ -16,6 +16,7 @@ from services.skill_map import load_skill_map
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
     "lids",
+    "route",
     "ordinal",
     "bundles",
     "comparison",
@@ -480,3 +481,11 @@ def test_path_hint_marks_requested_sections_and_keeps_example_kind(ask):
     assert picture.visual.type == "line-path"
     assert picture.visual.params == {"curved": 4, "total": 3, "mark": ask}
     assert worked.example.problem.operands[2] == ask
+
+
+def test_route_hint_only_marks_first_move():
+    p = Problem("follow-directions", "route", "?", (18, 0, 1, 2), 7)
+    _, picture, worked = hint_ladder(p, SKILL_MAP.get(p.skill_id), random.Random(4))
+    assert picture.visual.params == {"start": 18, "first": 13}
+    assert worked.example.problem.answer != 7
+    assert [s.split()[-1] for s in worked_steps(p)] == ["13.", "12.", "7."]

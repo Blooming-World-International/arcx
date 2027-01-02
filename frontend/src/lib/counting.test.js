@@ -143,3 +143,8 @@ it('leaves the requested kind unmarked in a line path question', () => {
       .toEqual({ type: 'line-path', params: { curved: 4, total: 3 } })
   }
 })
+
+it('draws the route start without moving for the learner', () => {
+  expect(visualFor({ kind: 'route', operands: [18, 0, 1, 2] }))
+    .toEqual({ type: 'route', params: { start: 18 } })
+})

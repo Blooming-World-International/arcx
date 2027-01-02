@@ -60,6 +60,8 @@ curl -X POST http://localhost:8000/api/lesson/problems \
 ```
 `operands` are the numbers the screen shows, for drawing visuals. For counting problems (`kind: "count"`), the operand is the number of objects to draw, which the child then counts. For coin problems (`kind: "count-money"`), the operands are the coin values in shillings, in the order to draw them. For lines (`kind: "count-lines"`, `"How many curved lines are there?"`), they are which places hold a curved line (bit 0 for the first place), how many lines there are, and 1 if the question asks for curved lines (0 for straight). For number patterns (`kind: "pattern"`, `"What number is missing? 2, 4, ?, 8, 10"`), they are the first number, the step, 1 if it counts down, and which of the 5 places is missing. For equal parts of a shape (`kind: "name-parts"`, choices `["halves", "quarters", "not equal parts"]`), they are the shape to draw (0 circle, 2 square, 3 rectangle), the parts it is cut into (2 or 4), and 1 if the parts are equal (0 if not). For halves and quarters (`kind: "fraction-of"`, `"What is one quarter of 12?"`), they are the whole and the number of equal parts it is shared into (2 or 4). For counting sides (`kind: "count-sides"`), they are the shape to draw (0 circle to 5 hexagon), its turn in steps of 15 degrees, and 1 if the question asks for corners (0 for straight sides). For clock problems (`kind: "read-clock"`), they are the hour and minute the clock shows; the answer is the hour said in the time, so 3:45 (quarter to 4) has answer 4.
 
+For `route`, the operands are `[start, ...moves]`. Number a five-by-five grid from 1 to 25, left to right and top to bottom. Start facing up. Each move advances one square. Code 0 continues straight, 1 turns left first and 2 turns right first. Turns are relative to the current heading. Disallow moves across an edge. For example, `[18, 0, 1, 2]` visits 18, 13, 12 and 7. Submit only the final square, 7. Draw the initial board using `start`. The `route` picture hint also includes `first`, the square after the first move.
+
 For `line-path`, the operands are `[curved, total, ask]`. Draw a connected path of three to six sections between `total + 1` dots. Bit zero of `curved` describes the leftmost section. A set bit means curved. Count straight sections for `ask = 0` and curved sections for `ask = 1`. For example, `[4, 3, 1]` shows two straight sections followed by a curve. The correct count is 1. The `line-path` picture hint supplies `curved`, `total` and `mark`. Emphasise the requested kind only in the hint. Submit the numeric count. Drawing strokes remain in the browser and are never sent to the API.
 
 For `lid-pattern`, the operands are the visible lid sizes in order. Codes 0, 1 and 2 mean small, medium and large. Show a blank after the last lid and provide the three labelled picture choices in that same size order. Submit the zero-based choice index. For example, `[0, 2, 0, 2, 0]` continues with choice 2. The `lids` hint contains `sizes` and `period` (2 or 3). Draw a separator before each new group, including one that starts at the blank.
@@ -241,7 +243,7 @@ Delete the learner and **everything** stored about them. Returns `204`. 🔒 Nee
 
 ## Placement check
 
-A short adaptive check (up to 12 problems plus one per eligible length, mass or capacity topic, at most 15) that finds where a learner really is, so they start at the right level. See [PEDAGOGY.md](PEDAGOGY.md#2-teach-at-the-right-level-not-the-right-grade). No AI is used.
+A short adaptive check (up to 12 problems plus one per eligible length, mass, capacity or position topic, at most 16) that finds where a learner really is, so they start at the right level. See [PEDAGOGY.md](PEDAGOGY.md#2-teach-at-the-right-level-not-the-right-grade). No AI is used.
 
 ### `POST /api/learners/{id}/placement`
 Start a new check. Returns `201` and the first problem. Any unfinished check for this learner is left behind. A learner's first check is open; 🔒 re-running one after a finished check needs the [grown-ups PIN](#grown-ups-pin) when one is set.
@@ -249,7 +251,7 @@ Start a new check. Returns `201` and the first problem. Any unfinished check for
 { "placement_id": 1, "finished": false, "message": "",
   "problem": { "id": "3f9c2a1b7d4e5f60", "skill_id": "make-10", "kind": "missing-addend",
                "question": "6 + ? = 10", "operands": [6, 10] },
-  "problem_number": 1, "max_problems": 15, "result": null }
+  "problem_number": 1, "max_problems": 16, "result": null }
 ```
 
 ### `POST /api/placement/{placement_id}/answer`
@@ -260,7 +262,7 @@ Answer the current problem. Returns the next problem in the same shape, or the r
 When finished, `problem` is `null` and `result` is set:
 ```json
 { "placement_id": 1, "finished": true, "message": "All done. Thank you! Now let's start learning.",
-  "problem": null, "problem_number": null, "max_problems": 15,
+  "problem": null, "problem_number": null, "max_problems": 16,
   "result": { "placement_id": 1, "finished_at": "2026-11-27T08:10:00+00:00",
               "stop_reason": "all-decided",
               "known_skills": ["add-within-10", "add-within-20", "count-to-100", "count-to-20", "make-10"],

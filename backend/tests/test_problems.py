@@ -57,6 +57,17 @@ def _expected_answer(p: Problem) -> int:
             return p.operands[0] % 10
         case "lid-pattern":
             return p.operands[-(len(p.operands) // 2)]
+        case "route":
+            square, *moves = p.operands
+            step = -5
+            for move in moves:
+                if move:
+                    step = {-5: 1, 1: 5, 5: -1, -1: -5}[step] * (1 if move == 2 else -1)
+                if abs(step) == 1:
+                    assert (square - 1) // 5 == (square + step - 1) // 5
+                square += step
+                assert 1 <= square <= 25
+            return square
         case "ordinal":
             return p.operands[1]
         case "compose-number" | "match-bundles":
@@ -524,3 +535,13 @@ def test_line_paths_mix_sections_and_cover_both_questions():
         mask, total, ask = p.operands
         assert p.kind == "line-path" and 0 < mask < (1 << total) - 1
         assert p.answer == sum((mask >> i) & 1 == ask for i in range(total))
+
+
+def test_routes_use_relative_turns_and_never_wrap():
+    assert problems.route_squares(18, 0, 1, 2) == [18, 13, 12, 7]
+    assert problems.route_squares(13, 0, 2, 0) == [13, 8, 9, 10]
+    assert problems.route_squares(6, 0, 1) == []
+    assert problems.route_squares(10, 0, 2) == []
+    assert {p.operands[1:] for p in _many("follow-directions")} == {
+        (0, turn, *end) for turn in (1, 2) for end in [(), (0,), (1,), (2,)]
+    }

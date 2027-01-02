@@ -1,0 +1,15 @@
+strand: geometry
+substrand: position
+
+skills:
+  - id: follow-directions
+    name: Follow straight, left and right moves
+    grade: 3
+    requires: [count-to-50]
+    numbers: { min: 0, max: 25 }
+    description: >
+      Move one square at a time on a numbered five-by-five grid. Start facing
+      up, turn relative to the current heading and enter the final square.
+    examples:
+      - Start on 18. Go straight, turn left and move, then turn right and move. (7)
+      - Start on 13. Go straight, then turn right and move. (9)

@@ -1,4 +1,5 @@
 <script setup>
+import RouteGrid from './RouteGrid.vue'
 import LinePath from './LinePath.vue'
 import PatternLid from './PatternLid.vue'
 // Draws a visual from the backend: { type, params }.
@@ -244,6 +245,8 @@ const label = computed(() => {
       const lids = [t('visual.lidSmall'), t('visual.lidMedium'), t('visual.lidLarge')]
       return t('visual.lidSequence', { sequence: v.sizes.map(size => lids[size]).join(', ') })
     }
+    case 'route':
+      return t('visual.routeBoard', v)
     case 'ordinal':
       return t('visual.ordinalCards')
     case 'bundles':
@@ -311,10 +314,11 @@ const label = computed(() => {
 <template>
   <figure
     class="visual"
-    :role="interactive || ['ordinal', 'line-path'].includes(visual.type) ? 'group' : 'img'"
+    :role="interactive || ['ordinal', 'line-path', 'route'].includes(visual.type) ? 'group' : 'img'"
     :aria-label="interactive && visual.type !== 'bundles' ? t('visual.tapToCount', { label }) : label"
   >
-    <LinePath v-if="visual.type === 'line-path'" :params="p" />
+    <RouteGrid v-if="visual.type === 'route'" :params="p" />
+    <LinePath v-else-if="visual.type === 'line-path'" :params="p" />
     <div v-else-if="visual.type === 'lids'" class="lid-sequence">
       <span
         v-for="(size, i) in [...p.sizes, null]"

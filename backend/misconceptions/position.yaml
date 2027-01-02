@@ -1,0 +1,14 @@
+route-start:
+  feedback: The arrow shows where to start. Take a step before you name the next square.
+  teacher_note: Gives the starting square (13 instead of 9 after straight then right). Move a marker after each instruction.
+  class_activity: Place a counter on a grid and ask a partner to move it one square at a time.
+
+route-early:
+  feedback: You reached a square along the way. Check whether another move is left.
+  teacher_note: Stops before the final step (8 instead of 9 from 13 after straight then right). Tick each instruction as it is followed.
+  class_activity: Give one instruction per card and turn it over after moving.
+
+route-mirror:
+  feedback: Check your left and right while facing the same way as the arrow.
+  teacher_note: May have swapped left and right (7 instead of 9 from 13 after straight then right). Turn a paper arrow before moving.
+  class_activity: Stand side by side facing the board. Practise turning together and walking one step.

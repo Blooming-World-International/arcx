@@ -18,6 +18,16 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Follow directions in Grade 3
+
+Go to **Teaching → Mathematics curriculum → Grade 3 → Geometry → 3.1 Position**. Look for **Follow straight, left and right moves**. Learners use a grid with five rows of five squares. The top row runs from 1 to 5, the bottom row from 21 to 25.
+
+1. Find the starting square. The arrow initially points up. Each button moves one square. **Turn left and move** and **Turn right and move** turn the arrow before moving it. **Go straight** keeps the current heading.
+2. Try starting on **18**. Go straight to **13**, turn left and move to **12**, then turn right and move to **7**. The last right turn takes the arrow up because it was facing left.
+3. Enter **7** on the keypad. Moving the arrow alone does not submit the answer. **Reset** restores the starting position. A disabled button would take the arrow off the grid. The picture hint shows just the first move.
+
+For paper practice, move a paper arrow over a printed grid. Then mark a path on the floor and ask learners to give directions to a partner. The app checks only the submitted final square. Observe whether learners can explain turns and follow directions in person.
+
 ## Draw lines in Grade 2
 
 Open **Teaching → Mathematics curriculum** and select **Grade 2 → Geometry → 3.1 Lines**. Look for **Trace and redraw straight and curved lines**. The activity builds on Grade 1 recognition of separate lines.

@@ -390,7 +390,9 @@
     "title": "Position",
     "focus": "Follow directions using left, right and straight movement.",
     "activity": "Mark a starting point. Ask a partner to follow a straight path, turn left and then right. Check the final direction.",
-    "skills": {}
+    "skills": {
+      "follow-directions": "Follow straight, left and right moves"
+    }
   },
   {
     "grade": 3,

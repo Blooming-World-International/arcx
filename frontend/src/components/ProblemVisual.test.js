@@ -374,3 +374,32 @@ describe('connected line paths', () => {
     expect(w.findAll('path')).toHaveLength(3)
   })
 })
+
+describe('relative directions', () => {
+  it('changes heading, continues straight and resets', async () => {
+    const w = show('route', { start: 18 })
+    const [left, straight, right, reset] = w.findAll('button')
+    expect(w.findAll('.board span')).toHaveLength(25)
+    await straight.trigger('click')
+    await left.trigger('click')
+    await right.trigger('click')
+    expect(w.get('.here').text()).toBe('7↑')
+    await right.trigger('click')
+    await straight.trigger('click')
+    expect(w.get('.here').text()).toBe('9→')
+    await reset.trigger('click')
+    expect(w.get('.here').text()).toBe('18↑')
+  })
+
+  it('blocks movement off the grid without wrapping rows', () => {
+    const w = show('route', { start: 6 })
+    expect(w.findAll('button')[0].attributes('disabled')).toBeDefined()
+    expect(w.findAll('button')[2].attributes('disabled')).toBeUndefined()
+  })
+
+  it('shows a fixed first step in the hint', () => {
+    const w = show('route', { start: 18, first: 13 })
+    expect(w.get('.first').text()).toBe('13')
+    expect(w.find('button').exists()).toBe(false)
+  })
+})
