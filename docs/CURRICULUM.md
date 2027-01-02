@@ -128,11 +128,12 @@ For example, sharing objects equally between two learners supports Grade 2 divis
 
 | Grade and topic | What the score establishes | Additional evidence to collect |
 | --- | --- | --- |
-| 1 · 2.5 Money, p. 32 | A learner can total selected KSh 1, 5 and 10 coins. | Ask the learner to identify a KSh 50 note and pay exactly for two items. |
+| 1 · 2.5 Money, p. 32 | A learner can total selected KSh 1, 5 and 10 coins. | Check recognition of a physical KSh 50 note. Use the [teacher-led shop](manuals/teachers.md#pay-exactly-in-grades-1-and-2) to check exact payment for two items. |
+| 2 · 2.5 Money, p. 72 | A learner can total selected coins and notes up to KSh 100. | Use the shop to check exact payment for three items and ask for a second way to pay. |
 | 2 · 3.1 Lines, p. 76 | A learner can count the requested sections of a path. | Watch the learner model and draw both straight and curved lines. |
-| 3 · 1.2 Whole numbers, p. 88 | A learner can complete selected number patterns. | Ask the learner to build a three-digit number and explain each digit’s place value. |
+| 3 · 1.2 Whole numbers, p. 88 | A learner can complete selected number patterns. | Use the [place value board](manuals/teachers.md#build-three-digit-numbers-in-grade-3) to compare 406 and 460. Ask what the six is worth in each number and why. |
 | 3 · 2.5 Money, pp. 111–112 | The learner finds change for one purchase paid with up to KSh 1,000. Prices for notes above KSh 100 use whole tens. | Check equivalent denominations to KSh 1,000 and a purchase involving several items. |
-| 3 · 3.2 Shapes, p. 117 | The learner can identify a single shape from clues. | Have the learner combine two shapes, identify the parts and draw the result. |
+| 3 · 3.2 Shapes, p. 117 | The learner can identify a single shape from clues. | Use [Build the figure](manuals/teachers.md#join-shapes-in-grade-3) to identify and separate the parts. Ask the learner to reconstruct and draw the figure independently. |
 
 ## Term checks and upgrades
 

@@ -1,0 +1,31 @@
+import { mount } from '@vue/test-utils'
+import { expect, it } from 'vitest'
+import MathematicsGuide from './MathematicsGuide.vue'
+
+it('distinguishes empty tens from empty ones and clears feedback on edits', async () => {
+  const guide = mount(MathematicsGuide, { props: { grade: 3 } })
+  const board = guide.get('fieldset')
+  const [hundreds, tens, ones] = board.findAll('select')
+  const [check, next] = board.findAll('button')
+  const status = () => board.get('[role="status"]').text()
+  expect(board.text()).toContain('Build 406')
+  await hundreds.setValue('4')
+  await tens.setValue('6')
+  await check.trigger('click')
+  expect(status()).toContain('Tens')
+  await tens.setValue('0')
+  expect(status()).toBe('')
+  await ones.setValue('6')
+  expect(board.text()).toContain('400 + 0 + 6 = 406')
+  expect(board.findAll('.hundreds')).toHaveLength(4)
+  expect(board.findAll('.tens')).toHaveLength(0)
+  expect(board.findAll('.ones')).toHaveLength(6)
+  await check.trigger('click')
+  expect(status()).toContain('You built 406')
+  await next.trigger('click')
+  expect(board.text()).toContain('Build 460')
+  expect(board.text()).toContain('0 + 0 + 0 = 0')
+  expect(status()).toBe('')
+  await guide.get('select').setValue('1')
+  expect(guide.find('fieldset').exists()).toBe(false)
+})

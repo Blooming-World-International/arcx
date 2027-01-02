@@ -4,6 +4,12 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- Teachers can [join and separate shapes in Grade 3](manuals/teachers.md#join-shapes-in-grade-3) using three offline figures. Learners can compare a shared edge with a single point of contact.
+
+- The [Grade 3 place value board](manuals/teachers.md#build-three-digit-numbers-in-grade-3) shows hundreds, tens and ones as blocks and an expanded sum. Teachers can check each three-digit target offline.
+
+- Teachers can run an [offline shop in Grades 1 and 2](manuals/teachers.md#pay-exactly-in-grades-1-and-2) to check exact payments using play money. The activity leaves learner scores unchanged.
+
 - [Grade 3 shopping practice](manuals/teachers.md#give-change-in-grade-3) now includes KSh 200, 500 and 1,000 notes. Hints show how to count up to the next hundred.
 
 - The teacher guide uses the detailed KICD headings for Grade 2 Number concept, Grade 3 Number activities and Grade 3 Position and direction. The [CASE import check](specs/skill-map/v1.md#imported-into-opensalt) now covers all 54 skills.
