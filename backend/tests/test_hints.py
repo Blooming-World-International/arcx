@@ -215,6 +215,20 @@ def test_money_hints_say_note_and_count_on_same_coins_together():
     )
 
 
+def test_change_bridges_to_the_next_hundred_for_large_notes():
+    from services.hints import _steps
+
+    problem = Problem("give-change", "change", "?", (670, 1000), 330)
+    _, picture, worked = hint_ladder(problem, SKILL_MAP.get(problem.skill_id), random.Random(1))
+    assert worked.example.problem.operands[1] > 100
+    assert picture.visual.params == {"stops": [670, 700, 1000]}
+    assert _steps(problem)[1:4] == (
+        "Count up 30 to KSh 700.",
+        "Count up 300 to KSh 1000.",
+        "30 + 300 = 330.",
+    )
+
+
 def test_change_hints_count_up_from_the_price():
     from services.hints import _steps
 

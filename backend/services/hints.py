@@ -182,7 +182,8 @@ def _strategy(p: Problem) -> str | None:
     if p.kind == "fraction-of":
         return "half" if p.operands[1] == 2 else "quarter"
     if p.kind == "change":
-        return "two-jumps" if len(_change_stops(*p.operands)) == 3 else "one-jump"
+        jumps = "two-jumps" if len(_change_stops(*p.operands)) == 3 else "one-jump"
+        return f"{jumps}-in-tens" if p.operands[1] > 100 else jumps
     return None
 
 
@@ -913,9 +914,10 @@ def _money_steps(p: Problem) -> tuple[str, ...]:
 
 
 def _change_stops(price: int, paid: int) -> list[int]:
-    """Count up from the price to the next ten (if it isn't already one), then to the money paid."""
-    next_ten = -(-price // 10) * 10
-    return [price, next_ten, paid] if price < next_ten < paid else [price, paid]
+    """Bridge to the next ten or hundred before reaching the amount paid."""
+    step = 100 if paid > 100 else 10
+    stop = (price // step + 1) * step
+    return [price, stop, paid] if stop < paid else [price, paid]
 
 
 def _change_steps(p: Problem) -> tuple[str, ...]:

@@ -314,15 +314,18 @@ _SHOP = {
     20: ("mandazi", "mango", "pencil", "rubber"),
     50: ("exercise-book", "ruler", "sukuma-wiki", "milk"),
     100: ("bread", "crayons", "skipping-rope", "socks"),
+    200: ("notebook", "pencil-case"),
+    500: ("water-bottle", "football"),
+    1000: ("school-bag", "sweater"),
 }
 
 
 @generator("give-change")
 def _give_change(skill: Skill, rng: random.Random) -> Problem:
-    # One coin or note pays for one thing. The price is more than half of what is paid,
-    # so the child counts up a little, and never a whole number of tens (that's too easy).
     paid = rng.choice([p for p in _SHOP if p <= skill.numbers.max])
-    price = rng.choice([n for n in range(paid // 2 + 1, paid) if n % 10])
+    # Keep the same counting task on larger notes, using tens instead of ones.
+    unit = 10 if paid > 100 else 1
+    price = unit * rng.choice([n for n in range(paid // (2 * unit) + 1, paid // unit) if n % 10])
     item = rng.choice(_SHOP[paid])
     key = "problem.change-note" if paid >= 50 else "problem.change-coin"
     question = msg(key, item=msg(f"problem.shop.{item}"), price=price, paid=paid)
