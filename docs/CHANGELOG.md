@@ -2,7 +2,17 @@
 
 Changes in each release, in plain words. The full list of merged pull requests is on each [GitHub release](https://github.com/Blooming-World-International/arcx/releases).
 
-## Unreleased
+## 0.25.0 (January 2027)
+
+ARCx now links 54 practice skills to all 39 Grade 1–3 mathematics sub-strands. The [curriculum guide](CURRICULUM.md) identifies outcomes that still require classroom observation.
+
+### Before you update
+
+Upgrading from 0.24.0 requires no database migration or configuration changes. Existing skill IDs are preserved. Allow time for up to 16 placement questions. The new teacher-led activities do not affect placement or mastery.
+
+If you use an earlier version, review the county service and local AI requirements in the 0.24.0 notes below before updating school hubs.
+
+### Classroom activities and practice
 
 - Teachers can [join and separate shapes in Grade 3](manuals/teachers.md#join-shapes-in-grade-3) using three offline figures. Learners can compare a shared edge with a single point of contact.
 
@@ -13,7 +23,7 @@ Changes in each release, in plain words. The full list of merged pull requests i
 - [Grade 3 shopping practice](manuals/teachers.md#give-change-in-grade-3) now includes KSh 200, 500 and 1,000 notes. Hints show how to count up to the next hundred.
 
 - The teacher guide uses the detailed KICD headings for Grade 2 Number concept, Grade 3 Number activities and Grade 3 Position and direction. The [CASE import check](specs/skill-map/v1.md#imported-into-opensalt) now covers all 54 skills.
-- [Grade 3 Position and direction](manuals/teachers.md#follow-directions-in-grade-3) adds interactive routes using straight, left and right moves. Placement allows one additional question when sampling Position, up to 16 in total. The curriculum guide now links 54 practice skills across all 39 grade-specific sub-strands. Some outcomes still require classroom observation.
+- [Grade 3 Position and direction](manuals/teachers.md#follow-directions-in-grade-3) adds interactive routes using straight, left and right moves. Placement can now sample one additional question on position.
 
 - Grade 2 learners can [trace and redraw paths](manuals/teachers.md#draw-lines-in-grade-2), hide the guide and compare their drawing with the original. The app checks the number of straight or curved sections. Teachers assess the drawing.
 
