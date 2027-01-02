@@ -51,7 +51,7 @@ MAX_PROBLEMS = BASE_PROBLEMS + len(MEASUREMENT_TOPICS)
 CORE_PROBLEMS = 5  # at most this many on the number skills, so other topics get a turn
 MAX_WRONG = 3  # wrong answers that end the number skills, or the check if none were right
 MAX_WRONG_IN_ALL = 5  # the check ends after this many wrong answers: enough hard questions
-CORE_SUBSTRANDS = frozenset({"whole-numbers", "addition", "subtraction"})
+CORE_SUBSTRANDS = frozenset({"whole-numbers", "number-games", "addition", "subtraction"})
 
 StopReason = Literal["all-decided", "enough-problems", "struggling"]
 

@@ -1,0 +1,15 @@
+strand: numbers
+substrand: number-games
+
+skills:
+  - id: match-bundles
+    name: Match bundles and sticks to numerals
+    grade: 2
+    requires: [count-to-100]
+    numbers: { min: 0, max: 100 }
+    description: >
+      Read a collection of sticks grouped in tens with up to nine loose sticks.
+      Enter the numeral for the total, from one stick to ten full bundles.
+    examples:
+      - Six bundles of ten and three loose sticks. What number is shown?
+      - Ten bundles of ten and no loose sticks. What number is shown?

@@ -30,7 +30,7 @@ Form = Literal["picture", "symbols", "words"]
 
 # Kinds whose problem shows a picture to read (ProblemVisual.vue draws them).
 PICTURE_KINDS = frozenset(
-    {"compare-measures", "measure-units",
+    {"match-bundles", "compare-measures", "measure-units",
      "count", "count-money", "name-shape", "count-sides", "name-parts",
      "count-lines", "read-clock"}
 )  # fmt: skip

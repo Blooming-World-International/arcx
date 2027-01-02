@@ -37,6 +37,7 @@ STEPS: tuple[HintStep, ...] = ("nudge", "picture", "worked-example")
 class Visual:
     """What the frontend should draw. `params` keys depend on `type`.
 
+    - bundles:      tens tied in groups of ten sticks, and ones left loose.
     - comparison:   first, second and topic (1 length, 2 mass, 3 capacity).
     - measure:      count and unit (1 metre, 2 kilogram, 3 litre).
     - objects:      count, or first and second (two groups to put together), or
@@ -228,6 +229,8 @@ def _nudge(p: Problem) -> str:
             return msg("hint.nudge.count-tens", n=p.operands[0])
         case "count-ones":
             return msg("hint.nudge.count-ones", n=p.operands[0])
+        case "match-bundles":
+            return msg("hint.nudge.match-bundles")
         case "compose-number":
             return msg("hint.nudge.compose-number")
         case "name-shape":
@@ -329,6 +332,9 @@ def _visual(p: Problem) -> Visual | None:
         case "count-tens" | "count-ones":
             n = p.operands[0]
             return Visual("base-ten", {"tens": n // 10, "ones": n % 10})
+        case "match-bundles":
+            tens, ones = p.operands
+            return Visual("bundles", {"tens": tens, "ones": ones})
         case "compose-number":
             tens, ones = p.operands
             return Visual("base-ten", {"tens": tens, "ones": ones})
@@ -419,6 +425,8 @@ def _picture_text(p: Problem) -> str:
             return msg("hint.picture.count-tens")
         case "count-ones":
             return msg("hint.picture.count-ones")
+        case "match-bundles":
+            return msg("hint.picture.match-bundles")
         case "compose-number":
             return msg("hint.picture.compose-number")
         case "count-money":
@@ -713,6 +721,17 @@ def _steps(p: Problem) -> tuple[str, ...]:
                 msg("hint.steps.right-digit", n=n, digit=n % 10),
                 msg("hint.steps.has-ones", n=n, digit=n % 10),
             )
+        case "match-bundles":
+            tens, ones = p.operands
+            steps = []
+            if tens:
+                totals = ", ".join(str(i * 10) for i in range(1, tens + 1))
+                steps.append(msg("hint.steps.bundle-count", totals=totals))
+            if ones:
+                totals = ", ".join(str(i) for i in range(tens * 10 + 1, p.answer + 1))
+                steps.append(msg("hint.steps.loose-count", totals=totals))
+            steps.append(msg("hint.steps.stick-total", answer=p.answer))
+            return tuple(steps)
         case "compose-number":
             tens, ones = p.operands
             return (

@@ -209,6 +209,9 @@
     "or": "{list} or {last}?"
   },
   "visual": {
+    "bundle": "Bundle of ten sticks",
+    "stick": "Loose stick",
+    "markSticks": "Tap each bundle or loose stick to mark it as counted.",
     "block": "Block",
     "cup": "Cup",
     "ribbons": "Two ribbons measured with equal blocks",

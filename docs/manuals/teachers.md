@@ -18,6 +18,17 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Play number games in Grade 2
+
+Open **Teaching → Mathematics curriculum** and select **Grade 2 → Numbers → 1.1 Number games**. The guide lists **Match bundles and sticks to numerals**. Learners encounter it after counting to 100 and before identifying the tens and ones digits.
+
+1. Tie ten sticks together. Ask the learner to untie and count them, then make the bundle again.
+2. Lay out six bundles and three loose sticks. Count aloud in tens to 60, then count on to 63. On screen, tap each bundle or stick to mark it. Tap again to clear a mark.
+3. Ask the learner to enter **63** on the keypad. If they enter **9**, open one bundle to show why it counts as ten. For **36**, ask which digit records the tens. For **60**, point to the loose sticks.
+4. Try ten bundles with no loose sticks. Ask the learner to write **100**. Then reverse the game by showing a number card and asking a partner to build that quantity.
+
+The app scores the entered numeral. Observe the learner making bundles and matching cards separately.
+
 ## Teach measurement in Grade 1
 
 Under **Teaching → Mathematics curriculum**, select **Grade 1** and **Measurement**. Choose **2.1 Length**, **2.2 Mass** or **2.3 Capacity**. Use the guide to plan a practical demonstration. In learner practice, each row represents a separate object measured with the same informal unit.

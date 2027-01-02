@@ -15,6 +15,7 @@ from services.skill_map import load_skill_map
 
 SKILL_MAP = load_skill_map()
 VISUAL_TYPES = {
+    "bundles",
     "comparison",
     "measure",
     "objects",
@@ -438,3 +439,18 @@ def test_comparison_example_keeps_direction_and_changes_answer(direction):
     assert picture.visual.params == {"first": 2, "second": 4, "topic": 1}
     assert worked.example.problem.operands[3] == direction
     assert worked.example.problem.answer != p.answer
+
+
+@pytest.mark.parametrize("n", [1, 9, 10, 63, 90, 99, 100])
+def test_bundle_hints_count_tens_before_loose_sticks(n):
+    skill = SKILL_MAP.get("match-bundles")
+    tens, ones = divmod(n, 10)
+    problem = Problem(skill.id, skill.id, "?", (tens, ones), n)
+    visual = hint_ladder(problem, skill, random.Random(7))[1].visual
+    assert visual.type == "bundles"
+    assert visual.params == {"tens": tens, "ones": ones}
+    steps = worked_steps(problem)
+    assert len(steps) == bool(tens) + bool(ones) + 1
+    if n == 63:
+        assert "10, 20, 30, 40, 50, 60" in steps[0]
+        assert "61, 62, 63" in steps[1]

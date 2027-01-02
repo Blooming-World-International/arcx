@@ -75,6 +75,8 @@ export function visualFor(problem) {
     }
     case 'measure-units':
       return { type: 'measure', params: { count: problem.operands[0], unit: problem.operands[1] } }
+    case 'match-bundles':
+      return { type: 'bundles', params: { tens: problem.operands[0], ones: problem.operands[1] } }
     case 'count':
       return { type: 'objects', params: { count: problem.operands[0] } }
     case 'count-money':

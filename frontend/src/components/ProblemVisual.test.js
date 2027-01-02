@@ -307,3 +307,15 @@ it.each([1, 2, 3])('counts comparison rows independently for topic %i', async (t
   await buttons[0].trigger('click')
   expect(badges(w)).toEqual(['1', '1', '2'])
 })
+
+it.each([[0, 1], [6, 3], [9, 9], [10, 0]])('marks %i bundles and %i loose sticks independently', async (tens, ones) => {
+  const w = show('bundles', { tens, ones })
+  expect(w.findAll('.stick-card rect')).toHaveLength(tens)
+  expect(w.findAll('.stick-card path')).toHaveLength(tens * 10 + ones)
+  expect(w.findAll('.stick-card.loose')).toHaveLength(ones)
+  const card = w.get('.stick-card')
+  await card.trigger('click')
+  expect(w.findAll('[aria-pressed="true"]')).toHaveLength(1)
+  await card.trigger('click')
+  expect(w.findAll('[aria-pressed="true"]')).toHaveLength(0)
+})

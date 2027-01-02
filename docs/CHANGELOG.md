@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- [Grade 2 number games](manuals/teachers.md#play-number-games-in-grade-2) let learners mark bundles of ten and loose sticks, then enter a numeral up to 100. Placement and the CASE map include this step before tens and ones.
+
 - Grade 1 learners can [compare length, mass and capacity](manuals/teachers.md#teach-measurement-in-grade-1) with equal blocks and cups. Each row counts taps separately. Placement and the CASE export connect these comparisons to Grade 2 measurement.
 
 - Grade 2 learners can [count equal measurement units](manuals/teachers.md#teach-measurement-in-grade-2) using tappable strips, weights and bottles. Placement and the CASE skill map connect these skills to Grade 3 calculations. The placement limit stays at 15 questions.
