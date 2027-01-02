@@ -4,6 +4,8 @@ Changes in each release, in plain words. The full list of merged pull requests i
 
 ## Unreleased
 
+- Teachers can [join and separate shapes in Grade 3](manuals/teachers.md#join-shapes-in-grade-3) using three offline figures. Learners can compare a shared edge with a single point of contact.
+
 - The [Grade 3 place value board](manuals/teachers.md#build-three-digit-numbers-in-grade-3) shows hundreds, tens and ones as blocks and an expanded sum. Teachers can check each three-digit target offline.
 
 - Teachers can run an [offline shop in Grades 1 and 2](manuals/teachers.md#pay-exactly-in-grades-1-and-2) to check exact payments using play money. The activity leaves learner scores unchanged.

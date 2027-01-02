@@ -18,6 +18,16 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position and direction**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Join shapes in Grade 3
+
+Open **Teaching → Mathematics curriculum → Grade 3 → Geometry → 3.2 Shapes**. Under **Build the figure**, ask learners to name the two shapes they see in the dashed outline. Keep control of the unlocked teacher screen.
+
+1. For the house, select **Triangle** for **Top** and **Rectangle (wide)** for **Bottom**. Try a square instead and ask which edges extend beyond the outline.
+2. Choose **Separate pieces**. Ask learners to count the sides and corners of each part. Choose **Join pieces** and ask which edges meet.
+3. Choose **Next figure** to clear the selections. The tower has a square base. The ball rests on a wide rectangular platform. Compare the single point of contact with the shared edge in the house.
+
+The activity checks the two selections locally and leaves learner scores unchanged. Ask learners to recreate a figure with paper cutouts, draw it and mark where the parts meet. Assess the drawing and explanation separately.
+
 ## Build three-digit numbers in Grade 3
 
 Open **Teaching → Mathematics curriculum → Grade 3 → Numbers → 1.2 Whole numbers**. Keep control of the teacher screen and ask learners which digits to select under **Build 406**.

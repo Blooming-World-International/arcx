@@ -718,6 +718,26 @@
     "delete": "Delete",
     "needsName": "Give the class a name with at least one letter or number."
   },
+  "shapeBuilder": {
+    "title": "Build the figure",
+    "task": "Choose a top and a bottom to match the outline. Use two different shapes.",
+    "house": "House with a pointed roof and walls wider than they are tall",
+    "tower": "Tower with a pointed roof and a base as wide as it is tall",
+    "ball": "Round ball on a wide, low platform",
+    "top": "Top",
+    "bottom": "Bottom",
+    "choose": "Choose",
+    "triangle": "Triangle",
+    "circle": "Circle",
+    "rectangle": "Rectangle (wide)",
+    "square": "Square",
+    "separate": "Separate pieces",
+    "join": "Join pieces",
+    "next": "Next figure",
+    "different": "Choose two different shapes.",
+    "retry": "Look again at the {part} piece.",
+    "match": "The pieces match. Name each shape and draw the figure on paper."
+  },
   "placeBoard": {
     "title": "Build {number}",
     "hundreds": "Hundreds",
