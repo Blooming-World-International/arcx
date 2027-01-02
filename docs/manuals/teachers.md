@@ -18,6 +18,30 @@ Under **Teaching**, open **Mathematics curriculum**. Choose a **Grade** and **St
 
 For instance, select **Grade 3 → Geometry → 3.1 Position and direction**. Mark a path on the ground, ask a learner to make a right turn and then a left turn, and have a partner explain the route. Record the observation separately. See [curriculum coverage and assessment limits](../CURRICULUM.md).
 
+## Build three-digit numbers in Grade 3
+
+Open **Teaching → Mathematics curriculum → Grade 3 → Numbers → 1.2 Whole numbers**. Keep control of the teacher screen and ask learners which digits to select under **Build 406**.
+
+1. Select **4** hundreds, **0** tens and **6** ones. Each square represents a hundred, each strip a ten and each small unit a one. Read **400 + 0 + 6 = 406** aloud. Ask why the middle column is empty.
+2. Move the six to the tens column and set ones to zero. Ask how much the six is worth now. **Check number** points to the first column that differs from the target. Restore 406 and check again.
+3. Choose **Next number** to clear the columns and build 460. The remaining targets are 604, 236, 700 and 999. After 999 the board returns to 406.
+
+Ask learners to build the same number with physical bundles and explain the value of each digit. The board checks the selected digits only. Record explanations separately. This offline activity leaves mastery and placement unchanged.
+
+## Pay exactly in Grades 1 and 2
+
+Open **Teaching → Mathematics curriculum**, select **Grade 1** or **Grade 2**, then choose **Measurement**. Scroll to **2.5 Money → Pay exactly with play money**. This activity works offline. Keep control of the unlocked teacher screen and tap the amounts that learners call out.
+
+1. Ask learners to add the prices aloud. Tap a coin or note once for each piece of money offered. The payment line shows the pieces in order and the running total.
+2. If learners offer too much, choose **Undo** to remove the last piece. After an exact payment, choose **Clear payment** to try another combination for the same basket.
+3. Choose **Next basket** to clear the payment and change the prices. Each grade has three baskets that repeat. Switching grades or strands also clears the payment.
+
+In Grade 1, buy the KSh 5 pencil and KSh 2 rubber with a KSh 5 coin and two KSh 1 coins. On the next basket, compare one KSh 50 note with two KSh 20 coins and one KSh 10 coin.
+
+In Grade 2, try the second basket. An exercise book, ruler and pencil cost KSh 50, 20 and 5. Ask for two ways to pay KSh 75. The final basket costs KSh 100.
+
+The shop uses labelled buttons. Check recognition separately with physical coins and notes. Record observations separately because the shop saves no answers and does not affect placement or mastery.
+
 ## Give change in Grade 3
 
 Under **Teaching → Mathematics curriculum**, select **Grade 3 → Measurement → 2.5 Money**. The related skill is **Buying and giving change**. Practice uses one item and one coin or note. For KSh 200, 500 and 1,000 notes, prices are multiples of ten.

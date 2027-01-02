@@ -1,5 +1,7 @@
 <script setup>
 import { computed, ref, watch } from 'vue'
+import ExactPayment from './ExactPayment.vue'
+import PlaceValueBoard from './PlaceValueBoard.vue'
 import rows from '../lib/mathematics.json'
 import { t } from '../lib/i18n.js'
 
@@ -32,6 +34,8 @@ const topics = computed(() => rows.filter((row) =>
       <h3>{{ row.code }} · {{ row.title }}</h3>
       <p>{{ row.focus }}</p>
       <p><strong>{{ t('mathsGuide.activity') }}</strong> {{ row.activity }}</p>
+      <PlaceValueBoard v-if="row.grade === 3 && row.code === '1.2'" />
+      <ExactPayment v-if="row.code === '2.5' && row.grade <= 2" :grade="row.grade" />
       <p class="practice" v-if="Object.keys(row.skills).length">
         <strong>{{ t('mathsGuide.practice') }}</strong> {{ Object.values(row.skills).join(' · ') }}
       </p>
