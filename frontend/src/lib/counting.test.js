@@ -121,3 +121,8 @@ it('shows identical rows for either comparison direction', () => {
       .toEqual({ type: 'comparison', params: { first: 2, second: 5, topic: 3 } })
   }
 })
+
+it('draws ten bundles for one hundred', () => {
+  expect(visualFor({ kind: 'match-bundles', operands: [10, 0] }))
+    .toEqual({ type: 'bundles', params: { tens: 10, ones: 0 } })
+})

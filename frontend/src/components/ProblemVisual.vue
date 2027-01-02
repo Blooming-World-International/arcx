@@ -66,13 +66,13 @@ function countNumber(i) {
   return at === -1 ? 0 : at + 1
 }
 
-function tap(i, event) {
+function tap(i, event, announce = true) {
   releaseFocusAfterPointer(event)
   if (counted.value.includes(i)) {
     counted.value = counted.value.filter((x) => x !== i) // tap again to un-count
   } else {
     counted.value = [...counted.value, i]
-    speak(String(countNumber(i)))
+    if (announce) speak(String(countNumber(i)))
   }
 }
 
@@ -228,7 +228,7 @@ const pattern = computed(() => {
   return { boxes, jump: `${down ? '−' : '+'}${step}` }
 })
 
-const interactive = computed(() => ['objects', 'measure', 'comparison'].includes(props.visual.type))
+const interactive = computed(() => ['objects', 'measure', 'comparison', 'bundles'].includes(props.visual.type))
 const comparisonUnit = computed(() => p.value.topic === 3 ? t('visual.cup') : t('visual.block'))
 const unitName = computed(() => [t('visual.strip'), t('visual.weight'), t('visual.bottle')][p.value.unit - 1])
 const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('visual.litre')][p.value.unit - 1])
@@ -236,6 +236,8 @@ const unitLabel = computed(() => [t('visual.metre'), t('visual.kilogram'), t('vi
 const label = computed(() => {
   const v = p.value
   switch (props.visual.type) {
+    case 'bundles':
+      return t('visual.markSticks')
     case 'comparison':
       return [t('visual.ribbons'), t('visual.bagsMeasured'), t('visual.jugs')][v.topic - 1]
     case 'measure':
@@ -300,9 +302,30 @@ const label = computed(() => {
   <figure
     class="visual"
     :role="interactive ? 'group' : 'img'"
-    :aria-label="interactive ? t('visual.tapToCount', { label }) : label"
+    :aria-label="interactive && visual.type !== 'bundles' ? t('visual.tapToCount', { label }) : label"
   >
-    <div v-if="visual.type === 'comparison'" class="comparison">
+    <div v-if="visual.type === 'bundles'" class="stick-collection">
+      <button
+        v-for="i in range(p.tens + p.ones)"
+        :key="i"
+        type="button"
+        class="stick-card"
+        :class="{ loose: i >= p.tens }"
+        :aria-label="i < p.tens ? t('visual.bundle') : t('visual.stick')"
+        :aria-pressed="!!countNumber(i)"
+        @click="tap(i, $event, false)"
+      >
+        <svg viewBox="0 0 48 76" aria-hidden="true">
+          <g v-if="i < p.tens">
+            <path v-for="n in 10" :key="n" :d="`M${n * 4 + 2} 6v64`" />
+            <rect x="3" y="32" width="42" height="12" rx="3" />
+          </g>
+          <path v-else d="M24 6v64" />
+        </svg>
+        <span v-if="countNumber(i)" class="count-badge" aria-hidden="true">✓</span>
+      </button>
+    </div>
+    <div v-else-if="visual.type === 'comparison'" class="comparison">
       <div
         v-for="(row, index) in objectGroups"
         :key="index"
@@ -578,6 +601,27 @@ const label = computed(() => {
 </template>
 
 <style scoped>
+.stick-collection {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  width: min(100%, 18rem);
+  gap: 0.4rem 0.15rem;
+}
+.stick-card {
+  min-width: 0;
+  min-height: 44px;
+  position: relative;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0;
+  cursor: pointer;
+  color: inherit;
+}
+.stick-card svg { display: block; width: 100%; }
+.stick-card path { stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
+.stick-card rect { fill: var(--brand); stroke: currentColor; }
+.stick-card[aria-pressed="true"] { border-color: var(--brand); background: var(--brand-soft); }
 .comparison {
   width: min(100%, 17rem);
   display: grid;

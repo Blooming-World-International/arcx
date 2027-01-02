@@ -55,7 +55,7 @@ def _expected_answer(p: Problem) -> int:
             return p.operands[0] // 10
         case "count-ones":
             return p.operands[0] % 10
-        case "compose-number":
+        case "compose-number" | "match-bundles":
             tens, ones = p.operands
             return tens * 10 + ones
         case "count-money":
@@ -480,3 +480,11 @@ def test_informal_units_compare_both_rows_and_directions(topic, code):
         assert a != b and unit == code
         assert p.answer == (min(a, b) if direction == 1 else max(a, b))
         assert ("cups" if topic == "capacity" else "blocks") in p.question
+
+
+def test_matching_bundles_covers_the_full_range():
+    items = _many("match-bundles", 3000)
+    assert {p.answer for p in items} == set(range(1, 101))
+    for p in items:
+        assert p.operands == divmod(p.answer, 10)
+        assert not p.choices

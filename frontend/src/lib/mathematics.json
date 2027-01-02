@@ -116,7 +116,9 @@
     "title": "Number games",
     "focus": "Match numerals up to 100 to groups of objects.",
     "activity": "Draw a card marked 63. Build it with bundles and loose sticks. Ask a partner to check the total.",
-    "skills": {}
+    "skills": {
+      "match-bundles": "Match bundles and sticks to numerals"
+    }
   },
   {
     "grade": 2,

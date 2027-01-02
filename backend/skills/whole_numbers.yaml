@@ -43,7 +43,7 @@ skills:
   - id: place-value-tens-ones
     name: Tens and ones
     grade: 2
-    requires: [count-to-100]
+    requires: [match-bundles]
     numbers: { min: 0, max: 100 }
     description: >
       Understand that a two-digit number is made of tens and ones,

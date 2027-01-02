@@ -17,7 +17,7 @@ ARCx is independently developed. KICD publishes the source curriculum. ARCx has 
 
 ## Coverage by grade
 
-Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 49 practice skills link to 34 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
+Every row below has an offline classroom activity. A named practice skill supports part of the topic. A dash means there is no dedicated automatic exercise. The 50 practice skills link to 35 of 39 grade-specific sub-strands. This is a count of links, not a percentage of learning outcomes achieved.
 
 ### Grade 1
 
@@ -39,7 +39,7 @@ Every row below has an offline classroom activity. A named practice skill suppor
 
 | KICD code and topic | Teaching focus | Related practice |
 | --- | --- | --- |
-| 1.1 Number games | Match numerals up to 100 to groups of objects. | — |
+| 1.1 Number games | Match numerals up to 100 to groups of objects. | Match bundles and sticks to numerals |
 | 1.2 Whole numbers | Count to 100, count back from 50, use tens and ones, write words to twenty and complete patterns. | Count and read numbers to 100, Tens and ones, Number patterns |
 | 1.3 Addition | Add to 100 with and without exchange and complete patterns. | Add tens, Add within 100 without regrouping, Add within 100 with regrouping |
 | 1.4 Subtraction | Subtract within 100 using tens, ones and exchanges. | Subtract within 20, Subtract tens, Subtract within 100 without regrouping, Subtract within 100 with regrouping |
@@ -88,7 +88,7 @@ Practice and placement include these skills. The version 2 term bank still asses
 
 ## Where exercises stop
 
-- **Numbers.** Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
+- **Numbers.** Grade 1 forward counting reaches 50 and backward counting starts at 30 or less (1.2 a–b). Grade 2 extends these to 100 and 50 (1.2 a–b). In [Grade 2 number games](manuals/teachers.md#play-number-games-in-grade-2) learners enter the numeral for a pictured group of 1 to 100 sticks. Use real sticks to check the reverse task. Grade 3 pattern practice reaches 1,000. Writing numbers in words and modelling larger place values still require teacher-led work.
 - **Arithmetic.** The Grade 1 design includes adding or removing a single digit without regrouping from two-digit quantities. Version 2 assessments sample this. The automatic crossing-ten subtraction exercise is a Grade 2 bridge to exchanging tens. Grade 3 practice includes three-digit addition up to 1,000 and subtraction of two or three digits, with at most one exchange.
 - **Measurement.** [Grade 1 practice](manuals/teachers.md#teach-measurement-in-grade-1) compares two different counts of identical blocks or cups. Check equal measures and practical technique in class. [Grade 2 practice](manuals/teachers.md#teach-measurement-in-grade-2) covers one to five equal one-metre strips, one-kilogram weights or full one-litre bottles. This range is a practice choice. Grade 3 stories practise addition and subtraction in one unit at a time. Assess estimation and use of measuring tools through [practical observation](manuals/teachers.md#teach-measurement-in-grade-3). Grade 2 clock practice covers whole hours (2.4 f–g). Grade 3 adds half and quarter hours (2.4 b–d). Practise other minutes and calculations with a real or paper clock. The Grade 3 shop exercise uses a smaller range than the KSh 1,000 curriculum target.
 - **Geometry and fractions.** Sorting shapes and counting corners prepare learners to construct figures. Some exercises include additional shapes for discussion. Use paper folding to teach eighths and joined cut-outs for composite shapes. The app does not score these practical tasks.
@@ -97,7 +97,7 @@ Practice and placement include these skills. The version 2 term bank still asses
 
 Assessment bank **version 2** samples numeral recognition, comparing quantities, sequences, addition and subtraction. Each grade has five items per task. Use the same bank version and grade for the start and end of a term. The class report excludes mismatched pairs from comparisons. Retain older results as historical records. Do not use these scores as evidence of completing an entire grade.
 
-Existing skill IDs remain available. A learner can encounter the new counting or whole-hour prerequisite after an update. The [CASE package](specs/skill-map/v1.md) represents the ARCx practice graph. Its identifiers belong to ARCx. A classroom-only activity has no CASE practice item.
+Existing skill IDs remain available. A learner can encounter the new counting, bundle matching or whole-hour prerequisite after an update. The [CASE package](specs/skill-map/v1.md) represents the ARCx practice graph. Its identifiers belong to ARCx. A classroom-only activity has no CASE practice item.
 
 ## Maintaining the mapping
 

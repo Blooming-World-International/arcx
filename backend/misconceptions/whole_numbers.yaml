@@ -92,3 +92,8 @@ added-tens-and-ones:
   class_activity: >-
     Hold up bundles of ten one at a time while the class counts in tens (10, 20, 30),
     then count on the loose sticks (31, 32, 33, 34).
+
+missed-loose-sticks:
+  feedback: You counted the bundles. Count on from there for each loose stick.
+  teacher_note: Gives only the bundled total (63 answered 60). Point to each loose stick after counting the tens.
+  class_activity: Display six bundles of ten. Ask the class to count on as you add three loose sticks.

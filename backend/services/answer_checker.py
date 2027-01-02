@@ -496,6 +496,15 @@ RULES: dict[str, list[Rule]] = {
         (LEFT_OUT_COIN, lambda p, g: g in {p.answer - coin for coin in p.operands}),
         (COUNTED_COIN_TWICE, lambda p, g: g in {p.answer + coin for coin in p.operands}),
     ],
+    "match-bundles": [
+        (ADDED_TENS_AND_ONES, lambda p, g: g == sum(p.operands)),
+        (REVERSED_DIGITS, lambda p, g: g == _reversed_digits(p.answer)),
+        (
+            Misconception("missed-loose-sticks", "picture"),
+            lambda p, g: p.operands[0] > 0 and g == p.operands[0] * 10,
+        ),
+        (MISCOUNTED, lambda p, g: abs(g - p.answer) == 1),
+    ],
     "compose-number": [
         (ADDED_TENS_AND_ONES, lambda p, g: g == sum(p.operands)),
         (REVERSED_DIGITS, lambda p, g: g == _reversed_digits(p.answer)),

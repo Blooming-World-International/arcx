@@ -196,6 +196,19 @@ def _number_neighbour(skill: Skill, rng: random.Random) -> Problem:
     return Problem(skill.id, "number-before", msg("problem.number-before", n=n), (n,), n - 1)
 
 
+@generator("match-bundles")
+def _match_bundles(skill: Skill, rng: random.Random) -> Problem:
+    # Include full tens and the ten-bundle boundary regularly.
+    total = (
+        10 * rng.randint(1, skill.numbers.max // 10)
+        if rng.randrange(4) == 0
+        else rng.randint(1, skill.numbers.max)
+    )
+    return Problem(
+        skill.id, "match-bundles", msg("problem.match-bundles"), divmod(total, 10), total
+    )
+
+
 @generator("place-value-tens-ones")
 def _place_value(skill: Skill, rng: random.Random) -> Problem:
     n = rng.randint(max(10, skill.numbers.min), min(99, skill.numbers.max))
